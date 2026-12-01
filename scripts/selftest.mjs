@@ -183,6 +183,8 @@ test('latest.json matches the schema the app expects', () => {
     assert.ok(key in data, `latest.json is missing "${key}"`);
   }
   assert.ok(Array.isArray(data.tools) && Array.isArray(data.news));
+  // 識別子は次回の収集から付く。付いていれば値を固定する (下流: onequest1on が照合する)
+  if ('schema' in data) assert.equal(data.schema, 'infocollect.daily/1');
 });
 
 console.log('blog');

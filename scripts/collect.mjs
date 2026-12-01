@@ -215,6 +215,8 @@ async function main() {
   });
 
   const payload = {
+    // gentaron.interchange/1 の識別子 (加算のみ。schemaVersion は既存の読み手のために残す)
+    schema: 'infocollect.daily/1',
     schemaVersion: 1,
     generatedAt: now.toISOString(),
     generatedAtLocal,
