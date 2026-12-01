@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-02",
+    "picks": [
+      {
+        "rank": 1,
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "score": 99,
+        "theme": "harness"
+      },
+      {
+        "rank": 2,
+        "name": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "score": 99,
+        "theme": "harness"
+      },
+      {
+        "rank": 3,
+        "name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "score": 99,
+        "theme": "harness"
+      },
+      {
+        "rank": 4,
+        "name": "Dusk4906/heroes3-open-source-game-engine",
+        "url": "https://github.com/Dusk4906/heroes3-open-source-game-engine",
+        "score": 96,
+        "theme": "device-util"
+      },
+      {
+        "rank": 5,
+        "name": "youssofal/MTPLX",
+        "url": "https://github.com/youssofal/MTPLX",
+        "score": 95,
+        "theme": "lightweight-model"
+      },
+      {
+        "rank": 6,
+        "name": "affifuddin-hazam/ghost-infer",
+        "url": "https://github.com/affifuddin-hazam/ghost-infer",
+        "score": 93,
+        "theme": "lightweight-model"
+      },
+      {
+        "rank": 7,
+        "name": "simplexai-labs/PolyStrata",
+        "url": "https://github.com/simplexai-labs/PolyStrata",
+        "score": 93,
+        "theme": "lightweight-model"
+      },
+      {
+        "rank": 8,
+        "name": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+        "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+        "score": 89,
+        "theme": "device-util"
+      },
+      {
+        "rank": 9,
+        "name": "expo/exact",
+        "url": "https://github.com/expo/exact",
+        "score": 86,
+        "theme": "device-util"
+      },
+      {
+        "rank": 10,
+        "name": "jpzk/opensidian",
+        "url": "https://github.com/jpzk/opensidian",
+        "score": 85,
+        "theme": "pkm"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "picks": [
       {
