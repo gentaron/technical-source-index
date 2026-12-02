@@ -1,5130 +1,5138 @@
 {
   "affaan-m/ECC": {
-    "stars": 314315,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 315273,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "NousResearch/hermes-agent": {
-    "stars": 267471,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 267786,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "firecrawl/firecrawl": {
-    "stars": 214285,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 215330,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "DietrichGebert/ponytail": {
-    "stars": 202749,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 203622,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ollama/ollama": {
-    "stars": 188737,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 188884,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Significant-Gravitas/AutoGPT": {
-    "stars": 188244,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 188253,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "huggingface/transformers": {
-    "stars": 169479,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 169542,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "langgenius/dify": {
-    "stars": 162231,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 162305,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "open-webui/open-webui": {
-    "stars": 159971,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 160079,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Graphify-Labs/graphify": {
-    "stars": 155774,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 156295,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "langchain-ai/langchain": {
-    "stars": 150240,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 150313,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "harry0703/MoneyPrinterTurbo": {
-    "stars": 147059,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "TauricResearch/TradingAgents": {
-    "stars": 124292,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 147281,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "JuliusBrussee/caveman": {
-    "stars": 124178,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 124456,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "TauricResearch/TradingAgents": {
+    "stars": 124434,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "browser-use/browser-use": {
-    "stars": 122493,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 122591,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "paperclipai/paperclip": {
-    "stars": 118650,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 118978,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "rasbt/LLMs-from-scratch": {
-    "stars": 109390,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 109468,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "tt-a1i/archify": {
-    "stars": 102079,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 102520,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "vllm-project/vllm": {
-    "stars": 97966,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 98056,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "OpenHands/OpenHands": {
-    "stars": 94684,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 94764,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-    "stars": 92109,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 92921,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "rtk-ai/rtk": {
-    "stars": 88408,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 88584,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "unclecode/crawl4ai": {
-    "stars": 88286,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 88394,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "bytedance/deer-flow": {
-    "stars": 86038,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 86076,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "headroomlabs-ai/headroom": {
-    "stars": 81249,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 81385,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "unslothai/unsloth": {
-    "stars": 80592,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 80651,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "hiyouga/LlamaFactory": {
-    "stars": 76346,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 76356,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "blader/humanizer": {
-    "stars": 75790,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 76281,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ZhuLinsen/daily_stock_analysis": {
-    "stars": 75599,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 75719,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "asgeirtj/system_prompts_leaks": {
-    "stars": 73880,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 73980,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mem0ai/mem0": {
-    "stars": 69872,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 69955,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Mintplex-Labs/anything-llm": {
-    "stars": 68823,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 68860,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "upstash/context7": {
-    "stars": 65745,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 65796,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "BerriAI/litellm": {
-    "stars": 64264,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 64363,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "sansan0/TrendRadar": {
-    "stars": 64009,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 64048,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "MemPalace/mempalace": {
-    "stars": 60780,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 60798,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "bojieli/ai-agent-book": {
-    "stars": 60546,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 60624,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "CherryHQ/cherry-studio": {
-    "stars": 54037,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 54067,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "run-llama/llama_index": {
-    "stars": 53094,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 53110,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "mudler/LocalAI": {
-    "stars": 50643,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 50660,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "paperless-ngx/paperless-ngx": {
-    "stars": 48850,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 48889,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "jeecgboot/JeecgBoot": {
+    "stars": 48706,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "zhayujie/CowAgent": {
-    "stars": 48165,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 48179,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AstrBotDevs/AstrBot": {
-    "stars": 47820,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 47869,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "LibreChat-AI/LibreChat": {
+    "stars": 47767,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "milvus-io/milvus": {
-    "stars": 46777,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 46791,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "janhq/jan": {
-    "stars": 46320,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "langchain-ai/langgraph": {
-    "stars": 45665,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "youngyangyang04/llm-master": {
-    "stars": 1783,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 46349,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "whitecircle/halo": {
-    "stars": 1738,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 2229,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "youngyangyang04/llm-master": {
+    "stars": 1799,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "TokenRhythm/NeoHorse": {
     "stars": 1716,
-    "at": "2026-12-01T16:59:54.123Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "xinxuxin/keystone-bench": {
     "stars": 1130,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "amitshekhariitbhu/llm-inference-engineering": {
-    "stars": 538,
-    "at": "2026-12-01T17:01:05.825Z"
+    "stars": 540,
+    "at": "2026-12-02T22:24:03.278Z"
+  },
+  "aa1143/NamiGPT": {
+    "stars": 347,
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "TaoLiveAIGC/TLive-Omni": {
     "stars": 343,
-    "at": "2026-12-01T17:01:05.825Z"
-  },
-  "aa1143/NamiGPT": {
-    "stars": 333,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "liyupi/ai-model-world": {
-    "stars": 284,
-    "at": "2026-12-01T17:01:05.825Z"
+    "stars": 286,
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "datamllab/LoopTitan": {
-    "stars": 180,
-    "at": "2026-12-01T17:01:05.825Z"
+    "stars": 209,
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "ForeverBlue816/PrismQuant": {
     "stars": 158,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "GongZhiren/State-of-Thought": {
     "stars": 151,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "LAMDA-effML/AdaFlash": {
-    "stars": 135,
-    "at": "2026-12-01T17:01:05.825Z"
+    "stars": 136,
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "YingyingYan1/DGP": {
     "stars": 113,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "Dreamer-Toby/STEPQuant": {
-    "stars": 109,
-    "at": "2026-12-01T17:01:05.825Z"
+    "stars": 110,
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "Mafdet-AI/mafdet": {
     "stars": 82,
-    "at": "2026-12-01T17:01:05.825Z"
+    "at": "2026-12-02T22:24:03.278Z"
   },
   "deepseek-ai/deepseek-harness": {
-    "stars": 289644,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 290151,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "stablyai/orca": {
-    "stars": 149066,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 151524,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "garrytan/gstack": {
-    "stars": 143174,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 143277,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Leonxlnx/taste-skill": {
-    "stars": 124038,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 124669,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "thedotmack/claude-mem": {
-    "stars": 121099,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 121383,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "google-gemini/gemini-cli": {
-    "stars": 109494,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 109528,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "infiniflow/ragflow": {
-    "stars": 95012,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 95066,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "heygen-com/hyperframes": {
-    "stars": 93942,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 94743,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cheaper-inference/OmniRoute": {
-    "stars": 91615,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 91849,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ruvnet/ruflo": {
-    "stars": 82738,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 82785,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "microsoft/ai-agents-for-beginners": {
-    "stars": 81382,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 81547,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "code-yeongyu/oh-my-openagent": {
-    "stars": 71249,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 71294,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "shanraisshan/claude-code-best-practice": {
-    "stars": 69581,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 69624,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HKUDS/DeepTutor": {
-    "stars": 64838,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 65161,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "coreyhaines31/marketingskills": {
-    "stars": 63753,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 64015,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "crewAIInc/crewAI": {
-    "stars": 61407,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 61445,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "aaif-goose/goose": {
-    "stars": 57201,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 57256,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "herdrdev/herdr": {
-    "stars": 53801,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 53950,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HKUDS/nanobot": {
-    "stars": 50480,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 50505,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "langchain-ai/langgraph": {
+    "stars": 45727,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "yetone/magpie": {
-    "stars": 44269,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 44869,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "agno-agi/agno": {
-    "stars": 43355,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 43362,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "wshobson/agents": {
-    "stars": 43110,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 43163,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "tinyhumansai/openhuman": {
-    "stars": 42972,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 42998,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "gitroomhq/postiz-app": {
-    "stars": 42796,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 42908,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Yeachan-Heo/oh-my-claudecode": {
-    "stars": 41146,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 41166,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ashishpatel26/500-AI-Agents-Projects": {
-    "stars": 40923,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40945,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "VectifyAI/PageIndex": {
-    "stars": 40858,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40871,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "JCodesMore/ai-website-cloner-template": {
-    "stars": 40194,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "alchaincyf/nuwa-skill": {
-    "stars": 39486,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 40334,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "BaaRai/ARTEX": {
-    "stars": 28067,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 29855,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "tangency-labs/solidcraft": {
-    "stars": 19450,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 19630,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "CopilotKit/OpenBot": {
-    "stars": 14323,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 14527,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "kajisho5/ffmpeg-skill": {
-    "stars": 13300,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 13698,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "erkamyaman/rust-anything": {
-    "stars": 12494,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 13080,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "KKKKhazix/AIHOT": {
-    "stars": 11668,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 11734,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "elie222/rakazo": {
+    "stars": 10820,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "Ryze-AI-Adgent/open-seo-mcp-skills": {
-    "stars": 10751,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 10784,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "rehan-remade/universal-modder": {
-    "stars": 9970,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9998,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mdiri-ai/SoduWork": {
-    "stars": 9470,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9574,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "vercel-labs/ui": {
-    "stars": 8230,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 8368,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "XiaoDuoYa/codex-with-chatgpt": {
-    "stars": 7742,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7747,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "qybaihe/bla": {
-    "stars": 7425,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7500,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "KKKKhazix/agent-autoloop": {
-    "stars": 6980,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7037,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Leonxlnx/earshot": {
-    "stars": 6216,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "shader-effects-inc/shaders": {
-    "stars": 6101,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "vAPI-Network/vapi-network": {
-    "stars": 6040,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 6314,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "n8n-io/nod": {
-    "stars": 5894,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 6239,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "shader-effects-inc/shaders": {
+    "stars": 6114,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "vAPI-Network/vapi-network": {
+    "stars": 6073,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "totec448-spec/chat-on-steroids": {
-    "stars": 5811,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5871,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "simplexai-labs/linger": {
+    "stars": 5871,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "onehumanbeing/esp32-iphone-agent": {
-    "stars": 5753,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5813,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Appllama/appllama-skills": {
-    "stars": 5745,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5755,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "EL4CTEO/fast-anything": {
-    "stars": 5272,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5535,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ZJU-REAL/Easel": {
-    "stars": 5048,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5074,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "XinaTian/MROffice": {
-    "stars": 4911,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4983,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nexu-io/opengame": {
-    "stars": 4470,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4913,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "scenario-labs/skills": {
-    "stars": 4421,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "tigerless-labs/agent-memory": {
-    "stars": 4184,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "FrigadeHQ/yogurt": {
-    "stars": 3998,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 4521,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "EL4CTEO/blender-skills": {
-    "stars": 3901,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4413,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "nano-muse/nanoMuse": {
-    "stars": 3829,
-    "at": "2026-12-01T17:00:34.933Z"
+  "FrigadeHQ/yogurt": {
+    "stars": 4088,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "gary23w/f-ck_data_brokers": {
-    "stars": 3491,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 4062,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "tigerless-labs/agent-memory": {
+    "stars": 4051,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "nano-muse/nanoMuse": {
+    "stars": 3851,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "INK-Q/agy-fast": {
+    "stars": 3292,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "helloHub1212/dsh-windows-mcp": {
+    "stars": 3186,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "aoci-spec/aoci-code": {
-    "stars": 3159,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3182,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "fuxicodex/Fuxi": {
     "stars": 3159,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "helloHub1212/dsh-windows-mcp": {
-    "stars": 3089,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "INK-Q/agy-fast": {
-    "stars": 3077,
-    "at": "2026-12-01T17:01:17.603Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "DIYgod/pinky": {
-    "stars": 2943,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2973,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "duty1g/x64dbg-mcp-server": {
-    "stars": 2936,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2941,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "amontlabs/lcu": {
-    "stars": 2588,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2596,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cbrock84/headcount": {
-    "stars": 2583,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "doop-design/doop": {
-    "stars": 2451,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "atuizz/posewear": {
-    "stars": 2443,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2587,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "qianyiai/KuroCat": {
-    "stars": 2442,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2545,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "leemysw/yovoice": {
-    "stars": 2421,
-    "at": "2026-12-01T17:01:17.603Z"
+  "doop-design/doop": {
+    "stars": 2482,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "atuizz/posewear": {
+    "stars": 2473,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "JosssphZhou/poki": {
-    "stars": 2407,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2431,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "leemysw/yovoice": {
+    "stars": 2430,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "lexifina/global-law": {
-    "stars": 2361,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2363,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "zhuyansen/new-term-radar": {
-    "stars": 2256,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "agentes-chat/agentes-chat": {
-    "stars": 2144,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "yjid/kensaku": {
-    "stars": 1978,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2259,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "openinterpreter/openinterpreter": {
-    "stars": 69014,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 69017,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "codewhale-hq/Codewhale": {
     "stars": 41215,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ccch1mneyyy/dsh-Go": {
-    "stars": 36060,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 36927,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "QwenLM/qwen-code": {
-    "stars": 31067,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 31098,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "OthmanAdi/planning-with-files": {
-    "stars": 28312,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 28339,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nocobase/nocobase": {
-    "stars": 25081,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 25106,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "1jehuang/jcode": {
-    "stars": 22202,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 22246,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "NanmiCoder/cc-haha": {
-    "stars": 15684,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 15701,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "ccch1mneyyy/dsh-TUI": {
-    "stars": 8542,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8603,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "vastsa/PI-Desktop": {
-    "stars": 8379,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 8390,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "YaoApp/yao": {
-    "stars": 8365,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8369,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "microsoft/TokenEconomizer": {
-    "stars": 8294,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 8330,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "algorithmicsuperintelligence/openevolve": {
-    "stars": 7909,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 7923,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "gepa-ai/gepa": {
-    "stars": 7661,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 7677,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "janus-sh/Janus": {
-    "stars": 6557,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 6556,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "google/agents-cli": {
-    "stars": 6472,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 6481,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "KunAgent/Kun": {
-    "stars": 6386,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 6388,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "rllm-org/rllm": {
     "stars": 5936,
-    "at": "2026-12-01T17:01:17.603Z"
-  },
-  "nexu-io/html-video": {
-    "stars": 4965,
-    "at": "2026-12-01T17:01:17.603Z"
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "PurpleDoubleD/locally-uncensored": {
-    "stars": 4832,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4857,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HarnessRouter/harnessrouter": {
-    "stars": 4619,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4634,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "CommandCodeAI/command-code": {
-    "stars": 4282,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 4285,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "tutti-os/tutti": {
-    "stars": 3962,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3983,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "Windy3f3f3f3f/how-claude-code-works": {
-    "stars": 3855,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3857,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "zeronsh/zeron": {
-    "stars": 3804,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3842,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "DSH-APP/DSHA": {
-    "stars": 3800,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3812,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "SeemSeam/claude_codex_bridge": {
-    "stars": 3639,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3637,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "openlit/openlit": {
-    "stars": 3123,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3127,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "Pinvou/pinvou-agent": {
     "stars": 3049,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cocoindex-io/cocoindex-code": {
-    "stars": 3004,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 3006,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "Windy3f3f3f3f/claude-code-from-scratch": {
     "stars": 2852,
-    "at": "2026-12-01T17:01:17.603Z"
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "amElnagdy/delegate-skills": {
+    "stars": 2693,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "CoderLuii/HolyClaude": {
-    "stars": 2686,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2687,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "NeuralNomadsAI/CodeNomad": {
     "stars": 2683,
-    "at": "2026-12-01T17:01:17.603Z"
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "777genius/agent-teams-ai": {
-    "stars": 2597,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2599,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "happier-dev/happier": {
-    "stars": 2345,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2361,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "ZiChuanLan/agent-purge": {
-    "stars": 2285,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2339,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "kenryu42/cc-safety-net": {
-    "stars": 2138,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2161,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "nimbalyst/nimbalyst": {
-    "stars": 2134,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2137,
+    "at": "2026-12-02T22:24:16.023Z"
   },
   "inferstep/ATLAS": {
-    "stars": 2111,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2109,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AntigmaLabs/ante": {
-    "stars": 2057,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "he-yufeng/CoreCoder": {
-    "stars": 1989,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2058,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "heymrun/heym": {
-    "stars": 1961,
-    "at": "2026-12-01T17:01:17.603Z"
+    "stars": 2032,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "he-yufeng/CoreCoder": {
+    "stars": 1988,
+    "at": "2026-12-02T22:24:16.023Z"
+  },
+  "LodyAI/Lody": {
+    "stars": 1895,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "shap/shap": {
-    "stars": 25904,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 25907,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "interpretml/interpret": {
-    "stars": 6997,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 6998,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "meta-pytorch/captum": {
-    "stars": 5727,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 5728,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "MAIF/shapash": {
-    "stars": 3300,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 3299,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "frgfm/torch-cam": {
     "stars": 2302,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "microsoft/responsible-ai-toolbox": {
-    "stars": 1864,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 1866,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "csinva/imodels": {
     "stars": 1630,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "hijohnnylin/neuronpedia": {
     "stars": 1240,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "ndif-team/nnsight": {
-    "stars": 1165,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 1166,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "divagr18/qwenputer": {
-    "stars": 879,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 883,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "mmschlk/shapiq": {
     "stars": 799,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "deel-ai/xplique": {
     "stars": 760,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "johnmarktaylor91/torchlens": {
-    "stars": 714,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 715,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "google/yggdrasil-decision-forests": {
     "stars": 681,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "understandable-machine-intelligence-lab/Quantus": {
     "stars": 681,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "inseq-team/inseq": {
     "stars": 479,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "pyc-team/pytorch_concepts": {
     "stars": 350,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "wisent-ai/ster": {
     "stars": 345,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "ninjahawk/Subtext": {
     "stars": 250,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "Blackfrost-AI/Ablagent": {
-    "stars": 228,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 236,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "FOR-sight-ai/interpreto": {
     "stars": 210,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
+  },
+  "eladlaor/hallucinations-math-lab": {
+    "stars": 182,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "csinva/weight-space-programming-autoresearch": {
-    "stars": 145,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 149,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mbzuai-oryx/LoopedWSP": {
-    "stars": 140,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 145,
+    "at": "2026-12-02T22:24:25.769Z"
+  },
+  "scality/shad": {
+    "stars": 127,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "manuelgscom/inside-llm": {
     "stars": 127,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "eladlaor/hallucinations-math-lab": {
-    "stars": 125,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "EleutherAI/bergson": {
-    "stars": 118,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 119,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "stdlogits/neuron-lens": {
     "stars": 115,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
+  },
+  "NandhaKishorM/sthiti": {
+    "stars": 90,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "trustyai-explainability/trustyai-explainability": {
     "stars": 67,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "linkedin/TE2Rules": {
     "stars": 66,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "VectorInstitute/odyssey": {
     "stars": 64,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "OpenBMB/ParamMute": {
     "stars": 64,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "dilyabareeva/quanda": {
     "stars": 61,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "liusida/ica-lens-paper": {
     "stars": 61,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "ndif-team/ndif": {
     "stars": 51,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "google-deepmind/disentangled_rnns": {
     "stars": 49,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "the-puzzler/ANNA": {
     "stars": 46,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "whp199/theodolite": {
-    "stars": 40,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 41,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "Mattral/KANX": {
     "stars": 38,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "di37/animated-machine-learning-algorithm": {
     "stars": 30,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "fswolf/luna-local-agent": {
     "stars": 30,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "chrishayuk/larql": {
     "stars": 1201,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "canivel/dynolab": {
     "stars": 407,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "ndif-team/nnterp": {
     "stars": 126,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "zjunlp/Mechanist": {
     "stars": 83,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "EigenformAI/modulo": {
     "stars": 42,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "stdlogits/neuron-lens.com": {
     "stars": 26,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
+  },
+  "krnel-ai/krnel-graph": {
+    "stars": 24,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "AuremHQ/weight-space-programming": {
     "stars": 21,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "stdlogits/neuron-reflection": {
     "stars": 17,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
+  },
+  "chessformer-lens/chessformer_lens": {
+    "stars": 11,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "aditeyabaral/MechInterpLens": {
     "stars": 11,
-    "at": "2026-12-01T17:01:27.673Z"
-  },
-  "chessformer-lens/chessformer_lens": {
-    "stars": 10,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "wrynx/undercurrent": {
     "stars": 10,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "samdev5338/chipformer": {
     "stars": 10,
-    "at": "2026-12-01T17:01:27.673Z"
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "decoderesearch/SAELens": {
-    "stars": 1596,
-    "at": "2026-12-01T17:01:27.673Z"
+    "stars": 1597,
+    "at": "2026-12-02T22:24:25.769Z"
   },
   "deeplethe/utopia": {
-    "stars": 8868,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 8877,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "vllm-project/vllm-omni": {
-    "stars": 8053,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 8077,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "NVlabs/LongLive": {
-    "stars": 2953,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2956,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Tencent-Hunyuan/HY-WorldPlay": {
-    "stars": 1636,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 1637,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Tencent-Hunyuan/HunyuanWorld-Voyager": {
     "stars": 1613,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Tencent-Hunyuan/HunyuanWorld-Mirror": {
-    "stars": 1238,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 1240,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "thu-ml/Causal-Forcing": {
-    "stars": 1040,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 1041,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "NucleoidAI/Nucleoid": {
     "stars": 772,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "mll-lab-nu/VAGEN": {
     "stars": 529,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "datawhalechina/learn-world-model": {
     "stars": 503,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "OpenEnvision/WorldFoundry": {
     "stars": 379,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Quchaosheng/workbench-mobile-home-robot": {
     "stars": 264,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Huy-Quang-Dao/instantTrack": {
-    "stars": 225,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 226,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "LynnReal-AI/LynnReal": {
-    "stars": 190,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 202,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "niconielsen32/open-reality-view": {
+    "stars": 127,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "chenyizhi123/Zeta0": {
+    "stars": 125,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "adept-thu/ActWorld-JEPA": {
     "stars": 120,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ivankadric02-alt/wyrd-ecs-core": {
     "stars": 119,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "adept-thu/ActWorld-JEPA": {
-    "stars": 117,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "yuhangdai427/NoPeWorld": {
-    "stars": 106,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 118,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "worldbench/Orbia": {
     "stars": 68,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "kaibohex/muscle-supermimic": {
-    "stars": 61,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 62,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "PlantPotatoOnMoon/TwoPass": {
-    "stars": 41,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 49,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Tele-AI/TeleFuser": {
     "stars": 38,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "showlab/o2laf": {
     "stars": 34,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "HaoyunT/HaM_World": {
     "stars": 33,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
-  "Robot-Nav/SuperMimic-Agent-WFArm": {
-    "stars": 28,
-    "at": "2026-12-01T17:01:44.001Z"
+  "Garfield-kh/ProxyVerse-15K": {
+    "stars": 29,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RoboticsResearchHubVN/instantACP": {
     "stars": 27,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "Garfield-kh/ProxyVerse-15K": {
-    "stars": 23,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "commaai/openpilot": {
-    "stars": 64278,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 64288,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "NaiboWang/EasySpider": {
+    "stars": 44822,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "AtsushiSakai/PythonRobotics": {
-    "stars": 31009,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 31018,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "earthtojake/text-to-cad": {
-    "stars": 27941,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 28014,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "huggingface/datasets": {
-    "stars": 22202,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 22207,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "google-deepmind/mujoco": {
-    "stars": 18644,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 18670,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "questdb/questdb": {
-    "stars": 17566,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "TianxingChen/Embodied-AI-Guide": {
-    "stars": 17101,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 17572,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ArduPilot/ardupilot": {
-    "stars": 16468,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 16473,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "zauberzeug/nicegui": {
-    "stars": 16368,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 16373,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "DLR-RM/stable-baselines3": {
-    "stars": 14087,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 14094,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "kornia/kornia": {
-    "stars": 12490,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 12499,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "rerun-io/rerun": {
-    "stars": 11898,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 11906,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "NVlabs/Sana": {
-    "stars": 9944,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 9953,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "isaac-sim/IsaacLab": {
-    "stars": 8768,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 8778,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "newton-physics/newton": {
-    "stars": 6025,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 6032,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "PetoiCamp/OpenCat-Quadruped-Robot": {
-    "stars": 5604,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 5607,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Adam-CAD/CADAM": {
-    "stars": 5471,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 5473,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ros-navigation/navigation2": {
-    "stars": 5131,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 5134,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "cyberbotics/webots": {
-    "stars": 4787,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4788,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "google-deepmind/mujoco_menagerie": {
-    "stars": 4473,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4482,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "MichaelGrupp/evo": {
     "stars": 4377,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "NVIDIA/skills": {
+    "stars": 4311,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RobotLocomotion/drake": {
     "stars": 4266,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "NVIDIA/skills": {
-    "stars": 4265,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "introlab/rtabmap": {
-    "stars": 4137,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4139,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "dora-rs/dora": {
-    "stars": 4116,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4118,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "starVLA/starVLA": {
-    "stars": 3997,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4005,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "stack-of-tasks/pinocchio": {
-    "stars": 3897,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3898,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "ob-f/OpenBot": {
+    "stars": 3839,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "lightly-ai/lightly": {
     "stars": 3838,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "ob-f/OpenBot": {
-    "stars": 3824,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "borglab/gtsam": {
-    "stars": 3810,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3814,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "enactic/openarm": {
-    "stars": 3739,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3746,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "pytorch/rl": {
-    "stars": 3644,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3645,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "petercorke/robotics-toolbox-python": {
-    "stars": 3606,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3608,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "huangjunsen0406/py-xiaozhi": {
     "stars": 3572,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Source-Robotics/PAROL6-Desktop-robot-arm": {
-    "stars": 3527,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3531,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "eclipse-zenoh/zenoh": {
-    "stars": 3387,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3391,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "google/brax": {
     "stars": 3271,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "projectchrono/chrono": {
-    "stars": 3185,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3187,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RoboTwin-Platform/RoboTwin": {
-    "stars": 3091,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3092,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "eProsima/Fast-DDS": {
     "stars": 2965,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ARISE-Initiative/robosuite": {
-    "stars": 2727,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2728,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "simbody/simbody": {
-    "stars": 2577,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2579,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "xbpeng/MimicKit": {
-    "stars": 2449,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2450,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "learnsyslab/gym-pybullet-drones": {
-    "stars": 2225,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2226,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RLinf/RLinf": {
-    "stars": 5762,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 5773,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "datawhalechina/every-embodied": {
-    "stars": 4627,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 4634,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "PhyAgentOS/PhyAgentOS-core": {
-    "stars": 3029,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 3032,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "StanfordVL/BEHAVIOR-1K": {
     "stars": 1816,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "sou350121/VLA-Handbook": {
-    "stars": 804,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 807,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RealXiaoze/humanoid-motion-intelligence": {
-    "stars": 725,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 729,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "muellerberndt/cadence": {
     "stars": 646,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RobotecAI/rai": {
-    "stars": 625,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 627,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "XPolicyLab/XPolicyLab": {
-    "stars": 623,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 624,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "open-embodied/open-embodied": {
-    "stars": 571,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 608,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "eust-w/opengeniemaster": {
     "stars": 506,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "OpenHelix-Team/Spatial-Forcing": {
-    "stars": 472,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 473,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "physiclaw/PhysiClaw": {
-    "stars": 436,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 437,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "syswonder/robonix": {
     "stars": 427,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "mll-lab-nu/embodied-first-exam": {
-    "stars": 343,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 347,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Noietch/EVA-CLIENT": {
-    "stars": 341,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 342,
+    "at": "2026-12-02T22:24:43.175Z"
   },
-  "rokbenko/quackd": {
+  "rokbenko/roboglot": {
     "stars": 300,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RLinf/RLark": {
     "stars": 270,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "britcruise9/GrowBot": {
     "stars": 270,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "DexForce/EmbodiChain": {
     "stars": 243,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "ros-claw/rosclaw": {
+    "stars": 243,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "RoboTwin-Platform/RMBench": {
-    "stars": 235,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 236,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "OpenMOSS/OpenETA": {
-    "stars": 230,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 232,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "openAMRobot/openamr-platform-sw": {
     "stars": 221,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "nowledge-co/hawdb": {
-    "stars": 216,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 215,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ianhequn/agent-home-robot-hub": {
-    "stars": 181,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 188,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "om-ai-lab/VLX-Go": {
-    "stars": 166,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 167,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "mingti-org/phyai": {
     "stars": 161,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "TingdeLiu/tingdeliu.github.io": {
-    "stars": 159,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 160,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "youngbryan97/aura": {
     "stars": 156,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "waltstephen/CaPtain": {
-    "stars": 149,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 151,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Grigorij-Dudnik/RoboCrew": {
     "stars": 144,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Hebbian-Robotics/rua": {
-    "stars": 125,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 126,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "HybridRobotics/supermimic": {
-    "stars": 2168,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 2195,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Gen-Verse/RSI-Anything": {
-    "stars": 1221,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 1223,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "AlayaLab/Evoke": {
     "stars": 1030,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Junchao-cs/SolarWM": {
     "stars": 891,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "shengshu-ai/Motus2": {
-    "stars": 763,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "NoizAI/HelixWorld": {
-    "stars": 669,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 795,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "buaacyw/code-world-model": {
-    "stars": 604,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 607,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "TencentARC/WorldCrafter": {
-    "stars": 568,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 569,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "inclusionAI/CodeWorldModel": {
+    "stars": 457,
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "Luo-Yihang/Mundo": {
+    "stars": 387,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "SheepSeb/tinyworldformer": {
     "stars": 378,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "inclusionAI/CodeWorldModel": {
-    "stars": 377,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "Luo-Yihang/Mundo": {
-    "stars": 368,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Ropedia/ropedia-w0": {
     "stars": 297,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "leggedrobotics/terrain-grounded-imagination": {
-    "stars": 260,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 286,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "inclusionAI/Duo": {
-    "stars": 258,
-    "at": "2026-12-01T17:01:44.001Z"
-  },
-  "NoizAI/WorldSonus": {
-    "stars": 242,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 261,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "geyan21/flex-pi": {
     "stars": 241,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "NoizAI/WorldSonus": {
+    "stars": 239,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "AetherLabsAI/Video2World": {
     "stars": 229,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "nico-bohlinger/xmimic": {
     "stars": 213,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "AlayaLab/PWM": {
     "stars": 212,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "clipspark/multiworldbench": {
     "stars": 202,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "Frank-ZY-Dou/ndm-gym": {
-    "stars": 189,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 191,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "seedleap/zing-world-model": {
     "stars": 177,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "WorldPlay2/WorldPlay2": {
     "stars": 176,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ruyue0001/trace2env": {
     "stars": 133,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "emoPointer/supermimic_manipulation": {
     "stars": 130,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "kaichen-z/GEM-4d": {
     "stars": 130,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "rzc156/dreamforge": {
     "stars": 130,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "kaichen-z/HoneyComb": {
     "stars": 126,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ifm-ai/PAN2": {
-    "stars": 120,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 123,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "NJU-R-L-Group-Embodied-Lab/SuperMimic-Repro-Sim2Real": {
     "stars": 118,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "ABC12345anouys/EvoBot": {
     "stars": 118,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "DouglasLafortune7668/virtual-card-usdt-world-models-embodied-ai-sim-vcc": {
     "stars": 115,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "TabethaBult399205/virtual-card-usdt-gemini-4-genie-4-cloud-vcc-applepay": {
-    "stars": 113,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 114,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "TingtingLiao/streaming-code-world-model": {
-    "stars": 111,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 113,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "TencentARC/Multics": {
-    "stars": 107,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 108,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "zju3dv/SADL": {
     "stars": 99,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
+  },
+  "HappyFox001/CleanJepa": {
+    "stars": 94,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "chqwer2/Disease-Progression-World-Model": {
     "stars": 93,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "MSR-Orchard/WildAWM": {
     "stars": 92,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "kangverse/Sekai2-Dataset": {
-    "stars": 85,
-    "at": "2026-12-01T17:01:44.001Z"
+    "stars": 86,
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "aiworldmodel/world-model-dataset": {
     "stars": 74,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "AMAP-ML/DreamX-Phi": {
     "stars": 68,
-    "at": "2026-12-01T17:01:44.001Z"
+    "at": "2026-12-02T22:24:43.175Z"
   },
   "QuipNetwork/quip-solver": {
     "stars": 11581,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Qiskit/qiskit": {
-    "stars": 8007,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 8012,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "QuipNetwork/xquad": {
-    "stars": 5576,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 5577,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "quantumlib/Cirq": {
-    "stars": 5104,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 5103,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "PennyLaneAI/pennylane": {
-    "stars": 3542,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 3541,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "tensorflow/quantum": {
-    "stars": 2208,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 2209,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "qutip/qutip": {
     "stars": 2111,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "quantumlib/OpenFermion": {
     "stars": 1752,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "openqasm/openqasm": {
     "stars": 1534,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "NVIDIA/cuda-quantum": {
-    "stars": 1211,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 1214,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "stfc/qiskit-machine-learning": {
-    "stars": 1116,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 1117,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "QuantumBFS/Yao.jl": {
     "stars": 1050,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "microsoft/qdk": {
-    "stars": 1048,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 1049,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Qiskit/qiskit-aer": {
-    "stars": 718,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 719,
+    "at": "2026-12-02T22:24:53.300Z"
   },
-  "quantumlib/qsim": {
-    "stars": 716,
-    "at": "2026-12-01T17:01:54.467Z"
+  "jcmgray/quimb": {
+    "stars": 680,
+    "at": "2026-12-02T22:24:53.300Z"
+  },
+  "softwareQinc/qpp": {
+    "stars": 679,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "PennyLaneAI/demos": {
     "stars": 679,
-    "at": "2026-12-01T17:01:54.467Z"
-  },
-  "softwareQinc/qpp": {
-    "stars": 678,
-    "at": "2026-12-01T17:01:54.467Z"
-  },
-  "jcmgray/quimb": {
-    "stars": 677,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "silq-lang/silq": {
-    "stars": 656,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 658,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Continuum-AI-Corp/scuttle": {
-    "stars": 618,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 617,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "amazon-braket/amazon-braket-examples": {
-    "stars": 587,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 588,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "zxcalc/pyzx": {
-    "stars": 560,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 561,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "dwavesystems/dwave-ocean-sdk": {
-    "stars": 546,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 547,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "qulacs/qulacs": {
     "stars": 536,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
+  },
+  "unitaryfoundation/mitiq": {
+    "stars": 450,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "discopy/discopy": {
     "stars": 449,
-    "at": "2026-12-01T17:01:54.467Z"
-  },
-  "unitaryfoundation/mitiq": {
-    "stars": 448,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "qiskit-community/qiskit-metal": {
-    "stars": 438,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 440,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "NVIDIA/cuda-q-academic": {
     "stars": 426,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "tqec/tqec": {
     "stars": 396,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "amazon-braket/amazon-braket-sdk-python": {
     "stars": 373,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "qiboteam/qibo": {
     "stars": 370,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
+  },
+  "eclipse-qrisp/Qrisp": {
+    "stars": 320,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Quantinuum/tket": {
     "stars": 319,
-    "at": "2026-12-01T17:01:54.467Z"
-  },
-  "eclipse-qrisp/Qrisp": {
-    "stars": 319,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "quantumlib/ReCirq": {
-    "stars": 308,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 309,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "vprusso/toqito": {
-    "stars": 296,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 297,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "itsubaki/q": {
     "stars": 287,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "intel/intel-qs": {
     "stars": 263,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "pasqal-io/Pulser": {
-    "stars": 260,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 261,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "PennyLaneAI/catalyst": {
-    "stars": 247,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 248,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "unitaryfoundation/qrack": {
     "stars": 236,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Quandela/Perceval": {
-    "stars": 213,
-    "at": "2026-12-01T17:01:54.467Z"
+    "stars": 214,
+    "at": "2026-12-02T22:24:53.300Z"
+  },
+  "iqm-finland/KQCircuits": {
+    "stars": 206,
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "sandialabs/pyGSTi": {
     "stars": 192,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Qiskit/ecosystem": {
     "stars": 169,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Quantinuum/guppylang": {
     "stars": 161,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "PennyLaneAI/pennylane-lightning": {
     "stars": 150,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "qboson/kaiwu-pytorch-plugin": {
     "stars": 149,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Jij-Inc/OpenJij": {
     "stars": 141,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "aayushraj5480-svg/quantum-roblox-core": {
     "stars": 70,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "spideythedev/quantum-reimagined": {
     "stars": 56,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "quantum-supercomputing/pelagos": {
     "stars": 23,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "munich-quantum-toolkit/qecc": {
     "stars": 242,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "QuEraComputing/tsim": {
     "stars": 138,
-    "at": "2026-12-01T17:01:54.467Z"
-  },
-  "quantumlib/tesseract-decoder": {
-    "stars": 123,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "tensorcircuit/tensorcircuit-ng": {
     "stars": 96,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "Deltakit/deltakit": {
     "stars": 87,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "watermarkhu/qsurface": {
     "stars": 83,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "PECOS-packages/PECOS": {
     "stars": 64,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "quicophy/mdopt": {
     "stars": 42,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "MathysRennela/emlint": {
     "stars": 34,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "QuEraComputing/ppvm": {
     "stars": 33,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "camitava0321/quantumComputing": {
     "stars": 30,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "inmzhang/bloq": {
     "stars": 20,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "nzy1997/rust-qec": {
     "stars": 12,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "AbeCoull/prism-q": {
     "stars": 11,
-    "at": "2026-12-01T17:01:54.467Z"
+    "at": "2026-12-02T22:24:53.300Z"
   },
   "leanprover/lean4": {
-    "stars": 10577,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 10606,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/mathlib4": {
-    "stars": 4730,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 4742,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "fabio-rovai/open-ontologies": {
-    "stars": 3179,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 3188,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "hyhmrright/brooks-lint": {
-    "stars": 1596,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 1597,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "google-deepmind/formal-conjectures": {
-    "stars": 1445,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 1449,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "h5i-dev/h5i": {
-    "stars": 1038,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 1044,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "FloatingPragma/observer-patch-holography": {
     "stars": 769,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Julian/lean.nvim": {
     "stars": 644,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/lean4game": {
-    "stars": 613,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 616,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Paper-Proof/paperproof": {
-    "stars": 560,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 562,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/batteries": {
     "stars": 445,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/aesop": {
     "stars": 421,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/NNG4": {
     "stars": 418,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "jimjamzola/RH-Alpoge-Reconstruction": {
-    "stars": 412,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 416,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "morluto/jacobian": {
-    "stars": 382,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 383,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Verified-zkEVM/ArkLib": {
     "stars": 360,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "ufmg-smite/lean-smt": {
     "stars": 327,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/lean4-metaprogramming-book": {
-    "stars": 323,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 324,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "stepchowfun/proofs": {
     "stars": 315,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover/theorem_proving_in_lean4": {
-    "stars": 305,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 306,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "FormalizedFormalLogic/Foundation": {
     "stars": 304,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "dwrensha/compfiles": {
     "stars": 257,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/ProofWidgets4": {
     "stars": 235,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "lean-dojo/TorchLean": {
-    "stars": 227,
-    "at": "2026-12-01T17:02:05.166Z"
-  },
-  "1337isnot1337/solved-conjectures": {
-    "stars": 215,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 229,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Wendystar0628/AI-All-Round-Bench": {
-    "stars": 212,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 223,
+    "at": "2026-12-02T22:25:03.928Z"
+  },
+  "1337isnot1337/solved-conjectures": {
+    "stars": 218,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "midspiral/LemmaScript": {
-    "stars": 212,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 215,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "lean-ja/lean-by-example": {
     "stars": 200,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Verilean/sparkle": {
-    "stars": 193,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 194,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Verified-zkEVM/VCVio": {
-    "stars": 182,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 183,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover/doc-gen4": {
     "stars": 179,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/lean4web": {
-    "stars": 171,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 172,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "cristianoc/TScert": {
     "stars": 157,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "34j/best-of-lean4": {
     "stars": 155,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "chasenorman/CanonicalLean": {
     "stars": 145,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover/lean4-cli": {
     "stars": 133,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover/LNSym": {
     "stars": 130,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/duper": {
     "stars": 123,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "fpvandoorn/carleson": {
     "stars": 117,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/quote4": {
     "stars": 115,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
+  },
+  "thefundamentaltheor3m/Sphere-Packing-Lean": {
+    "stars": 115,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "pandaman64/lean-regex": {
     "stars": 114,
-    "at": "2026-12-01T17:02:05.166Z"
-  },
-  "thefundamentaltheor3m/Sphere-Packing-Lean": {
-    "stars": 114,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Millillion/lasm": {
     "stars": 111,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "2youg1/sprawling-agents": {
     "stars": 111,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
+  },
+  "h5i-dev/NoCompiler": {
+    "stars": 108,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "typetheoryforall/FVjobs": {
     "stars": 107,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "lean-dojo/FloatLib": {
-    "stars": 98,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 99,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Intrafere/MOTO-Autonomous-ASI": {
-    "stars": 97,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 98,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "nasqret/riemann-rev": {
     "stars": 95,
-    "at": "2026-12-01T17:02:05.166Z"
-  },
-  "h5i-dev/NoCompiler": {
-    "stars": 92,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "bendlang/bend": {
-    "stars": 26092,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 26139,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "rocq-prover/rocq": {
     "stars": 5689,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "FStarLang/FStar": {
     "stars": 3157,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "CakeML/cakeml": {
     "stars": 1239,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "leanprover-community/physlib": {
-    "stars": 918,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 919,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "HOL-Theorem-Prover/HOL": {
     "stars": 777,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "acl2/acl2": {
-    "stars": 460,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 459,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "philzook58/knuckledragger": {
     "stars": 183,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "evhub/pyprover": {
     "stars": 99,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Gbury/dolmen": {
     "stars": 94,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "replikativ/ansatz": {
-    "stars": 88,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 89,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "lisresearchgroup/math-rsi": {
-    "stars": 68,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 69,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "hirosassa/lean-verify": {
-    "stars": 66,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 67,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "choukh/Set-Theory": {
     "stars": 60,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "uuverifiers/ostrich": {
     "stars": 58,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "formal-applied-math/formal-mathfin": {
     "stars": 56,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "conao3/lean-leanfran": {
-    "stars": 54,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 55,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "ChongCyrus/Vibe-Mathematics": {
     "stars": 52,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "HuggingMath/TheoremOS": {
-    "stars": 50,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 52,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "h5i-dev/MiniLean4": {
-    "stars": 46,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 47,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "choukh/Baby-Set-Theory": {
     "stars": 45,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "tamnd/riemann-lean": {
-    "stars": 39,
-    "at": "2026-12-01T17:02:05.166Z"
+    "stars": 40,
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Qedium/lean-init-ide": {
     "stars": 38,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "AnandGokhale/LeanForControl": {
     "stars": 35,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "Robby955/FormalSLT": {
     "stars": 34,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "PINA-org/PINA": {
     "stars": 804,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "PINNeAPPle-Labs/PINNeAPPle": {
     "stars": 124,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "mia-jinns/jinns": {
     "stars": 56,
-    "at": "2026-12-01T17:02:05.166Z"
+    "at": "2026-12-02T22:25:03.928Z"
   },
   "K-Dense-AI/scientific-agent-skills": {
-    "stars": 59175,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 59329,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "plotly/dash": {
-    "stars": 24511,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 24517,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "biopython/biopython": {
-    "stars": 5284,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 5285,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "synthetic-sciences/openscience": {
-    "stars": 4463,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 4469,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "nextflow-io/nextflow": {
-    "stars": 3540,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 3541,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "sokrypton/ColabFold": {
-    "stars": 3003,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 3006,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "scverse/scanpy": {
-    "stars": 2629,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 2631,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "lh3/minimap2": {
-    "stars": 2274,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 2275,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "soedinglab/MMseqs2": {
     "stars": 2184,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "aipoch/medical-research-skills": {
     "stars": 2102,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "broadinstitute/gatk": {
     "stars": 2015,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "galaxyproject/galaxy": {
-    "stars": 1907,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1908,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "bioconda/bioconda-recipes": {
     "stars": 1887,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "MultiQC/MultiQC": {
     "stars": 1509,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "omicverse/omicverse": {
-    "stars": 1402,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1403,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "steineggerlab/foldseek": {
-    "stars": 1335,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1336,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "scikit-bio/scikit-bio": {
     "stars": 1267,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "a-r-j/graphein": {
-    "stars": 1211,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1212,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "ClawBio/ClawBio": {
-    "stars": 1197,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1198,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "shenwei356/csvtk": {
     "stars": 1174,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "shenwei356/rush": {
     "stars": 1138,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "xuzhougeng/wisp-science": {
     "stars": 1088,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "broadinstitute/cromwell": {
     "stars": 1084,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "hail-is/hail": {
     "stars": 1083,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "beita6969/ScienceClaw": {
-    "stars": 1034,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 1035,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "biotite-dev/biotite": {
     "stars": 990,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "samtools/htslib": {
     "stars": 961,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "COMBINE-lab/salmon": {
     "stars": 949,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "openwdl/wdl": {
     "stars": 856,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "danforthcenter/plantcv": {
     "stars": 846,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "BenLangmead/bowtie2": {
     "stars": 812,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "scverse/anndata": {
-    "stars": 788,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 789,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "deeptools/deepTools": {
     "stars": 777,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "scverse/PyDESeq2": {
     "stars": 770,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "torognes/vsearch": {
     "stars": 766,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "voutcn/megahit": {
     "stars": 733,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "datavzrd/datavzrd": {
-    "stars": 685,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 686,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "gamcil/clinker": {
     "stars": 666,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "aaryansamanta/ai-research-publications": {
     "stars": 664,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
+  },
+  "ysig/GraKeL": {
+    "stars": 646,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "Ecogenomics/GTDBTk": {
     "stars": 636,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "biojava/biojava": {
     "stars": 634,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "nf-core/sarek": {
     "stars": 623,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "cdk/cdk": {
     "stars": 614,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "insitro/redun": {
     "stars": 609,
-    "at": "2026-12-01T17:02:15.324Z"
-  },
-  "merenlab/anvio": {
-    "stars": 547,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "RosettaCommons/rosetta": {
     "stars": 487,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "lightdock/lightdock": {
     "stars": 415,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "cytokineking/FreeBindCraft": {
     "stars": 173,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
+  },
+  "westlake-repl/Denovo-Pinal": {
+    "stars": 167,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "HardyLaboratory/proteindj": {
     "stars": 153,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "moritztng/tt-bio": {
     "stars": 134,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "NVIDIA-BioNeMo/BioNeMo-Inference-Runtime": {
     "stars": 86,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "K-Dense-AI/drug-discovery-agent-skills": {
-    "stars": 60,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 63,
+    "at": "2026-12-02T22:25:14.035Z"
+  },
+  "jvogan/proteus": {
+    "stars": 32,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "ssinder/bioinformatics-agent-skills": {
-    "stars": 77,
-    "at": "2026-12-01T17:02:15.324Z"
+    "stars": 78,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "mehek-builds/Entry-Level-Computational-Biology-Bioinformatics-Jobs": {
     "stars": 56,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
+  },
+  "windmirrorai/nanomirrors": {
+    "stars": 35,
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "ckmah/milume": {
     "stars": 34,
-    "at": "2026-12-01T17:02:15.324Z"
-  },
-  "windmirrorai/nanomirrors": {
-    "stars": 34,
-    "at": "2026-12-01T17:02:15.324Z"
+    "at": "2026-12-02T22:25:14.035Z"
   },
   "mne-tools/mne-python": {
-    "stars": 3621,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 3623,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "psychopy/psychopy": {
     "stars": 2136,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "jeshraghian/snntorch": {
     "stars": 2114,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "braindecode/braindecode": {
     "stars": 1346,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "brian-team/brian2": {
-    "stars": 1265,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 1266,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "rordenlab/dcm2niix": {
     "stars": 1212,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "NeuroTechX/moabb": {
     "stars": 1093,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "fieldtrip/fieldtrip": {
     "stars": 994,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "SpikeInterface/spikeinterface": {
     "stars": 883,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "brainglobe/brainrender": {
     "stars": 683,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "csinva/csinva.github.io": {
     "stars": 621,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "neuronsimulator/nrn": {
     "stars": 571,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "OpenHUTB/neuro": {
     "stars": 433,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "facebookresearch/neuroai": {
     "stars": 352,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "neuroinformatics-unit/movement": {
     "stars": 350,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "AllenInstitute/bmtk": {
     "stars": 341,
-    "at": "2026-12-01T17:02:26.684Z"
-  },
-  "ViciousSquid/Dosidicus": {
-    "stars": 338,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "Garinmckayl/anima": {
-    "stars": 333,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 340,
+    "at": "2026-12-02T22:25:25.958Z"
+  },
+  "ViciousSquid/Dosidicus": {
+    "stars": 340,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "aramis-lab/clinica": {
     "stars": 299,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "open-cogsci/OpenSesame": {
     "stars": 285,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "Emotiv/cortex-example": {
     "stars": 267,
-    "at": "2026-12-01T17:02:26.684Z"
-  },
-  "NeuralEnsemble/elephant": {
-    "stars": 249,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "waltsims/k-wave-python": {
     "stars": 237,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
-  "NeurodataWithoutBorders/pynwb": {
-    "stars": 225,
-    "at": "2026-12-01T17:02:26.684Z"
+  "Washington-University/workbench": {
+    "stars": 229,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "spm/spm": {
     "stars": 225,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
+  },
+  "NeurodataWithoutBorders/pynwb": {
+    "stars": 225,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "jaxleyverse/jaxley": {
     "stars": 221,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "NACLab/ngc-learn": {
     "stars": 216,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "janelia-flyem/dvid": {
     "stars": 203,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "the-virtual-brain/tvb-root": {
     "stars": 202,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "PytorchConnectomics/pytorch_connectomics": {
     "stars": 202,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "brainglobe/brainglobe-atlasapi": {
     "stars": 191,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "predictive-clinical-neuroscience/PCNtoolkit": {
     "stars": 184,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "sappelhoff/pyprep": {
     "stars": 184,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-tools/mne-bids": {
     "stars": 183,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-tools/mne-cpp": {
     "stars": 181,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-tools/mne-bids-pipeline": {
-    "stars": 174,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 175,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "canlab/CanlabCore": {
     "stars": 173,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "OpenNeuroOrg/openneuro": {
     "stars": 164,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "teanijarv/yabplot": {
     "stars": 145,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "navis-org/navis": {
     "stars": 141,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "BioDynaMo/biodynamo": {
     "stars": 140,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "arbor-sim/arbor": {
     "stars": 138,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "Eden-Kramer-Lab/spectral_connectivity": {
     "stars": 137,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-tools/mne-icalabel": {
     "stars": 125,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "LorenFrankLab/spyglass": {
     "stars": 121,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "ComputationalPsychiatry/ActionModels.jl": {
     "stars": 118,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "PrincetonUniversity/PsyNeuLink": {
     "stars": 116,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "pyRiemann/pyRiemann": {
     "stars": 786,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "CAMBI-tech/BciPy": {
     "stars": 160,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "CerebusOSS/CereLink": {
     "stars": 65,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "pieeg-club/PiEEG-server": {
     "stars": 61,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "KonstantinosBarmpas/NeuroRVQ": {
-    "stars": 58,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 59,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "spdlearn/spd_learn": {
     "stars": 43,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-rt-org/mne-rt": {
     "stars": 28,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "neuropsychology/NeuroKit": {
-    "stars": 2444,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 2446,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "fraunhoferportugal/tsfel": {
-    "stars": 1118,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 1120,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "sccn/eeglab": {
     "stars": 813,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "brainstorm-tools/brainstorm3": {
     "stars": 495,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "ForeverBlue816/PhysioWave": {
-    "stars": 288,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 287,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "trendscenter/gift": {
-    "stars": 115,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 116,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "NeuroSkill-com/skill": {
-    "stars": 107,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 108,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "OHBA-analysis/osl-dynamics": {
     "stars": 97,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "NeuroTechX/bci-workshop": {
-    "stars": 94,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 95,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "eegdash/EEGDash": {
     "stars": 93,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "openmeeg/openmeeg": {
     "stars": 89,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "mne-tools/mne-rsa": {
     "stars": 88,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "Eelbrain/Eelbrain": {
     "stars": 88,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "jonescompneurolab/hnn-core": {
-    "stars": 84,
-    "at": "2026-12-01T17:02:26.684Z"
+    "stars": 85,
+    "at": "2026-12-02T22:25:25.958Z"
+  },
+  "preraulab/multitaper_toolbox": {
+    "stars": 82,
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "sappelhoff/eeg_positions": {
     "stars": 81,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "neurotuning/GEDAI-master": {
     "stars": 75,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "unfoldtoolbox/Unfold.jl": {
     "stars": 74,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "OHBA-analysis/osl-ephys": {
     "stars": 66,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "gifale95/BERG": {
     "stars": 60,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "bids-standard/bids-matlab": {
     "stars": 58,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
   },
   "vferat/pycrostates": {
     "stars": 51,
-    "at": "2026-12-01T17:02:26.684Z"
+    "at": "2026-12-02T22:25:25.958Z"
+  },
+  "openwall/john": {
+    "stars": 13984,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "logisim-evolution/logisim-evolution": {
-    "stars": 7998,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 8007,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "enjoy-digital/litex": {
-    "stars": 4221,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 4224,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "openhwfoundation/cva6": {
-    "stars": 3227,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 3231,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "darklife/darkriscv": {
-    "stars": 2645,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2646,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "stnolting/neorv32": {
     "stars": 2325,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "GlasgowEmbedded/glasgow": {
     "stars": 2247,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "fastmachinelearning/hls4ml": {
-    "stars": 2229,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2230,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "analogdevicesinc/hdl": {
-    "stars": 2071,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2072,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "SpinalHDL/SpinalHDL": {
-    "stars": 2066,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2067,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "trabucayre/openFPGALoader": {
-    "stars": 1808,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1811,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "pulp-platform/axi": {
-    "stars": 1769,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1772,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "clash-lang/clash-compiler": {
-    "stars": 1636,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1637,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Xilinx/brevitas": {
-    "stars": 1604,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1605,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "olofk/fusesoc": {
-    "stars": 1491,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1492,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "sylefeb/Silice": {
     "stars": 1433,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "EttusResearch/uhd": {
-    "stars": 1305,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1306,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "verilog-to-routing/vtr-verilog-to-routing": {
     "stars": 1286,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "siliconcompiler/siliconcompiler": {
     "stars": 1248,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "oneapi-src/oneAPI-samples": {
+    "stars": 1171,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "lnis-uofu/OpenFPGA": {
-    "stars": 1169,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1170,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "greatscottgadgets/luna": {
-    "stars": 1149,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1150,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "splinedrive/kianRiscV": {
-    "stars": 1127,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1129,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Xilinx/finn": {
     "stars": 1102,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "FPGAwars/apio": {
     "stars": 1026,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "fpgasystems/fpga-network-stack": {
-    "stars": 989,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 990,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "emmercm/igir": {
-    "stars": 981,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 982,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "nickg/nvc": {
-    "stars": 910,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 911,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "cheyao/icepi-zero": {
-    "stars": 882,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 883,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "emsec/hal": {
     "stars": 854,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "VUnit/vunit": {
     "stars": 851,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "olofk/edalize": {
     "stars": 808,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "JulianKemmerer/PipelineC": {
     "stars": 754,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "TerosTechnology/vscode-terosHDL": {
     "stars": 748,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Xilinx/XRT": {
     "stars": 695,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "spcl/dace": {
-    "stars": 604,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 607,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "vicharak-in/shrike": {
     "stars": 548,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "AngeloJacobo/UberDDR3": {
+    "stars": 498,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "fpgasystems/Coyote": {
     "stars": 484,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "slaclab/surf": {
     "stars": 479,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "secworks/aes": {
-    "stars": 474,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 475,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "fastmachinelearning/hls4ml-tutorial": {
     "stars": 457,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "tillitis/tillitis-key1": {
     "stars": 449,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "sld-columbia/esp": {
     "stars": 442,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "f32c/f32c": {
     "stars": 428,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "maia-sdr/maia-sdr": {
     "stars": 405,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Xilinx/RapidWright": {
     "stars": 403,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "pulp-platform/cheshire": {
-    "stars": 394,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 395,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ferrandi/PandA-bambu": {
     "stars": 365,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "chipsalliance/Cores-VeeR-EL2": {
-    "stars": 357,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "jotego/jtcores": {
-    "stars": 349,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "FPGA-Research/FABulous": {
-    "stars": 319,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "simdjson/simdjson": {
-    "stars": 24682,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 24695,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "k2-fsa/sherpa-onnx": {
-    "stars": 16368,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 16396,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "mytechnotalent/Reverse-Engineering": {
-    "stars": 15304,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 15309,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "RT-Thread/rt-thread": {
-    "stars": 12379,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 12382,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "OpenXiangShan/XiangShan": {
-    "stars": 7442,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 7445,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "tock/tock": {
-    "stars": 6519,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 6521,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "MichaIng/DietPi": {
-    "stars": 6483,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 6491,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "uxlfoundation/oneDNN": {
-    "stars": 4098,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 4100,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Limine-Bootloader/Limine": {
-    "stars": 4011,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 4016,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "mortbopet/Ripes": {
     "stars": 3525,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "renode/renode": {
-    "stars": 3214,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 3222,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "gem5/gem5": {
-    "stars": 2957,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2960,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "earlephilhower/arduino-pico": {
     "stars": 2910,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "uxmal/reko": {
     "stars": 2645,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ucb-bar/chipyard": {
-    "stars": 2474,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2477,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "risc0/risc0": {
     "stars": 2218,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "lowRISC/ibex": {
-    "stars": 2201,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2204,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ipxe/ipxe": {
     "stars": 2115,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "simdutf/simdutf": {
-    "stars": 2045,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 2048,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "kfrlib/kfr": {
-    "stars": 1939,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1940,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "libriscv/libriscv": {
-    "stars": 1141,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 1140,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "syntacore/scr1": {
     "stars": 1018,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "openhwfoundation/core-v-verif": {
     "stars": 745,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "OFFTKP/felix86": {
-    "stars": 716,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 723,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "bao-project/bao-hypervisor": {
-    "stars": 609,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 610,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "B2R2-org/B2R2": {
     "stars": 558,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "aros-development-team/AROS": {
     "stars": 523,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "bouffalolab/bouffalo_sdk": {
-    "stars": 512,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 514,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "riscv/meta-riscv": {
     "stars": 454,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "wagiminator/CH32V003-GameConsole": {
     "stars": 440,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Specy/asm-editor": {
     "stars": 411,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "PentHertz/RF-Swift": {
     "stars": 409,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ashvardanian/ForkUnion": {
     "stars": 388,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "zinnia-os/zinnia": {
     "stars": 388,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "OpenXiangShan/NEMU": {
     "stars": 358,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "chipsalliance/Cores-VeeR-EL2": {
+    "stars": 356,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "pulp-platform/mempool": {
     "stars": 339,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "x-heep/x-heep": {
     "stars": 312,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "wagiminator/Development-Boards": {
     "stars": 296,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "mrLSD/riscv-fs": {
-    "stars": 290,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "xpack-dev-tools/riscv-none-elf-gcc-xpack": {
     "stars": 263,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "riscv/riscv-unified-db": {
     "stars": 236,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "riscv-software-src/riscv-perf-model": {
     "stars": 227,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "diodesign/diosix": {
     "stars": 211,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "w1ne/labwired-core": {
     "stars": 210,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "rafaelcalcada/rvx": {
+    "stars": 206,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "deepmodeling/deepmd-kit": {
     "stars": 2097,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "materialsproject/pymatgen": {
     "stars": 2026,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "microsoft/mattergen": {
     "stars": 1873,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "mir-group/nequip": {
     "stars": 975,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "hackingmaterials/matminer": {
     "stars": 633,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "microsoft/mattersim": {
     "stars": 615,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "hyperspy/hyperspy": {
     "stars": 592,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "materialyzeai/matgl": {
     "stars": 580,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "JuliaMolSim/DFTK.jl": {
     "stars": 553,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "mir-group/allegro": {
-    "stars": 508,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "SINGROUP/dscribe": {
     "stars": 474,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
-  "materialyzeai/maml": {
-    "stars": 468,
-    "at": "2026-12-01T17:02:40.539Z"
+  "sedaoturak/data-resources-for-materials-science": {
+    "stars": 470,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "pycalphad/pycalphad": {
     "stars": 437,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "janosh/matterviz": {
-    "stars": 374,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 375,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "OpenChemistry/tomviz": {
-    "stars": 369,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 370,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "materialsproject/atomate2": {
     "stars": 364,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "wannier-developers/wannier90": {
-    "stars": 349,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 350,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "janosh/pymatviz": {
-    "stars": 340,
-    "at": "2026-12-01T17:02:40.539Z"
+    "stars": 341,
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "RadonPy/RadonPy": {
+    "stars": 296,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "pierrehirel/atomsk": {
     "stars": 260,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "materialsproject/matbench": {
     "stars": 230,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
-  "Hello-QM/catgo-LRG": {
-    "stars": 210,
-    "at": "2026-12-01T17:02:40.539Z"
+  "derb12/pybaselines": {
+    "stars": 198,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "seto77/ReciPro": {
     "stars": 198,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "derb12/pybaselines": {
-    "stars": 197,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "damask-multiphysics/DAMASK": {
     "stars": 189,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "lab-cosmo/chemiscope": {
     "stars": 187,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "argonne-lcf/ChemGraph": {
     "stars": 175,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "hackingmaterials/amset": {
     "stars": 166,
-    "at": "2026-12-01T17:02:40.539Z"
-  },
-  "WMD-group/SMACT": {
-    "stars": 149,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "abinit/abipy": {
     "stars": 145,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "hackingmaterials/robocrystallographer": {
     "stars": 144,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "AdvancedPhotonSource/GSAS-II": {
     "stars": 129,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "datalab-org/datalab": {
     "stars": 112,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ziatdinovmax/SciLink": {
     "stars": 100,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "PhasesResearchLab/ESPEI": {
     "stars": 100,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "spglib/moyo": {
     "stars": 86,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "atomicarchitects/nequix": {
     "stars": 81,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "dgehringer/sqsgenerator": {
     "stars": 81,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "ngrilli/c_pfor_am": {
     "stars": 74,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "aiida-vasp/aiida-vasp": {
     "stars": 66,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "materialyzeai/matpes": {
     "stars": 62,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "spglib/spgrep": {
     "stars": 61,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "m3g/Packmol.jl": {
     "stars": 46,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "Shuvam-Banerji-Seal/lammps-web-gui": {
     "stars": 36,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "SymmetryAdvantage/WyckoffTransformer": {
     "stars": 34,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "VTT-ProperTune/OpenPFC": {
     "stars": 30,
-    "at": "2026-12-01T17:02:40.539Z"
+    "at": "2026-12-02T22:25:39.500Z"
+  },
+  "InternLM/Sage-SciPerception": {
+    "stars": 30,
+    "at": "2026-12-02T22:25:39.500Z"
   },
   "morluto/rea": {
-    "stars": 485781,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 487256,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "openclaw/openclaw": {
-    "stars": 395508,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 395580,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "obra/superpowers": {
-    "stars": 331496,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 331367,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "n8n-io/n8n": {
-    "stars": 212742,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 212882,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "github/spec-kit": {
-    "stars": 153293,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 153502,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Comfy-Org/ComfyUI": {
-    "stars": 149489,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 149652,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "shadcn-ui/ui": {
-    "stars": 129653,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 129801,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "microsoft/generative-ai-for-beginners": {
-    "stars": 124666,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 124734,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "debpalash/VoiceStudio": {
-    "stars": 121333,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 121814,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "pbakaus/impeccable": {
-    "stars": 120143,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 120942,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "supabase/supabase": {
-    "stars": 115722,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 115780,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "D4Vinci/Scrapling": {
-    "stars": 107448,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 107677,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "koala73/worldmonitor": {
-    "stars": 91390,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 91419,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "pingdotgg/t3code": {
-    "stars": 85947,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 87308,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "OpenMontageInc/OpenMontage": {
+    "stars": 85098,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "netdata/netdata": {
-    "stars": 81729,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 81751,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Fission-AI/OpenSpec": {
-    "stars": 76177,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 76290,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "openbq-org/OpenBB": {
-    "stars": 75970,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 76001,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "docling-project/docling": {
-    "stars": 71274,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 71342,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "jamiepine/voicebox": {
-    "stars": 61638,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 61701,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "meilisearch/meilisearch": {
-    "stars": 60075,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "zylon-ai/private-gpt": {
-    "stars": 57670,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 60091,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "langflow-ai/langflow": {
-    "stars": 157054,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 157073,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "lyogavin/airllm": {
-    "stars": 43739,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 43824,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Tencent/WeKnora": {
-    "stars": 38585,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 38676,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Anil-matcha/Open-Generative-AI": {
-    "stars": 37241,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 37439,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ahujasid/mcp-for-blender": {
-    "stars": 36608,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 36818,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "hypit-ai/hypit": {
-    "stars": 32024,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 32168,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "yamadashy/repomix": {
-    "stars": 29557,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 29584,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "vercel/ai": {
-    "stars": 28316,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 28337,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "deepset-ai/haystack": {
-    "stars": 27146,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 27154,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "a2aproject/A2A": {
-    "stars": 26769,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 26794,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "NirDiamant/GenAI_Agents": {
-    "stars": 25168,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 25182,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "HBAI-Ltd/Toonflow-app": {
-    "stars": 23411,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 23520,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "liyupi/ai-guide": {
-    "stars": 22569,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 22615,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "dyad-sh/dyad": {
-    "stars": 22499,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 22512,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "NVIDIA-NeMo/Speech": {
-    "stars": 18801,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 18807,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Canner/WrenAI": {
-    "stars": 18447,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "rowboatlabs/rowboat": {
-    "stars": 18342,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 18463,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "nexu-io/openmotion": {
-    "stars": 18102,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 18352,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "rowboatlabs/rowboat": {
+    "stars": 18343,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "GoogleCloudPlatform/generative-ai": {
-    "stars": 18016,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 18024,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "dottxt-ai/outlines": {
-    "stars": 16027,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 16032,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "semantica-agi/semantica": {
-    "stars": 14915,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "Portkey-AI/gateway": {
-    "stars": 13469,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "langchain4j/langchain4j": {
-    "stars": 13464,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 14934,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "openvinotoolkit/openvino": {
-    "stars": 13424,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 13598,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "Portkey-AI/gateway": {
+    "stars": 13473,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "langchain4j/langchain4j": {
+    "stars": 13472,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Narcooo/inkos": {
-    "stars": 11540,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 11562,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Acly/krita-ai-diffusion": {
-    "stars": 10978,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 10985,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Lightricks/LTX-2": {
-    "stars": 10472,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 10490,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Netflix/metaflow": {
-    "stars": 10376,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 10380,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "kaomei/stickman-video-director": {
-    "stars": 9440,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9623,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "miurla/morphic": {
-    "stars": 9380,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 9385,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "strands-agents/harness-sdk": {
-    "stars": 9343,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 9369,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "0xPlaygrounds/rig": {
-    "stars": 9339,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 9362,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "rockbenben/ChatGPT-Shortcut": {
-    "stars": 9000,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "bentoml/BentoML": {
-    "stars": 8956,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 9001,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "NVIDIA-NeMo/Guardrails": {
-    "stars": 7618,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7628,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "traceloop/openllmetry": {
-    "stars": 7563,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7564,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Zipstack/unstract": {
-    "stars": 7492,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7493,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "dramaclaw/dramaclaw": {
-    "stars": 7278,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7284,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "katanemo/plano": {
-    "stars": 7130,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7131,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "BitterSecurity/Decepticon": {
-    "stars": 7018,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7050,
+    "at": "2026-12-02T22:23:09.461Z"
   },
-  "wiltodelta/remove-ai-watermarks": {
-    "stars": 6608,
-    "at": "2026-12-01T16:59:54.123Z"
+  "amitness/learning": {
+    "stars": 7004,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "HKUDS/LightRAG": {
-    "stars": 40978,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40994,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "The-Vibe-Company/quivr": {
-    "stars": 39664,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 39667,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "virgiliojr94/book-to-skill": {
-    "stars": 39452,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 39556,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "ItzCrazyKns/Vane": {
+    "stars": 38394,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "microsoft/graphrag": {
-    "stars": 36801,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 36809,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "onyx-dot-app/onyx": {
-    "stars": 33613,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 33633,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "getzep/graphiti": {
-    "stars": 33225,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 33259,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "opendataloader-project/opendataloader-pdf": {
-    "stars": 30381,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 30383,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "simstudioai/sim": {
-    "stars": 30248,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 30252,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "labring/FastGPT": {
-    "stars": 30129,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 30136,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "promptfoo/promptfoo": {
-    "stars": 27896,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "1Panel-dev/MaxKB": {
-    "stars": 23240,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 27938,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "xerj-org/xerj": {
-    "stars": 23155,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 23387,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "1Panel-dev/MaxKB": {
+    "stars": 23248,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "eosphoros-ai/DB-GPT": {
-    "stars": 20353,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "rocketride-org/rocketride-server": {
-    "stars": 19945,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 20355,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "elizaOS/eliza": {
-    "stars": 19941,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 19946,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "rocketride-org/rocketride-server": {
+    "stars": 19946,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "langbot-app/LangBot": {
-    "stars": 19315,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 19331,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "arc53/DocsGPT": {
-    "stars": 18389,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 18392,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "MODSetter/SurfSense": {
-    "stars": 17273,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 17298,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "alibaba/zvec": {
-    "stars": 16311,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 16316,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ConardLi/garden-skills": {
-    "stars": 16091,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 16151,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "datawhalechina/llm-universe": {
-    "stars": 14365,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 14367,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "EverMind-AI/EverOS": {
-    "stars": 14035,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 14041,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "StarTrail-org/LEANN": {
-    "stars": 13847,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 13853,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "neuml/txtai": {
-    "stars": 13760,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "codexu/note-gen": {
-    "stars": 13084,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "zilliztech/claude-context": {
-    "stars": 12748,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "MemTensor/MemOS": {
-    "stars": 12552,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 13767,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "farion1231/cc-switch": {
-    "stars": 158487,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 158761,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Panniantong/Agent-Reach": {
-    "stars": 116407,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 116714,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ruvnet/RuView": {
-    "stars": 105764,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 105895,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "lobehub/lobehub": {
-    "stars": 86331,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 86371,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-    "stars": 60067,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 60205,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "DeusData/codebase-memory-mcp": {
-    "stars": 49440,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 49520,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "anthropics/claude-plugins-official": {
-    "stars": 48880,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "LibreChat-AI/LibreChat": {
-    "stars": 47729,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 48998,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "siyuan-note/siyuan": {
-    "stars": 47489,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 47508,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Kong/kong": {
-    "stars": 44437,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 44440,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "drawdb-io/drawdb": {
-    "stars": 40466,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40473,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "microsoft/playwright-mcp": {
-    "stars": 40387,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40440,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "can1357/oh-my-pi": {
-    "stars": 40285,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 40384,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "mindsdb/mindshub": {
-    "stars": 39901,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 39909,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "HKUDS/Vibe-Trading": {
-    "stars": 39427,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "PDFMathTranslate/PDFMathTranslate": {
-    "stars": 38817,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 39520,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "dataelement/dsh-desktop": {
-    "stars": 19262,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 19175,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Jakeschincariol/replica-skill": {
-    "stars": 11114,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 11219,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "phone-harness/phone-harness": {
-    "stars": 6561,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 6642,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "kuafuai/andee": {
-    "stars": 5371,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5262,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "SoMarkAI/OXR": {
-    "stars": 4300,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 4377,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "RuoJi6/ARTEX": {
-    "stars": 2855,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 2921,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "AMAP-ML/LongHorizon-Harness": {
-    "stars": 1905,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "LodyAI/Lody": {
-    "stars": 1891,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1909,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "converge-ai-labs/agent-foundation": {
-    "stars": 1844,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1887,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "flizzywine/dsh-tavern": {
-    "stars": 1834,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1845,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ruc-datalab/EvoOntology": {
-    "stars": 1373,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1376,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ant-research/AntOmniEvo": {
     "stars": 1240,
-    "at": "2026-12-01T16:59:54.123Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "zgsfsec/Full-Chain-Sentinel-System": {
-    "stars": 1214,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1234,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "vercel-labs/eve-software-factory-template": {
-    "stars": 1199,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1201,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "looplj/reveric": {
-    "stars": 1103,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1112,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Dpro-at/Tel-Agent": {
-    "stars": 1099,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1100,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "agents-universe/agents-universe": {
-    "stars": 1062,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1070,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Electricitysheep/dsh-handbook": {
-    "stars": 1046,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 1048,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "browser-use/macos-harness": {
+    "stars": 1025,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "rome-os/rome": {
     "stars": 1024,
-    "at": "2026-12-01T16:59:54.123Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Harvil1/codeAgent": {
     "stars": 1013,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "rome-os/rome": {
-    "stars": 1011,
-    "at": "2026-12-01T16:59:54.123Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "XHToken/Spark-X2.6": {
-    "stars": 947,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 948,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Aisland-SJL/dsh-worktable": {
-    "stars": 904,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 910,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "himovo/movo": {
-    "stars": 810,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "langchain-ai/design-agent": {
-    "stars": 784,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 813,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "AFK-surf/Comma": {
-    "stars": 781,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 796,
+    "at": "2026-12-02T22:23:09.461Z"
   },
-  "w01fb0ss/PiBot": {
-    "stars": 777,
-    "at": "2026-12-01T16:59:54.123Z"
+  "langchain-ai/design-agent": {
+    "stars": 789,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "robosimstudio/robosimstudio": {
-    "stars": 735,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "teng-lin/weread-omni": {
-    "stars": 717,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 742,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "lencx/Minke": {
-    "stars": 705,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 707,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "whitelonng/dshcode": {
     "stars": 704,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "LivXue/dsh-plugin-shop": {
-    "stars": 665,
-    "at": "2026-12-01T16:59:54.123Z"
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "aa1143/NamiAgent": {
-    "stars": 651,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 674,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "LivXue/dsh-plugin-shop": {
+    "stars": 666,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "criptogus/HermesOffice": {
-    "stars": 642,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 644,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "abacusai/abacusai-bot": {
-    "stars": 640,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 642,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "jiabaobei/memory-bridge": {
-    "stars": 609,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 612,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Kai-Jungsthoefel/SOMA": {
-    "stars": 588,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 590,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Sidiora-Labs/hyperfide-oss": {
-    "stars": 584,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 583,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "dshplugin/dsh-plugin-hub": {
-    "stars": 576,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 578,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "pinganbbOvO/ai-companion-kit": {
-    "stars": 574,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 573,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Jaxton07/percho": {
-    "stars": 555,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 556,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "LodyAI/lody-ios": {
-    "stars": 535,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 536,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "aerovato/operator-memory": {
+    "stars": 531,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "Merit-Systems/OpenInstinct": {
+    "stars": 504,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "wheresryan22/anatomy": {
-    "stars": 30005,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 30203,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "deepseek-ai/dsh-superagent-prototype": {
-    "stars": 24976,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 25037,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 24822,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 24835,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "lexmount/moli": {
-    "stars": 24774,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 24816,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "google/elephant-goldfish-model": {
-    "stars": 24354,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 24583,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "amosblomqvist/learnharness": {
-    "stars": 14226,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 14685,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "janestreet/agent_skills": {
-    "stars": 13434,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 14107,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "nightly-labs/openbot": {
-    "stars": 13266,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 13719,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Jakeschincariol/instagram-agent-skill": {
-    "stars": 10923,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 11306,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "miqdadbadjuber/anti-slop": {
-    "stars": 10585,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 10693,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "wangzan101/Mika": {
-    "stars": 10541,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10648,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "openfilm/openfilm": {
-    "stars": 10037,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 10170,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "zai-org/ZCode": {
-    "stars": 9010,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 9029,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "elysia395/dsh-wallpaper-engine": {
-    "stars": 8548,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8641,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "bojieli/ai-infra-book": {
-    "stars": 8506,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 8532,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Jakeschincariol/youtube-agent-skill": {
-    "stars": 8323,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 8506,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "kaankiziltug/logo-design-skill": {
-    "stars": 8255,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8376,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Oldcircle/geo-sleuth": {
-    "stars": 8006,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8087,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Human-Agent-Society/reef": {
-    "stars": 7567,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 7563,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Louis-CFM/coucou": {
-    "stars": 7535,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7556,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "eternityspring/shuohao-skills": {
-    "stars": 7398,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7442,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "s1dashu/ip-as-logo-skill": {
-    "stars": 6760,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 6787,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "QingYunA/answer-me-with-html": {
-    "stars": 6756,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 6783,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "CopilotKit/openfuse": {
-    "stars": 6632,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 6645,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "monid-ai/monid": {
-    "stars": 5993,
-    "at": "2026-12-01T16:59:54.123Z"
-  },
-  "simplexai-labs/linger": {
-    "stars": 5692,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "bowenliang123/dsh-context": {
-    "stars": 5646,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "nateherkai/scroll-craft": {
-    "stars": 5623,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5818,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "Jakeschincariol/founder-skill": {
-    "stars": 5614,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5767,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "expo/exact": {
-    "stars": 5582,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5742,
+    "at": "2026-12-02T22:23:09.461Z"
+  },
+  "bowenliang123/dsh-context": {
+    "stars": 5677,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "nateherkai/scroll-craft": {
+    "stars": 5675,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jiwoochris/artex-global": {
-    "stars": 5519,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5622,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "ApodexAI/FrontierAgent": {
-    "stars": 5455,
-    "at": "2026-12-01T16:59:54.123Z"
+    "stars": 5459,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "omdsh-dev/DSH-better-sidebar": {
-    "stars": 5404,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5410,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "omnirush-ai/omnirush-gui": {
+    "stars": 5155,
+    "at": "2026-12-02T22:23:09.461Z"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "stars": 156846,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 157588,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "addyosmani/agent-skills": {
-    "stars": 121797,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 122098,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Egonex-AI/Understand-Anything": {
-    "stars": 95083,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 95201,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cathrynlavery/diagram-design": {
-    "stars": 76978,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 77835,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Gathin23/cleanyourtv": {
-    "stars": 62373,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 62630,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "emilkowalski/skills": {
-    "stars": 61797,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 62174,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "router-for-me/CLIProxyAPI": {
-    "stars": 59831,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 59907,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Imbad0202/academic-research-skills": {
-    "stars": 59263,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 59419,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "obsidianmd/obsidian-skills": {
-    "stars": 55540,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 55845,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "luongnv89/claude-howto": {
-    "stars": 47764,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 47793,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Wei-Shaw/sub2api": {
-    "stars": 46883,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 46935,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "chatboxai/chatbox": {
-    "stars": 42585,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 42604,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "alchaincyf/nuwa-skill": {
+    "stars": 39598,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mksglu/context-mode": {
-    "stars": 34654,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 34699,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nanocoai/nanoclaw": {
-    "stars": 31198,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 31203,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "rohitg00/agentmemory": {
-    "stars": 30713,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 30741,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "manaflow-ai/cmux": {
-    "stars": 29048,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 29068,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "getpaseo/paseo": {
-    "stars": 26572,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 26740,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "different-ai/openwork": {
+    "stars": 24657,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ParadevAI/Paradev": {
-    "stars": 17037,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "YishenTu/claudian": {
-    "stars": 16149,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 17083,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "backnotprop/plannotator": {
-    "stars": 16024,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 16201,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "YishenTu/claudian": {
+    "stars": 16162,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "anomalyco/opentui": {
-    "stars": 13971,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 13988,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "openchamber/openchamber": {
-    "stars": 13450,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 13480,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "humanlayer/humanlayer": {
-    "stars": 12982,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 12987,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "alvinunreal/oh-my-opencode-slim": {
-    "stars": 10421,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10433,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HarnessMD/munder-difflin": {
-    "stars": 10276,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10375,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "anbeime/skill": {
-    "stars": 10084,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10125,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Gentleman-Programming/gentle-ai": {
-    "stars": 9697,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9734,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "tryatlas/atlas": {
-    "stars": 9100,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9093,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "zenstory-ai/oh-story-claudecode": {
-    "stars": 9057,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9085,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Devin-AXIS/iPolloWork": {
-    "stars": 7554,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7556,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ZSeven-W/openpencil": {
-    "stars": 7411,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7423,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "internet-court/internet-court-skill": {
-    "stars": 7233,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7237,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "purocean/yn": {
+    "stars": 6782,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Galaxy-Dawn/claude-scholar": {
-    "stars": 6134,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 6138,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "junhoyeo/tokscale": {
-    "stars": 5930,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5941,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "backnotprop/pstack": {
-    "stars": 5624,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5769,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "looplj/axonhub": {
-    "stars": 5512,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5511,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "tiann/hapi": {
-    "stars": 5488,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5494,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "chaitin/MonkeyCode": {
-    "stars": 5411,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "agent-of-empires/agent-of-empires": {
-    "stars": 5264,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "michael-denyer/pstack-claude": {
-    "stars": 5090,
-    "at": "2026-12-01T17:00:34.933Z"
+  "chaitin/MonkeyAI": {
+    "stars": 5421,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Folkbench/folkbench": {
-    "stars": 5037,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5298,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "agent-of-empires/agent-of-empires": {
+    "stars": 5286,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "michael-denyer/pstack-claude": {
+    "stars": 5147,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "darrenhinde/OpenAgentsControl": {
     "stars": 4994,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "0xNyk/council-of-high-intelligence": {
-    "stars": 4936,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4939,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "spacering-net/codeg": {
-    "stars": 4797,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4817,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "lennney/stop-that-shit": {
-    "stars": 4150,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4162,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Javis603/token-monitor": {
-    "stars": 4041,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4068,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "samber/cc-skills-golang": {
-    "stars": 4019,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4032,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "anywhere-labs/Agents-Anywhere": {
-    "stars": 3900,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "golutra/golutra": {
-    "stars": 3892,
-    "at": "2026-12-01T17:00:34.933Z"
+  "anthropics/skills": {
+    "stars": 203619,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nexu-io/open-design": {
-    "stars": 110568,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 110757,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mvanhorn/last30days-skill": {
-    "stars": 78743,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 79525,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "alibaba/open-code-review": {
-    "stars": 57669,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 57894,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "reactive-resume/reactive-resume": {
-    "stars": 46270,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 46314,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "davila7/claude-code-templates": {
-    "stars": 34627,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 34711,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "topoteretes/cognee": {
-    "stars": 33780,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 33809,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "googleworkspace/cli": {
-    "stars": 32593,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 32611,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "alchaincyf/huashu-design": {
-    "stars": 31402,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 31520,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "alirezarezvani/claude-skills": {
-    "stars": 30759,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 30825,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "yikart/AiToEarn": {
-    "stars": 28941,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 28980,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "NVIDIA/SkillSpector": {
-    "stars": 28406,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 28584,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "JimLiu/baoyu-skills": {
-    "stars": 28124,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 28161,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "pascalorg/editor": {
-    "stars": 25926,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 25952,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "citrolabs/ego-lite": {
-    "stars": 25568,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 25875,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Vincentwei1021/video-shotcraft": {
-    "stars": 24019,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 24275,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "lemomo-ai/lemo-opuscar": {
-    "stars": 23579,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 24217,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "KKKKhazix/khazix-skills": {
-    "stars": 22740,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 22769,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "eclipse-theia/theia": {
-    "stars": 21800,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 21801,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "microsoft/SkillOpt": {
-    "stars": 19487,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 19522,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dreammis/social-auto-upload": {
-    "stars": 17165,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 17199,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "eigent-ai/eigent": {
-    "stars": 15945,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "JuneYaooo/rea-video": {
-    "stars": 15329,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 15956,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "tw93/Mole": {
-    "stars": 76805,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 76954,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "volcengine/OpenViking": {
-    "stars": 43101,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 43149,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "DayuanJiang/next-ai-draw-io": {
-    "stars": 37281,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 37314,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "anywhere-labs/dsh-desktop": {
-    "stars": 37161,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 37210,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Molunerfinn/PicGo": {
-    "stars": 27532,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 27536,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "walkinglabs/learn-harness-engineering": {
-    "stars": 26680,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 26754,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "kingcharleslzy-ai/dsh-purge": {
-    "stars": 14306,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 14615,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dsh-market/dsh-market": {
-    "stars": 13950,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 14026,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "MemTensor/MemOS": {
+    "stars": 12563,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dataelement/bisheng": {
-    "stars": 12493,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Tencent/BrowserSkill": {
-    "stars": 10858,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "zhu1090093659/dsh-web": {
-    "stars": 10700,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 12510,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "kunkundi/crossdesk": {
-    "stars": 10332,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10934,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Tencent/BrowserSkill": {
+    "stars": 10884,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "zhu1090093659/dsh-web": {
+    "stars": 10713,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "superdesigndev/treg": {
-    "stars": 10025,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10115,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Fei-Craft/DS-Bot": {
-    "stars": 9557,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9664,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "plastic-labs/honcho": {
-    "stars": 8363,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8372,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "lingfengQAQ/webnovel-writer": {
-    "stars": 8116,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8126,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "PC2005-cloud/dsh-pet": {
-    "stars": 6922,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 6951,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "T-Auto/dsh-ops": {
-    "stars": 6102,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 6125,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "iflytek/skillhub": {
-    "stars": 5513,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5518,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "liustack/modlens": {
-    "stars": 5124,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5137,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "freestylefly/WeChatBridge": {
-    "stars": 2538,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2566,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AgriciDaniel/compass": {
     "stars": 1071,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "WANGXIN-567/weread-book-exporter": {
-    "stars": 1013,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1022,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "w01fb0ss/PiBot": {
+    "stars": 802,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "atlas-vtt/atlas-vtt": {
-    "stars": 706,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 707,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "obsidianmd/knap": {
-    "stars": 700,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 701,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jpzk/opensidian": {
-    "stars": 429,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 431,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "joeseesun/qiaomu-clipper": {
-    "stars": 420,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 419,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "RogelioVillanueva93/obsidian-utility": {
-    "stars": 356,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 338,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "treeblue1137/obsidian-14-catalyst": {
+    "stars": 318,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "seacen/meetcap": {
     "stars": 306,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "PathGao/MoonDigest": {
-    "stars": 298,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "joeseesun/qiaomu-book-reader-legacy": {
-    "stars": 242,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 299,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "yeshimei/bz": {
-    "stars": 238,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 248,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "treeblue1137/obsidian-14-catalyst": {
-    "stars": 217,
-    "at": "2026-12-01T17:00:34.933Z"
+  "joeseesun/qiaomu-book-reader-legacy": {
+    "stars": 241,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "schmayterling/hibi": {
     "stars": 214,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "llm-xiaoye/douyin-to-obsidian": {
     "stars": 211,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ellimist-afk/handwriting": {
-    "stars": 184,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "gda394995-design/voice-notes-pipeline": {
-    "stars": 165,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 186,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "yuanshengbo8-sketch/douyin-fav-study": {
+    "stars": 165,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "gda394995-design/voice-notes-pipeline": {
     "stars": 164,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "sunkeke-ai/Life-Compass-Obsidian-CN": {
     "stars": 155,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "llm-xiaoye/cc-connect-obsidian-knowledge-import": {
     "stars": 155,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "XY-code1/Nexora": {
-    "stars": 152,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 153,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "llm-xiaoye/cc-connect-dy-author": {
     "stars": 147,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Awaker-OTE/readingspace-mn": {
     "stars": 145,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "szdytom/markview": {
-    "stars": 137,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 139,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "williamwasen/second-brain-black-hole": {
+    "stars": 128,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "joeseesun/qiaomu-cover-fonts": {
     "stars": 127,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "saksham10arora-dotcom/everything-claude-codex": {
-    "stars": 123,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "williamwasen/second-brain-black-hole": {
-    "stars": 123,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 125,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "harrywang/suzuri": {
-    "stars": 116,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 119,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "pju-hoge/a-letter-to-junior-agents": {
+    "stars": 107,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "evergreen-it-dev/folio": {
     "stars": 106,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "wangkefan0309-ui/guanlan": {
     "stars": 102,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "nol00p/Shoin": {
+    "stars": 102,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "IvenKooLab/loci": {
     "stars": 101,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "pju-hoge/a-letter-to-junior-agents": {
-    "stars": 100,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "nol00p/Shoin": {
-    "stars": 100,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ahonn/markraft": {
-    "stars": 98,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 99,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "sventmueller/splat": {
-    "stars": 96,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 98,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Forrest404/unidex": {
+    "stars": 87,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "gavishap/omnia-vault": {
     "stars": 84,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Forrest404/unidex": {
-    "stars": 84,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Yi-luo-hua/obsidian-adjustable-media": {
     "stars": 81,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "xtenlab/obsidian-writing-buddy": {
     "stars": 80,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "joeseesun/qiaomu-jot": {
     "stars": 79,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "398894496-arch/KRouter": {
     "stars": 79,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jdpolasky/chief-of-staff-2": {
-    "stars": 76,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 77,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "JackyGaoym/obsidian-media-library-template": {
     "stars": 75,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "joeseesun/qiaomu-home": {
-    "stars": 72,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "google/artemis": {
-    "stars": 18316,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 18350,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Minireel/HGhub": {
-    "stars": 12548,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 12674,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "RoutineMiku/apkstart": {
-    "stars": 10853,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 11058,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ersinkoc/phonebox": {
-    "stars": 9880,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10692,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "rddmwmddr/android-ad-cleaner": {
-    "stars": 9220,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9255,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8560,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8573,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "thtbee/nectarlink": {
-    "stars": 8069,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8324,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jhaizhou-ops/d2r-mobile": {
-    "stars": 5414,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5424,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "InukaAsith/TwinDesk": {
-    "stars": 5221,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5330,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AhmadHassan-BTed/MotionShot": {
-    "stars": 4609,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4605,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "net-merge/net-merge": {
-    "stars": 4476,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4576,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "wquguru/cicada": {
-    "stars": 3983,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4081,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Verlintas/NOIR": {
-    "stars": 3794,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3806,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Leviidev/Husk": {
-    "stars": 3637,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3653,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "imxieyi/Kernarium": {
-    "stars": 3276,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3337,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "pierridotite/mobile-agent-testers": {
-    "stars": 2991,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3205,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "maxrave-dev/kotlin-footguns": {
-    "stars": 2895,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2935,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "3641397194-wq/gpt6-Astra": {
-    "stars": 2567,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "kota-zo/Orpheon": {
-    "stars": 2422,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2577,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "man15h/tellyscope": {
-    "stars": 2412,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "flectar/mail": {
-    "stars": 2098,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "InlitX/GymMane": {
-    "stars": 2042,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2559,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "biolend83/tubehaus": {
-    "stars": 2036,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2467,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "kota-zo/Orpheon": {
+    "stars": 2432,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "flectar/mail": {
+    "stars": 2111,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "InlitX/GymMane": {
+    "stars": 2058,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ybblab/Jiumi": {
-    "stars": 1982,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2032,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Akshayykadam/PixelBoard": {
-    "stars": 1907,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1934,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "chadyi/StudyOnTV": {
-    "stars": 1898,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1903,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ch6vip/novel-sound": {
-    "stars": 1881,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1899,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "zephyr4123/snug": {
-    "stars": 1702,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1761,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "metasequoiaime/msime": {
-    "stars": 1533,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1552,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "Dusk4906/heroes3-open-source-game-engine": {
-    "stars": 1302,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "wangzhishou/OneBox": {
-    "stars": 1221,
-    "at": "2026-12-01T17:00:34.933Z"
+  "margelo/nitro-ui": {
+    "stars": 1321,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "NihilDigit/piko": {
-    "stars": 1193,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1239,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "wangzhishou/OneBox": {
+    "stars": 1226,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "wasi-master/wmkeyboard": {
-    "stars": 1178,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "kelai141/dsh-mobile-apk": {
-    "stars": 1160,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "BareBrowser/bare-browser": {
-    "stars": 1146,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "jackwener/DSH-Android": {
-    "stars": 1123,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "CluvexStudio/ZedSecure": {
-    "stars": 1104,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1191,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "21stware/bowel": {
-    "stars": 1104,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1178,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "kelai141/dsh-mobile-apk": {
+    "stars": 1167,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "BareBrowser/bare-browser": {
+    "stars": 1156,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "jackwener/DSH-Android": {
+    "stars": 1138,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "CluvexStudio/ZedSecure": {
+    "stars": 1110,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Zfinix/eleven": {
     "stars": 1047,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "saya-ch/dsh-mobile": {
-    "stars": 1031,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1043,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nomily-ai/nomily-app": {
-    "stars": 1018,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1017,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "SIRENA-Core/Tyranor-Next": {
-    "stars": 1009,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1017,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "nsgo-dev/nsgo": {
-    "stars": 921,
-    "at": "2026-12-01T17:00:34.933Z"
+  "YashwanthKamireddi/Skykeep": {
+    "stars": 1010,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "panel-assistant/ha-integration": {
-    "stars": 909,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 999,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "JuneYaooo/rea-video": {
+    "stars": 15682,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "boyang-hu/website-rebuild-skill": {
-    "stars": 1843,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1846,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Caho1/open-claude-ui": {
-    "stars": 1808,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1813,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ADWMC/helm-d": {
-    "stars": 1626,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1650,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "MyLuxy/overdrive": {
-    "stars": 1437,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1445,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "2akouwu/reverify": {
-    "stars": 1357,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "teakcode837/skyrim-together-multiplayer": {
-    "stars": 1303,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1358,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dansugc/reverse-engineer-marketing": {
-    "stars": 1291,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Wispbyte8777/unreal-engine-lua-modding-toolkit": {
-    "stars": 1290,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1353,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "TIGER-AI-Lab/WebsiteBench": {
-    "stars": 877,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 905,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cauliflowermossgrape/idrive7-8-ssh-root": {
-    "stars": 672,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "1llu50ry/Decompile": {
-    "stars": 633,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "chris-ritsen/samsung-tv-root": {
-    "stars": 625,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 675,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "erkamyaman/rea-games": {
-    "stars": 621,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 646,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "1llu50ry/Decompile": {
+    "stars": 635,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "chris-ritsen/samsung-tv-root": {
+    "stars": 626,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "starman-tech/Mousepods": {
-    "stars": 583,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 585,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ResistanceTo/MiniWatts": {
-    "stars": 577,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 583,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Jakeschincariol/console-skill": {
+    "stars": 530,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "emirmrkaljevic/usb-rea": {
+    "stars": 528,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "FH1-ReImagined/ForzaHorizon1-ReImagined": {
+    "stars": 524,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "shinthink/blitzstrike": {
     "stars": 523,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "FH1-ReImagined/ForzaHorizon1-ReImagined": {
-    "stars": 519,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Jakeschincariol/console-skill": {
-    "stars": 516,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "emirmrkaljevic/usb-rea": {
-    "stars": 507,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Fanqi89/dsh-craft-anything": {
-    "stars": 486,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 496,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "abedegno/borland-reborn": {
-    "stars": 459,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 474,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Re13orn/IPA-Decrypt": {
+    "stars": 464,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ejfkdev/ddc": {
     "stars": 442,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "Re13orn/IPA-Decrypt": {
-    "stars": 427,
-    "at": "2026-12-01T17:00:34.933Z"
+  "adonis-singh/re4": {
+    "stars": 415,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "bl4ckr0ss3/knife": {
     "stars": 414,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "adonis-singh/re4": {
-    "stars": 413,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "xiaoguai009/codex-armor-toolkit": {
-    "stars": 377,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dhicoc/dsh-reverse-skill": {
-    "stars": 368,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 382,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "daniel-madrid-07/weeping-of-the-empire": {
-    "stars": 352,
-    "at": "2026-12-01T17:00:34.933Z"
+  "xiaoguai009/codex-armor-toolkit": {
+    "stars": 380,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "TalhaMudo/NFSU2Recomp": {
+    "stars": 357,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jkdansereau/goldeneye-pc-port": {
     "stars": 350,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "TalhaMudo/NFSU2Recomp": {
-    "stars": 350,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "joakimeriksson/fm1-emu": {
-    "stars": 345,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 350,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "daniel-madrid-07/weeping-of-the-empire": {
+    "stars": 349,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "LSPosed/dexsql-release": {
     "stars": 341,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Inverx/Reverse-Archive": {
-    "stars": 335,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 336,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "raulzrrs/letsgo-recomp": {
     "stars": 335,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "alextnetto/res": {
+    "stars": 327,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Minglink/dsh-workflows": {
+    "stars": 324,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mozilla-ai/llamafile": {
-    "stars": 26756,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 26766,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "MakazhanAlpamys/Soup": {
-    "stars": 10995,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 11025,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "LearningCircuit/local-deep-research": {
-    "stars": 9705,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 9721,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "open-multi-agent/open-multi-agent": {
-    "stars": 7091,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7096,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "dograh-hq/dograh": {
-    "stars": 6303,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 6317,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "maziyarpanahi/openmed": {
-    "stars": 5872,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5890,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AienTech/dossier": {
-    "stars": 5578,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5600,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "vinta/pangu.js": {
     "stars": 4866,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "raullenchai/Rapid-MLX": {
-    "stars": 4198,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4212,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "langroid/langroid": {
-    "stars": 4156,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "AtomicBot-ai/atomic-agent": {
-    "stars": 3607,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4157,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "mw00/project-maya": {
-    "stars": 3594,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3632,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "AtomicBot-ai/atomic-agent": {
+    "stars": 3613,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nicedreamzapp/claude-code-local": {
-    "stars": 3566,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3574,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "iamajmeena/neonclipping": {
-    "stars": 3181,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3226,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "opensetlabs/openset-llm": {
-    "stars": 3038,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3192,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "youssofal/MTPLX": {
-    "stars": 2878,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2889,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ddalcu/mlx-serve": {
-    "stars": 2702,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2712,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AtomicBot-ai/Atomic-Chat": {
-    "stars": 2166,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2175,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "axoviq-ai/synthadoc": {
-    "stars": 1959,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Roy3838/Observer": {
-    "stars": 1821,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1958,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "simplexai-labs/PolyStrata": {
-    "stars": 1814,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1869,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Roy3838/Observer": {
+    "stars": 1822,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "razzant/ouroboros": {
-    "stars": 1741,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1746,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "nobodywho-ooo/nobodywho": {
-    "stars": 1717,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1718,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "siddsachar/row-bot": {
-    "stars": 1702,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1701,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "waybarrios/vllm-mlx": {
-    "stars": 1660,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1662,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "peonist-ai/halogen-flash-server": {
-    "stars": 1520,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1535,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "synchopate/llama-modchip": {
-    "stars": 1452,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1456,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "metadist/synaplan": {
-    "stars": 1389,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1439,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "ASCIT31/Dark-Moon": {
-    "stars": 1335,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1340,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HelgeSverre/ollama-gui": {
-    "stars": 1277,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1278,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "sous-labs/songe": {
-    "stars": 1217,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1247,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "hyperionaidev/smolmaxxing": {
+    "stars": 1197,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "wici-ai/inferssd": {
-    "stars": 1195,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1192,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "agents-io/PokeClaw": {
     "stars": 1182,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "hyperionaidev/smolmaxxing": {
-    "stars": 1180,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "jegly/Box": {
-    "stars": 1065,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1074,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "kennss/SiliconScope": {
     "stars": 1046,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "OleksandrChekhovskyi/hax": {
-    "stars": 1023,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 1028,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "vstorm-co/agenticos": {
-    "stars": 949,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 962,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "orneryd/NornicDB": {
     "stars": 937,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Valen-Team/Valen": {
-    "stars": 951,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 954,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cobanov/PS5LM": {
-    "stars": 891,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 890,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "RustingStudio/RustingStrata": {
-    "stars": 613,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 650,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Root0ne/gguf-radar": {
-    "stars": 570,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 622,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "StartLuxLabs/StartLux-Prism": {
     "stars": 562,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "abhi245y/PS5LM-Plus": {
     "stars": 526,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "huawei-csl/MACaQ": {
-    "stars": 403,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 406,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "sudoingX/qwen38-mtp": {
-    "stars": 388,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 389,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "forth288/code-blocks-session-manager": {
-    "stars": 341,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 324,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "affifuddin-hazam/ghost-infer": {
-    "stars": 273,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 271,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Low-Zi-Hong/ESP32s3-LLM-Cluster": {
     "stars": 265,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Video-Rebirth/hyperflow-h3-flash": {
     "stars": 260,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "davidgentry960/flux-1-dev-gguf-portable-x64": {
-    "stars": 248,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 235,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "gaborhood/ldsr-portable": {
-    "stars": 215,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 212,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "HoppouAI/Breeze-TTS-2.cpp": {
-    "stars": 206,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "sophiaharden384/smooth-workflow-local-ai": {
-    "stars": 206,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "meadow73/stable-zero123-fp8": {
-    "stars": 205,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "digestonyx9347/flux-1-dev-local-gguf-forge-webui-x64": {
-    "stars": 181,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 207,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "AbuZar-Ansarii/PocketStrike": {
     "stars": 176,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "digestonyx9347/flux-1-dev-local-gguf-forge-webui-x64": {
+    "stars": 172,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "truespar/paddock": {
     "stars": 170,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "fletcherthyme6133/kohya-ss-gui-local-ai-x64": {
-    "stars": 152,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "madeye/ad-skipper": {
     "stars": 139,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64": {
-    "stars": 137,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Video-Rebirth/ComfyUI-HyperFlow-Flash": {
+    "stars": 137,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64": {
     "stars": 134,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "t4t5/bitcoin-0.1-rebuilt": {
     "stars": 130,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "professorpalmer/mirai-s-ada": {
     "stars": 116,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "yibie/strata-mlx": {
+    "stars": 115,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "kamdavad2152-bit/gpt-6-1-sol-api-budget-guard": {
     "stars": 115,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "yibie/strata-mlx": {
-    "stars": 114,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "balaena01/gguf-neuron-explorer": {
     "stars": 107,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "koelony/qwen3-asr-cantonese-hk": {
-    "stars": 87,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 88,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Eriskii/erisinky": {
+    "stars": 85,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "javierbits/repobeagle": {
+    "stars": 76,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "kouhxp/gutsy": {
     "stars": 76,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "javierbits/repobeagle": {
-    "stars": 75,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "antonellof/frink": {
     "stars": 72,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "Eriskii/erisinky": {
-    "stars": 66,
-    "at": "2026-12-01T17:00:34.933Z"
+  "abdullahhsamir/kllm": {
+    "stars": 64,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "lateos-ai/reflex": {
     "stars": 64,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "abdullahhsamir/kllm": {
-    "stars": 63,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "fulvian/engraft-ngram": {
     "stars": 62,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "sxuff/qwen38-flash-next-dgx-spark": {
     "stars": 60,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cloudpayload/chatpin": {
     "stars": 58,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "slmonker/ComfyUI-MOSS-PromptEnhancer": {
     "stars": 52,
-    "at": "2026-12-01T17:00:34.933Z"
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "patch-gg/pixelfx": {
-    "stars": 10356,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 10579,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "tamaratran/fast-jev-compaction": {
-    "stars": 8036,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 8041,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "haydenschmitty/floorplan": {
-    "stars": 7409,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 7504,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "zhongerxin/iPhone-use": {
-    "stars": 5140,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Arekejoker/qwen21-nsfw-pose-skill": {
-    "stars": 4798,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 5147,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "elvarofficial/teardown": {
-    "stars": 4544,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "nykooi1/vibe-wise": {
-    "stars": 4480,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4594,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "t3dotgg/tstack": {
-    "stars": 4477,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4491,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "nykooi1/vibe-wise": {
+    "stars": 4484,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "yetone/cumora": {
-    "stars": 4253,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4257,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "oil-oil/oil-ui": {
-    "stars": 4170,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4206,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "liguobao/ds-harness-remote": {
-    "stars": 4096,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4145,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Nanako0129/sepia": {
-    "stars": 4000,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "Vincentwei1021/anything2explainer": {
-    "stars": 3775,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4009,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "WhiteBr1ck/agy-powertools": {
-    "stars": 3617,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 4000,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Vincentwei1021/anything2explainer": {
+    "stars": 3822,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "bangtutorial/bang-motion": {
-    "stars": 3385,
-    "at": "2026-12-01T17:00:34.933Z"
-  },
-  "vinzdg/codenotch": {
-    "stars": 3145,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3431,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "oil-oil/oil-motion": {
-    "stars": 3136,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3181,
+    "at": "2026-12-02T22:23:48.818Z"
   },
-  "cclank/lanshu-create-ai-presenter-video": {
-    "stars": 3098,
-    "at": "2026-12-01T17:00:34.933Z"
+  "vinzdg/codenotch": {
+    "stars": 3149,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "NiazMorshed2007/reanimate": {
-    "stars": 3027,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 3103,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "cclank/lanshu-create-ai-presenter-video": {
+    "stars": 3101,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
-    "stars": 2863,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2933,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Rion-Wu-tech/wechat-intelligence-hub": {
-    "stars": 2849,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2853,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "cth9191/animate": {
-    "stars": 2635,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2714,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "Vincentwei1021/video-talkcraft": {
-    "stars": 2633,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2656,
+    "at": "2026-12-02T22:23:48.818Z"
   },
   "soumatheusgomes/vibe-coding-toolkit": {
-    "stars": 2605,
-    "at": "2026-12-01T17:00:34.933Z"
+    "stars": 2606,
+    "at": "2026-12-02T22:23:48.818Z"
+  },
+  "Ansub/tv-detox": {
+    "stars": 2453,
+    "at": "2026-12-02T22:23:48.818Z"
   }
 }

@@ -1,0 +1,2713 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T22:22:44.564Z",
+  "generatedAtLocal": "2026-12-03 06:22",
+  "dateLocal": "2026-12-03",
+  "timezone": "Asia/Kuala_Lumpur",
+  "ai": {
+    "enabled": false,
+    "provider": null,
+    "model": null,
+    "label": "ルールベース要約（AIキー未設定）"
+  },
+  "digest": "2026-12-03 06:22 時点の収集結果です。ゆいまるが次に取り上げそうなのは EL4CTEO/fast-anything、kajisho5/ffmpeg-skill、affaan-m/ECC。GitHub で伸びている AI ツールは affaan-m/ECC、stablyai/orca、heygen-com/hyperframes の 3 件。AI ニュースは 12 件を収集し、うち 12 件が新バージョン・新機能の発表でした。",
+  "tools": [
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "homepage": "https://ecc.tools",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 315273,
+      "starsDelta": 958,
+      "starsPerDay": 782.7,
+      "measured": true,
+      "forks": 46208,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-01-18T00:51:51Z",
+      "pushedAt": "2026-12-01T22:33:12Z",
+      "openIssues": 264,
+      "score": 753.08,
+      "rank": 1,
+      "yuimaruScore": 99,
+      "yuimaruReasons": [
+        "コーディングエージェント／ハーネス（claude code・opencode・codex）",
+        "最近の記事と地続き（skill・claude・opencode）",
+        "すぐ試せる実用ツール",
+        "急上昇中（約783★/日）"
+      ],
+      "headline": "ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor…",
+      "why": "前回計測から +958 スター。JavaScript 製。最終更新 2026-12-01。"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "homepage": "https://orca.dev",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 151524,
+      "starsDelta": 2458,
+      "starsPerDay": 2008.2,
+      "measured": true,
+      "forks": 9738,
+      "language": "TypeScript",
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "pushedAt": "2026-12-02T22:22:48Z",
+      "openIssues": 10449,
+      "score": 2008.13,
+      "rank": 2,
+      "yuimaruScore": 98,
+      "yuimaruReasons": [
+        "コーディングエージェント／ハーネス（claude code・codex・fleet of）",
+        "最近の記事と地続き（claude・desktop）",
+        "すぐ試せる実用ツール",
+        "急上昇中（約2008★/日）"
+      ],
+      "headline": "orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "why": "前回計測から +2458 スター。TypeScript 製。最終更新 2026-12-02。"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "homepage": "https://hyperframes.studio",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 94743,
+      "starsDelta": 801,
+      "starsPerDay": 654.4,
+      "measured": true,
+      "forks": 8894,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg"
+      ],
+      "license": "Apache-2.0",
+      "createdAt": "2026-03-10T01:51:06Z",
+      "pushedAt": "2026-12-02T22:16:59Z",
+      "openIssues": 320,
+      "score": 654.29,
+      "rank": 3,
+      "yuimaruScore": 98,
+      "yuimaruReasons": [
+        "コーディングエージェント／ハーネス（claude code・codex・skills）",
+        "最近の記事と地続き（skill・claude）",
+        "すぐ試せる実用ツール",
+        "急上昇中（約654★/日）"
+      ],
+      "headline": "hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
+      "why": "前回計測から +801 スター。TypeScript 製。最終更新 2026-12-02。"
+    }
+  ],
+  "news": [
+    {
+      "rank": 1,
+      "title": "huggingface/transformers v5.25.0",
+      "titleJa": "huggingface/transformers v5.25.0",
+      "summary": "# Release v5.25.0\r\n\r\n\r\n## New Model additions\r\n\r\n### Ergo\r\n\r\n<img width=\"1436\" height=\"772\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5472941…",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-01T18:05:19.000Z",
+      "tags": [
+        "version",
+        "feature",
+        "model",
+        "business",
+        "research"
+      ],
+      "score": 85.8,
+      "yuimaruScore": 76,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "huggingface/transformers v5.25.1",
+      "titleJa": "huggingface/transformers v5.25.1",
+      "summary": "# Patch release v5.25.1\r\n\r\nA mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:\r\n\r\n- Honor tokenizer-configured con…",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T17:30:34.000Z",
+      "tags": [
+        "version",
+        "model"
+      ],
+      "score": 77.6,
+      "yuimaruScore": 47,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "comfyanonymous/ComfyUI v0.47.0",
+      "titleJa": "comfyanonymous/ComfyUI v0.47.0",
+      "summary": "## What's Changed\r\n* Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918\r\n* Preserve frontend contract evide…",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T04:46:26.000Z",
+      "tags": [
+        "version",
+        "feature",
+        "model",
+        "business"
+      ],
+      "score": 83.2,
+      "yuimaruScore": 23,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "openai/openai-python v3.62.0",
+      "titleJa": "openai/openai-python v3.62.0",
+      "summary": "## [3.62.0](https://github.com/openai/openai-python/compare/v3.61.0...v3.62.0) (2026-12-01)\n\n\n### Features\n\n* **api:** add health alert rules and notification…",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-01T22:57:00.000Z",
+      "tags": [
+        "version",
+        "feature",
+        "model"
+      ],
+      "score": 64.3,
+      "yuimaruScore": 46,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "anthropics/anthropic-sdk-python v2.16.0",
+      "titleJa": "anthropics/anthropic-sdk-python v2.16.0",
+      "summary": "### Features\n\n* **api:** add support for Claude Managed Agents on Amazon Bedrock\n* **api:** add the storage_not_ready error code\n* **tools:** add `max_concurre…",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-01T16:38:55.000Z",
+      "tags": [
+        "version",
+        "feature",
+        "model",
+        "business"
+      ],
+      "score": 61.1,
+      "yuimaruScore": 46,
+      "novelty_evidence": {
+        "referenceDiff": true,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分あり・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "anthropics/anthropic-sdk-python v2.15.0",
+      "titleJa": "anthropics/anthropic-sdk-python v2.15.0",
+      "summary": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add th…",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-11-30T19:30:21.000Z",
+      "tags": [
+        "version",
+        "feature",
+        "model"
+      ],
+      "score": 54.6,
+      "yuimaruScore": 49,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": true,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "n8n-io/n8n n8n@3.4.2",
+      "titleJa": "n8n-io/n8n n8n@3.4.2",
+      "summary": "## [3.4.2](https://github.com/n8n-io/n8n/compare/n8n@3.4.1...n8n@3.4.2) (2026-12-02)\n\n\n### Bug Fixes\n\n* **core:** Raise a pulled workflow redaction policy to t…",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T08:19:54.000Z",
+      "tags": [
+        "version",
+        "business"
+      ],
+      "score": 69,
+      "yuimaruScore": 8,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "openai/openai-python v3.62.2",
+      "titleJa": "openai/openai-python v3.62.2",
+      "summary": "## [3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)\n\n\n### Bug Fixes\n\n* **api:** support websockets 17 in the realtime e…",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T02:35:18.000Z",
+      "tags": [
+        "version"
+      ],
+      "score": 66.1,
+      "yuimaruScore": 10,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "openai/openai-python v3.62.1",
+      "titleJa": "openai/openai-python v3.62.1",
+      "summary": "## [3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)\n\n\n### Chores\n\n* upgrade ty to 1.0.0 ([#4356](https://github.com/ope…",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T01:22:18.000Z",
+      "tags": [
+        "version"
+      ],
+      "score": 65.5,
+      "yuimaruScore": 10,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "n8n-io/n8n v2",
+      "titleJa": "n8n-io/n8n v2",
+      "summary": "## [2.50.6](https://github.com/n8n-io/n8n/compare/n8n@2.50.5...n8n@2.50.6) (2026-12-02)\n\n\n### Bug Fixes\n\n* **core:** Check display value types when resolving a…",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "discussion": null,
+      "source": "GitHub Releases",
+      "sourceType": "release",
+      "publishedAt": "2026-12-02T08:19:04.000Z",
+      "tags": [
+        "version",
+        "feature"
+      ],
+      "score": 63,
+      "yuimaruScore": 10,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "titleJa": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announ…",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "discussion": null,
+      "source": "The Verge AI",
+      "sourceType": "feed",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "tags": [
+        "release"
+      ],
+      "score": 50.8,
+      "yuimaruScore": 36,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "titleJa": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.…",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "discussion": null,
+      "source": "The Verge AI",
+      "sourceType": "feed",
+      "publishedAt": "2026-12-02T19:01:43.000Z",
+      "tags": [
+        "release",
+        "model"
+      ],
+      "score": 56.3,
+      "yuimaruScore": 22,
+      "novelty_evidence": {
+        "referenceDiff": false,
+        "ablation": false,
+        "reproductionSteps": false,
+        "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+      }
+    }
+  ],
+  "frontier": {
+    "tiers": {
+      "oss": {
+        "label": "オープンソース",
+        "short": "OSS",
+        "note": "コミュニティ・大学・個人が出していて、誰でも中身（コード・重み・データ）を使えるもの"
+      },
+      "bigtech": {
+        "label": "大手",
+        "short": "大手",
+        "note": "巨大テック企業・国家級ラボの公式発表。中身はクローズド中心"
+      },
+      "hybrid": {
+        "label": "どっちつかず",
+        "short": "中間",
+        "note": "大手のオープンウェイト／OSS、研究所・スタートアップ、査読前論文・学術誌・専門メディアなど、OSSとも大手とも言い切れないもの"
+      }
+    },
+    "domains": [
+      {
+        "id": "ai-models",
+        "label": "基盤モデル（LLM・マルチモーダル）",
+        "short": "基盤モデル",
+        "digest": "OSS 6件・中間 5件・大手 1件。いちばん強いシグナルは「firecrawl/firecrawl」（GitHub）。",
+        "tierCounts": {
+          "oss": 6,
+          "hybrid": 5,
+          "bigtech": 1
+        },
+        "candidates": 399,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "affaan-m/ECC",
+            "titleJa": "affaan-m/ECC",
+            "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor…",
+            "body": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "url": "https://github.com/affaan-m/ECC",
+            "source": "GitHub",
+            "publishedAt": "2026-12-01T22:33:12Z",
+            "score": 752.7,
+            "stars": 315273,
+            "starsDelta": 958,
+            "starsPerDay": 782.3,
+            "language": "JavaScript",
+            "license": "MIT",
+            "yuimaruScore": 99,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "Ebony-Vinyl/dsh-our-free-model",
+            "titleJa": "Ebony-Vinyl/dsh-our-free-model",
+            "summary": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API…",
+            "body": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "source": "GitHub",
+            "publishedAt": "2026-11-30T08:02:53Z",
+            "score": 753,
+            "stars": 92921,
+            "starsDelta": 812,
+            "starsPerDay": 663.1,
+            "language": "JavaScript",
+            "license": null,
+            "yuimaruScore": 96,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "firecrawl/firecrawl",
+            "titleJa": "firecrawl/firecrawl",
+            "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+            "body": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T15:41:06Z",
+            "score": 843.6,
+            "stars": 215330,
+            "starsDelta": 1045,
+            "starsPerDay": 853,
+            "language": "TypeScript",
+            "license": "AGPL-3.0",
+            "yuimaruScore": 60,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "hybrid",
+            "title": "baidu/Unlimited-SVG",
+            "titleJa": "baidu/Unlimited-SVG",
+            "summary": "image-text-to-text transformers safetensors deepseek_vl_v2 feature-extraction baidu vision-language image-text-to-text custom_code license:mit region:us",
+            "body": "image-text-to-text transformers safetensors deepseek_vl_v2 feature-extraction baidu vision-language image-text-to-text custom_code license:mit region:us",
+            "url": "https://huggingface.co/baidu/Unlimited-SVG",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-11-25T03:40:42.000Z",
+            "score": 139,
+            "likes": 1316,
+            "downloads": 5610,
+            "pipeline": "image-text-to-text",
+            "yuimaruScore": 43,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "oss",
+            "title": "thinkingmachines/Inkling-2-Mini",
+            "titleJa": "thinkingmachines/Inkling-2-Mini",
+            "summary": "image-text-to-text transformers safetensors inkling2_loop image-text-to-text conversational moe license:apache-2.0 eval-results endpoints_compatible 8-bit mode…",
+            "body": "image-text-to-text transformers safetensors inkling2_loop image-text-to-text conversational moe license:apache-2.0 eval-results endpoints_compatible 8-bit modelopt region:us",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-11-17T00:26:57.000Z",
+            "score": 138,
+            "likes": 3884,
+            "downloads": 286752,
+            "pipeline": "image-text-to-text",
+            "yuimaruScore": 25,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "oss",
+            "title": "comfyanonymous/ComfyUI v0.47.0",
+            "titleJa": "comfyanonymous/ComfyUI v0.47.0",
+            "summary": "## What's Changed\r\n* Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918\r\n* Preserve frontend contract evide…",
+            "body": "## What's Changed\r\n* Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918\r\n* Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/17173\r\n* [Partner Nodes] feat(Tripo): add Smart UV node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17827\r\n* [Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17854\r\n* Update workflow templates to v0.11.112 by @comfyui-…",
+            "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+            "source": "GitHub Releases",
+            "publishedAt": "2026-12-02T04:46:26.000Z",
+            "score": 42.1,
+            "yuimaruScore": 23,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "The demand for frontier intelligence",
+            "titleJa": "The demand for frontier intelligence",
+            "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+            "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+            "source": "OpenAI",
+            "publishedAt": "2026-12-02T20:00:00.000Z",
+            "score": 43.2,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+            "titleJa": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+            "summary": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+            "body": "",
+            "url": "https://bel.belfortlabs.com",
+            "source": "Hacker News",
+            "publishedAt": "2026-11-30T22:27:19Z",
+            "score": 40.4,
+            "discussion": "https://news.ycombinator.com/item?id=50707490",
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "SubQSavant: 4M Context Window LLM",
+            "titleJa": "SubQSavant: 4M Context Window LLM",
+            "summary": "SubQSavant: 4M Context Window LLM",
+            "body": "",
+            "url": "https://subq.ai",
+            "source": "Hacker News",
+            "publishedAt": "2026-12-02T16:21:27Z",
+            "score": 39.7,
+            "discussion": "https://news.ycombinator.com/item?id=50731233",
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+            "titleJa": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+            "summary": "arXiv:2612.00337v1 Announce Type: cross Abstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped,…",
+            "body": "arXiv:2612.00337v1 Announce Type: cross Abstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped, especially in low-resource, non-English domains. Expert validation is costly, LLM judge reliability and self-preference bias remain uncertain, and public benchmarks risk training-data contamination. Purpose: We propose SLED (Systematic LLM Evaluation and Dual-assessment) to jointly assess LLM legal answer quality, judge consistency, and human expert alignment. Methods: SLED is instantiated on Kuwait Labour Law No. 6 of 2010 using 125 co…",
+            "url": "https://arxiv.org/abs/2612.00337",
+            "source": "arXiv cs.CL",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 43.2,
+            "yuimaruScore": 5,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "oss",
+            "title": "Amazon-FMR/Ergo",
+            "titleJa": "Amazon-FMR/Ergo",
+            "summary": "text-generation transformers safetensors ergo text-generation conversational moe coding en base_model:Amazon-FMR/Ergo-bf16 base_model:quantized:Amazon-FMR/Ergo…",
+            "body": "text-generation transformers safetensors ergo text-generation conversational moe coding en base_model:Amazon-FMR/Ergo-bf16 base_model:quantized:Amazon-FMR/Ergo-bf16 license:other eval-results",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-11-23T19:59:25.000Z",
+            "score": 140,
+            "likes": 1562,
+            "downloads": 3035,
+            "pipeline": "text-generation",
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Xing-Audio4.0-ASR Technical Report",
+            "titleJa": "Xing-Audio4.0-ASR Technical Report",
+            "summary": "arXiv:2612.01575v1 Announce Type: new Abstract: Traditional Automatic Speech Recognition (ASR) focuses primarily on verbatim transcription, limiting its abilit…",
+            "body": "arXiv:2612.01575v1 Announce Type: new Abstract: Traditional Automatic Speech Recognition (ASR) focuses primarily on verbatim transcription, limiting its ability to support text normalization, disfluency removal, dialect translation, and contextual adaptation. We introduce Generative Speech Recognition (GSR), an instruction-following, audio-grounded paradigm with four progressive levels: Verbatim Transcription, Normalized Reformulation, Semantic Reformulation, and Speech-Grounded Structuring. Based on GSR, we present Xing-Audio4.0-ASR, a unified speech foundation model integrating a speech enc…",
+            "url": "https://arxiv.org/abs/2612.01575",
+            "source": "arXiv cs.CL",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 40.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ai-agents",
+        "label": "エージェント・開発ハーネス（MCP・コーディングAI）",
+        "short": "エージェント",
+        "digest": "OSS 5件・中間 4件・大手 0件。いちばん強いシグナルは「stablyai/orca」（GitHub）。",
+        "tierCounts": {
+          "oss": 5,
+          "hybrid": 4,
+          "bigtech": 0
+        },
+        "candidates": 45,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "stablyai/orca",
+            "titleJa": "stablyai/orca",
+            "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+            "body": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+            "url": "https://github.com/stablyai/orca",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T22:23:53Z",
+            "score": 2007.7,
+            "stars": 151525,
+            "starsDelta": 2459,
+            "starsPerDay": 2007.7,
+            "language": "TypeScript",
+            "license": "MIT",
+            "yuimaruScore": 98,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "ccch1mneyyy/dsh-Go",
+            "titleJa": "ccch1mneyyy/dsh-Go",
+            "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+            "body": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T22:22:02Z",
+            "score": 884.8,
+            "stars": 36927,
+            "starsDelta": 867,
+            "starsPerDay": 707.9,
+            "language": "Dart",
+            "license": "AGPL-3.0",
+            "yuimaruScore": 96,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "BaaRai/ARTEX",
+            "titleJa": "BaaRai/ARTEX",
+            "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "body": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T22:05:33Z",
+            "score": 1824.6,
+            "stars": 29855,
+            "starsDelta": 1788,
+            "starsPerDay": 1460.4,
+            "language": "Go",
+            "license": "AGPL-3.0",
+            "yuimaruScore": 50,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Show HN: A GUI for polishing the text your coding agent writes",
+            "titleJa": "Show HN: A GUI for polishing the text your coding agent writes",
+            "summary": "Show HN: A GUI for polishing the text your coding agent writes",
+            "body": "",
+            "url": "https://draftmux.raine.dev",
+            "source": "Hacker News",
+            "publishedAt": "2026-12-01T11:29:50Z",
+            "score": 38.4,
+            "discussion": "https://news.ycombinator.com/item?id=50713581",
+            "yuimaruScore": 42,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "oss",
+            "title": "Quoting Josh Dunsterville",
+            "titleJa": "Quoting Josh Dunsterville",
+            "summary": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Buil…",
+            "body": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/neversitdull/status/2127633937069682742\">Josh Dunsterville</a>, responding to <a href=\"https://grok.com/news/cursor-is-now-grok-build\">Cursor is now Grok Build</a></p> <p>Tags: <a href=\"https://simonwillison.net/tags/grok…",
+            "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+            "source": "Simon Willison",
+            "publishedAt": "2026-12-01T16:10:18.000Z",
+            "score": 31.9,
+            "yuimaruScore": 42,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+            "titleJa": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+            "summary": "arXiv:2612.00963v1 Announce Type: cross Abstract: Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent…",
+            "body": "arXiv:2612.00963v1 Announce Type: cross Abstract: Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces. We present SmartGridBench, an AssetOpsBench extension for smart-grid power transformer operations. SmartGridBench pairs a license-clean synthetic transformer fleet with 36 validated transformer-maintenance scenarios and four tool domains: IoT telemetry, fault and maintenance standards, time-series forecasting, and work orders, exp…",
+            "url": "https://arxiv.org/abs/2612.00963",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 35.2,
+            "yuimaruScore": 25,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "How do you build securely when AI is writing more of the code?",
+            "titleJa": "How do you build securely when AI is writing more of the code?",
+            "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The…",
+            "body": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+            "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+            "source": "GitHub Blog (AI/ML)",
+            "publishedAt": "2026-12-02T18:30:34.000Z",
+            "score": 36.7,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "oss",
+            "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+            "titleJa": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+            "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p> My open source projec…",
+            "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p> My open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p> <p><lite-youtube videoid=\"_M0VqicJWqA\" js-api=\"js-api\" title=\"Large CSV imports in Datasette (Datasette A…",
+            "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+            "source": "Simon Willison",
+            "publishedAt": "2026-12-01T23:59:01.000Z",
+            "score": 31.5,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents",
+            "titleJa": "Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents",
+            "summary": "arXiv:2611.38375v1 Announce Type: cross Abstract: Cycle-level DRAM simulators are accurate but slow and hard to integrate into fast, parallel simulators, which…",
+            "body": "arXiv:2611.38375v1 Announce Type: cross Abstract: Cycle-level DRAM simulators are accurate but slow and hard to integrate into fast, parallel simulators, which instead use immediate-response models predicting each request's latency once at admission. Existing immediate-response models rely on simplified formulas that abstract away row-buffer locality, request reordering, and write draining, and manually designing accurate models across DRAM standards is laborious. Our goal is an agentic methodology where large language model (LLM) agents autonomously synthesize fast, accurate, white-box (read…",
+            "url": "https://arxiv.org/abs/2611.38375",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 35.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ai-interp",
+        "label": "解釈可能性・安全性・ステアリング",
+        "short": "解釈・安全性",
+        "digest": "OSS 2件・中間 3件・大手 3件。いちばん強いシグナルは「NandhaKishorM/sthiti」（GitHub）。",
+        "tierCounts": {
+          "oss": 2,
+          "hybrid": 3,
+          "bigtech": 3
+        },
+        "candidates": 77,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "eladlaor/hallucinations-math-lab",
+            "titleJa": "eladlaor/hallucinations-math-lab",
+            "summary": "A research playground: evaluating entropy based methods for hallucination detection in open-weight language models",
+            "body": "A research playground: evaluating entropy based methods for hallucination detection in open-weight language models",
+            "url": "https://github.com/eladlaor/hallucinations-math-lab",
+            "source": "GitHub",
+            "publishedAt": "2026-11-29T11:59:12Z",
+            "score": 51.4,
+            "stars": 182,
+            "starsDelta": 57,
+            "starsPerDay": 46.6,
+            "language": "Python",
+            "license": "MIT",
+            "yuimaruScore": 66,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "NandhaKishorM/sthiti",
+            "titleJa": "NandhaKishorM/sthiti",
+            "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Spa…",
+            "body": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+            "url": "https://github.com/NandhaKishorM/sthiti",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T18:59:05Z",
+            "score": 67.1,
+            "stars": 90,
+            "starsDelta": null,
+            "starsPerDay": 54,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "yuimaruScore": 28,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "hybrid",
+            "title": "microsoft/responsible-ai-toolbox",
+            "titleJa": "microsoft/responsible-ai-toolbox",
+            "summary": "Responsible AI Toolbox is a suite of tools providing model and data exploration and assessment user interfaces and libraries that enable a better understanding…",
+            "body": "Responsible AI Toolbox is a suite of tools providing model and data exploration and assessment user interfaces and libraries that enable a better understanding of AI systems. These interfaces and libraries empower developers and stakeholders of AI systems to develop and monitor AI more responsibly, and take better data-driven actions.",
+            "url": "https://github.com/microsoft/responsible-ai-toolbox",
+            "source": "GitHub",
+            "publishedAt": "2026-12-01T21:59:50Z",
+            "score": 1.6,
+            "stars": 1866,
+            "starsDelta": 2,
+            "starsPerDay": 1.6,
+            "language": "TypeScript",
+            "license": "MIT",
+            "yuimaruScore": 28,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "GPT-6 Astra sabotages AI safety efforts",
+            "titleJa": "GPT-6 Astra sabotages AI safety efforts",
+            "summary": "GPT-6 Astra sabotages AI safety efforts",
+            "body": "",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+            "source": "Hacker News",
+            "publishedAt": "2026-12-01T00:22:15Z",
+            "score": 25.6,
+            "discussion": "https://news.ycombinator.com/item?id=50708911",
+            "yuimaruScore": 25,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+            "titleJa": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+            "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with ind…",
+            "body": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+            "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+            "source": "NVIDIA Blog",
+            "publishedAt": "2026-12-01T10:00:05.000Z",
+            "score": 26.9,
+            "yuimaruScore": 14,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+            "titleJa": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+            "summary": "arXiv:2612.00003v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utili…",
+            "body": "arXiv:2612.00003v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utility on transformers trained on scientific data remains underexplored. We extend the SAE-plus-causal-intervention toolkit to an epigenomics foundation model, EpiBERT, and ask whether it internally encodes a biologically meaningful contrast: in vitro (cell line) vs. in vivo (primary tissue) chromatin context. We train layer-wise Sparse Autoencoders with BatchTopK activations across six matched ATAC-seq conditions spanning blood, liver, and…",
+            "url": "https://arxiv.org/abs/2612.00003",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 35.2,
+            "yuimaruScore": 5,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+            "titleJa": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+            "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecos…",
+            "body": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+            "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+            "source": "NVIDIA Blog",
+            "publishedAt": "2026-12-01T10:00:04.000Z",
+            "score": 26.9,
+            "yuimaruScore": 4,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure",
+            "titleJa": "Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure",
+            "summary": "arXiv:2612.00787v1 Announce Type: new Abstract: Activation steering controls the behavior of large language models (LLMs) by intervening in their internal acti…",
+            "body": "arXiv:2612.00787v1 Announce Type: new Abstract: Activation steering controls the behavior of large language models (LLMs) by intervening in their internal activations. We focus on Directional Ablation, which is a representative approach to suppress refusal behavior by removing the activation component along a Difference-in-Means (DIM) direction between harmful and safe prompts. In this work, we examine Directional Ablation from two perspectives. First, we revisit its conventional origin-based projection and consider the mean activation of safe prompts as an alternative reference point. Second…",
+            "url": "https://arxiv.org/abs/2612.00787",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 32.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": true,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "world-models",
+        "label": "ワールドモデル・フィジカルAI・ロボティクス",
+        "short": "ワールドモデル",
+        "digest": "OSS 5件・中間 6件・大手 1件。いちばん強いシグナルは「inclusionAI/CodeWorldModel」（GitHub）。",
+        "tierCounts": {
+          "oss": 5,
+          "hybrid": 6,
+          "bigtech": 1
+        },
+        "candidates": 267,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "hybrid",
+            "title": "NVIDIA/skills",
+            "titleJa": "NVIDIA/skills",
+            "summary": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG…",
+            "body": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+            "url": "https://github.com/NVIDIA/skills",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T22:18:57Z",
+            "score": 37.6,
+            "stars": 4311,
+            "starsDelta": 46,
+            "starsPerDay": 37.6,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "yuimaruScore": 98,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+            "titleJa": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+            "summary": "arXiv:2612.00389v1 Announce Type: new Abstract: The emergence of autonomous skills in humanoid robots requires a deep integration of multimodal sensory streams…",
+            "body": "arXiv:2612.00389v1 Announce Type: new Abstract: The emergence of autonomous skills in humanoid robots requires a deep integration of multimodal sensory streams and motor control. We present iCub-LeRobot, an open-source framework designed to advance cognitive developmental robotics by bridging the iCub humanoid with the modern LeRobot ecosystem. While the architecture is designed to support MuJoCo, Gazebo, and real-world environments, we validate our pipeline through a single-arm proof-of-concept in MuJoCo. By providing a low-cost VR teleoperation interface, our system enables the generation o…",
+            "url": "https://arxiv.org/abs/2612.00389",
+            "source": "arXiv cs.RO",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 42.2,
+            "yuimaruScore": 50,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "niconielsen32/open-reality-view",
+            "titleJa": "niconielsen32/open-reality-view",
+            "summary": "Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use.",
+            "body": "Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use.",
+            "url": "https://github.com/niconielsen32/open-reality-view",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T02:01:42Z",
+            "score": 62.4,
+            "stars": 127,
+            "starsDelta": null,
+            "starsPerDay": 51.6,
+            "language": "Python",
+            "license": null,
+            "yuimaruScore": 49,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "oss",
+            "title": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+            "titleJa": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+            "summary": "image-to-video comfyui minimax-h3 text-to-video image-to-video model-merge prism int8 w6a8 w4a8 convrot h3-tiny base_model:MiniMaxAI/MiniMax-H3",
+            "body": "image-to-video comfyui minimax-h3 text-to-video image-to-video model-merge prism int8 w6a8 w4a8 convrot h3-tiny base_model:MiniMaxAI/MiniMax-H3",
+            "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-11-24T18:03:27.000Z",
+            "score": 79.6,
+            "likes": 164,
+            "downloads": 0,
+            "pipeline": "image-to-video",
+            "yuimaruScore": 47,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+            "titleJa": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+            "summary": "arXiv:2612.02290v1 Announce Type: cross Abstract: Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specif…",
+            "body": "arXiv:2612.02290v1 Announce Type: cross Abstract: Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring an…",
+            "url": "https://arxiv.org/abs/2612.02290",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 38.2,
+            "yuimaruScore": 44,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "inclusionAI/CodeWorldModel",
+            "titleJa": "inclusionAI/CodeWorldModel",
+            "summary": "inclusionAI/CodeWorldModel",
+            "body": "",
+            "url": "https://github.com/inclusionAI/CodeWorldModel",
+            "source": "GitHub",
+            "publishedAt": "2026-11-30T07:11:54Z",
+            "score": 74.1,
+            "stars": 457,
+            "starsDelta": 80,
+            "starsPerDay": 65.3,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "yuimaruScore": 27,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "oss",
+            "title": "Ashmotv/H3-Style-Transfer-LoRA",
+            "titleJa": "Ashmotv/H3-Style-Transfer-LoRA",
+            "summary": "image-to-video minimax-h3 image-to-video video-to-video lora diffusers ref2va style-transfer comfyui base_model:MiniMaxAI/MiniMax-H3 base_model:adapter:MiniMax…",
+            "body": "image-to-video minimax-h3 image-to-video video-to-video lora diffusers ref2va style-transfer comfyui base_model:MiniMaxAI/MiniMax-H3 base_model:adapter:MiniMaxAI/MiniMax-H3 license:other region:us",
+            "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-11-25T15:44:12.000Z",
+            "score": 88.8,
+            "likes": 154,
+            "downloads": 10248,
+            "pipeline": "image-to-video",
+            "yuimaruScore": 20,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+            "titleJa": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+            "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC W…",
+            "body": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+            "source": "NVIDIA Blog",
+            "publishedAt": "2026-12-02T01:19:00.000Z",
+            "score": 41,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "model",
+            "tier": "oss",
+            "title": "Lightricks/LTX-2.5",
+            "titleJa": "Lightricks/LTX-2.5",
+            "summary": "image-to-video diffusion-single-file image-to-video text-to-video video-to-video image-text-to-video audio-to-video text-to-audio video-to-audio audio-to-audio…",
+            "body": "image-to-video diffusion-single-file image-to-video text-to-video video-to-video image-text-to-video audio-to-video text-to-audio video-to-audio audio-to-audio text-to-audio-video image-to-audio-video image-text-to-audio-video",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "source": "Hugging Face Trending",
+            "publishedAt": "2026-07-23T07:55:24.000Z",
+            "score": 133,
+            "likes": 13769,
+            "downloads": 3059203,
+            "pipeline": "image-to-video",
+            "yuimaruScore": 5,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay",
+            "titleJa": "Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay",
+            "summary": "arXiv:2612.00984v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) models built on large vision-language models (VLMs) are difficult to run within…",
+            "body": "arXiv:2612.00984v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) models built on large vision-language models (VLMs) are difficult to run within the control period on a robot's onboard computer, and executing them on a remote server places the communication delay in the control loop and loads the server in proportion to the query rate. This paper proposes Cloud-assisted Robot Control (CRC), in which a VLM on a remote server cooperates with a small VLA on the robot under the constraint that the robot sends an observation only once per transmission period. The server returns a sma…",
+            "url": "https://arxiv.org/abs/2612.00984",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 38.2,
+            "yuimaruScore": 4,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Enchanted Tools enters liquidation, seeks buyer",
+            "titleJa": "Enchanted Tools enters liquidation, seeks buyer",
+            "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools ent…",
+            "body": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
+            "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
+            "source": "The Robot Report",
+            "publishedAt": "2026-12-02T17:34:07.000Z",
+            "score": 36.4,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+            "titleJa": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+            "summary": "arXiv:2612.00188v1 Announce Type: new Abstract: Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear pa…",
+            "body": "arXiv:2612.00188v1 Announce Type: new Abstract: Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley, or a chair. A common design pairs a learned locomotion policy with a separate upper-body controller, which is convenient as long as the hands carry nothing. Once the hands close on such an object, the arms stay in a posture the locomotion policy may never have seen, and the object pushes back with forces that depend on how the robot moves. We study…",
+            "url": "https://arxiv.org/abs/2612.00188",
+            "source": "arXiv cs.RO",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 42.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "quantum",
+        "label": "量子コンピュータ・量子情報",
+        "short": "量子",
+        "digest": "OSS 1件・中間 7件・大手 1件。いちばん強いシグナルは「Qiskit/qiskit」（GitHub）。",
+        "tierCounts": {
+          "oss": 1,
+          "hybrid": 7,
+          "bigtech": 1
+        },
+        "candidates": 228,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "jcmgray/quimb",
+            "titleJa": "jcmgray/quimb",
+            "summary": "A python library for quantum information and many-body calculations including tensor networks.",
+            "body": "A python library for quantum information and many-body calculations including tensor networks.",
+            "url": "https://github.com/jcmgray/quimb",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T21:44:28Z",
+            "score": 2.5,
+            "stars": 680,
+            "starsDelta": 3,
+            "starsPerDay": 2.5,
+            "language": "Python",
+            "license": null,
+            "yuimaruScore": 5,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "hybrid",
+            "title": "NVIDIA/cuda-quantum",
+            "titleJa": "NVIDIA/cuda-quantum",
+            "summary": "C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows",
+            "body": "C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows",
+            "url": "https://github.com/NVIDIA/cuda-quantum",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T22:09:05Z",
+            "score": 2.5,
+            "stars": 1214,
+            "starsDelta": 3,
+            "starsPerDay": 2.5,
+            "language": "C++",
+            "license": "Apache-2.0",
+            "yuimaruScore": 5,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "hybrid",
+            "title": "Qiskit/qiskit",
+            "titleJa": "Qiskit/qiskit",
+            "summary": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.",
+            "body": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.",
+            "url": "https://github.com/Qiskit/qiskit",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T21:42:57Z",
+            "score": 4.1,
+            "stars": 8012,
+            "starsDelta": 5,
+            "starsPerDay": 4.1,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "yuimaruScore": 4,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
+            "titleJa": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
+            "summary": "Insider Brief PRESS RELEASE — Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum…",
+            "body": "Insider Brief PRESS RELEASE — Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum error correction (QEC) codes with algorithms and test how they will perform on near-term quantum hardware. QEC is widely seen as essential for building fault-tolerant quantum computers, machines that […]",
+            "url": "https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research",
+            "source": "The Quantum Insider",
+            "publishedAt": "2026-12-02T14:18:46.000Z",
+            "score": 44.3,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+            "titleJa": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+            "summary": "Insider Brief Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, accordi…",
+            "body": "Insider Brief Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, according to reports. The company announced the closure in a LinkedIn post after six years of work on quantum simulation and artificial intelligence for drug discovery. “After 6 years trying to push the boundaries of […]",
+            "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery",
+            "source": "The Quantum Insider",
+            "publishedAt": "2026-12-02T22:04:44.000Z",
+            "score": 43.9,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Wireless communications technique improves quantum error correction in simulations",
+            "titleJa": "Wireless communications technique improves quantum error correction in simulations",
+            "summary": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumul…",
+            "body": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.",
+            "url": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+            "source": "Phys.org Quantum",
+            "publishedAt": "2026-12-01T19:40:07.000Z",
+            "score": 36.1,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "Writing quantum code with generative AI",
+            "titleJa": "Writing quantum code with generative AI",
+            "summary": "How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.",
+            "body": "How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.",
+            "url": "https://research.ibm.com/blog/ai-for-quantum-code",
+            "source": "IBM Research",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 33.2,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Two-Way Quantum Capacity Bounds for Phase-Covariant Qubit Channels and Quantum Memories",
+            "titleJa": "Two-Way Quantum Capacity Bounds for Phase-Covariant Qubit Channels and Quantum Memories",
+            "summary": "arXiv:2612.01368v1 Announce Type: new Abstract: We derive upper bounds on qubit communication jointly affected by energy relaxation and dephasing, allowing arb…",
+            "body": "arXiv:2612.01368v1 Announce Type: new Abstract: We derive upper bounds on qubit communication jointly affected by energy relaxation and dephasing, allowing arbitrary adaptive protocols and unlimited two-way classical assistance. Exploiting the symmetry of the noise, we connect the entanglement gained in a channel use to that retained by a two-qubit probe, improving on prior capacity bounds, including for channels with thermal excitation. We then apply these results to quantum memories. For exponential storage models, relaxation and coherence times yield fundamental upper limits on write-reado…",
+            "url": "https://arxiv.org/abs/2612.01368",
+            "source": "arXiv quant-ph",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 43.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Estimating the electrical energy cost of performing arbitrary state preparation using qubits and qudits in integrated photonic circuits",
+            "titleJa": "Estimating the electrical energy cost of performing arbitrary state preparation using qubits and qudits in integrated photonic circuits",
+            "summary": "arXiv:2402.16603v4 Announce Type: replace Abstract: As quantum devices continue to scale up and the hardware requirements for performing useful tasks become cl…",
+            "body": "arXiv:2402.16603v4 Announce Type: replace Abstract: As quantum devices continue to scale up and the hardware requirements for performing useful tasks become clearer, concerns about the energy consumption of these technologies are increasingly pertinent. To establish fundamental operational limits, we evaluate the energy cost of arbitrary quantum state preparation (aQSP) across qudit, gate-based (GBQC), measurement-based (MBQC), and fusion-based (FBQC) architectures on standard programmable integrated photonic circuits utilizing thin-film lithium niobate electro-optic modulators. After outlini…",
+            "url": "https://arxiv.org/abs/2402.16603",
+            "source": "arXiv quant-ph",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 43.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "math-physics",
+        "label": "数理物理・理論物理・AI×数学",
+        "short": "数理物理",
+        "digest": "OSS 3件・中間 6件・大手 0件。いちばん強いシグナルは「bendlang/bend」（GitHub）。",
+        "tierCounts": {
+          "oss": 3,
+          "hybrid": 6,
+          "bigtech": 0
+        },
+        "candidates": 210,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "bendlang/bend",
+            "titleJa": "bendlang/bend",
+            "summary": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
+            "body": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
+            "url": "https://github.com/bendlang/bend",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T10:38:29Z",
+            "score": 37.7,
+            "stars": 26139,
+            "starsDelta": 47,
+            "starsPerDay": 38.4,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "yuimaruScore": 42,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "leanprover/lean4",
+            "titleJa": "leanprover/lean4",
+            "summary": "Lean 4 programming language and theorem prover",
+            "body": "Lean 4 programming language and theorem prover",
+            "url": "https://github.com/leanprover/lean4",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T19:29:11Z",
+            "score": 23.6,
+            "stars": 10606,
+            "starsDelta": 29,
+            "starsPerDay": 23.7,
+            "language": "Lean",
+            "license": "Apache-2.0",
+            "yuimaruScore": 25,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+            "titleJa": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+            "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It…",
+            "body": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+            "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
+            "source": "Quanta Magazine",
+            "publishedAt": "2026-12-02T14:55:39.000Z",
+            "score": 37.5,
+            "yuimaruScore": 22,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "hybrid",
+            "title": "google-deepmind/formal-conjectures",
+            "titleJa": "google-deepmind/formal-conjectures",
+            "summary": "A collection of formalized statements of conjectures in Lean.",
+            "body": "A collection of formalized statements of conjectures in Lean.",
+            "url": "https://github.com/google-deepmind/formal-conjectures",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T20:13:05Z",
+            "score": 3.3,
+            "stars": 1449,
+            "starsDelta": 4,
+            "starsPerDay": 3.3,
+            "language": "Lean",
+            "license": "Apache-2.0",
+            "yuimaruScore": 13,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "oss",
+            "title": "On a Physicist’s Version of Proofs and Prompts",
+            "titleJa": "On a Physicist’s Version of Proofs and Prompts",
+            "summary": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted usin…",
+            "body": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. — T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role […]",
+            "url": "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts",
+            "source": "Terence Tao",
+            "publishedAt": "2026-11-30T23:57:07.000Z",
+            "score": 23.5,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Body-centred cubic and face-centred cubic lattices as minimizers of the three-dimensional Epstein zeta function",
+            "titleJa": "Body-centred cubic and face-centred cubic lattices as minimizers of the three-dimensional Epstein zeta function",
+            "summary": "arXiv:2612.01679v1 Announce Type: new Abstract: Which crystal structure minimizes the energy of identical repelling particles is a classical question in mathem…",
+            "body": "arXiv:2612.01679v1 Announce Type: new Abstract: Which crystal structure minimizes the energy of identical repelling particles is a classical question in mathematical physics. For lattices interacting through an inverse power law $|x|^{-2s}$ the energy is the Epstein zeta function. Sarnak and Str\\\"ombergsson conjectured in 2006 that, among three-dimensional lattices of fixed density, it is minimized by the body-centred cubic (BCC) lattice for $0<s<3/4$ and by the face-centred cubic (FCC) lattice for $s>3/4$, the two lattices exchanging roles at the point fixed by the functional equation. The r…",
+            "url": "https://arxiv.org/abs/2612.01679",
+            "source": "arXiv math-ph",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 37.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Line operators for tubular D3-branes",
+            "titleJa": "Line operators for tubular D3-branes",
+            "summary": "arXiv:2612.00885v1 Announce Type: new Abstract: We discuss the AdS/CFT correspondence between type IIB string theory on $AdS_5\\times S^5$ and four-dimensional…",
+            "body": "arXiv:2612.00885v1 Announce Type: new Abstract: We discuss the AdS/CFT correspondence between type IIB string theory on $AdS_5\\times S^5$ and four-dimensional $N=4$ supersymmetric Yang-Mills theory with gauge group $G=U(N)$, focusing on a tubular D3-brane wrapped on $AdS^2\\times S^2$. It is often claimed that a tubular D3-brane with $k$ units of electric flux on its worldvolume corresponds to a Wilson line operator in the rank-$k$ totally symmetric representation. However, the superconformal index of the fluctuations on the D3-brane does not match the line operator index for the symmetric rep…",
+            "url": "https://arxiv.org/abs/2612.00885",
+            "source": "arXiv hep-th",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 36.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Towards an understanding of the Yang-Mills Existence and Mass Gap problem",
+            "titleJa": "Towards an understanding of the Yang-Mills Existence and Mass Gap problem",
+            "summary": "arXiv:2612.00046v1 Announce Type: new Abstract: Among the seven Millennium Prize Problems posed by the Clay Mathematics Institute, the Yang--Mills problem is a…",
+            "body": "arXiv:2612.00046v1 Announce Type: new Abstract: Among the seven Millennium Prize Problems posed by the Clay Mathematics Institute, the Yang--Mills problem is arguably the least precisely formulated. A quarter-century after its announcement, it remains unclear what constitutes its solution. This non-technical discussion should pave the way towards a mathematically sound and physically meaningful statement of the problem. We also comment on proof strategies. This article continues our work on the Ba{\\l}aban approach to Wilsonian renormalization, initiated several years ago.",
+            "url": "https://arxiv.org/abs/2612.00046",
+            "source": "arXiv math-ph",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 34.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Classical proof of the black hole soft photon theorem",
+            "titleJa": "Classical proof of the black hole soft photon theorem",
+            "summary": "arXiv:2612.00205v1 Announce Type: new Abstract: A soft theorem states that the radiation emitted at low frequency in a scattering process is fixed by the parti…",
+            "body": "arXiv:2612.00205v1 Announce Type: new Abstract: A soft theorem states that the radiation emitted at low frequency in a scattering process is fixed by the particles that enter and leave it. A soft photon theorem of this kind was recently derived near the horizon of a Schwarzschild black hole, from scattering amplitudes. In this paper, we give a classical proof of this theorem using Maxwell's equations in the Schwarzschild background. The radiation of a process near the horizon is fixed by the charges of the incoming and outgoing particles, by their angles, and by whether each moves towards the…",
+            "url": "https://arxiv.org/abs/2612.00205",
+            "source": "arXiv hep-th",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 36.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bio",
+        "label": "バイオ・合成生物学・AI創薬",
+        "short": "バイオ",
+        "digest": "OSS 3件・中間 6件・大手 0件。いちばん強いシグナルは「K-Dense-AI/scientific-agent-skills」（GitHub）。",
+        "tierCounts": {
+          "oss": 3,
+          "hybrid": 6,
+          "bigtech": 0
+        },
+        "candidates": 45,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "K-Dense-AI/scientific-agent-skills",
+            "titleJa": "K-Dense-AI/scientific-agent-skills",
+            "summary": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus…",
+            "body": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+            "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+            "source": "GitHub",
+            "publishedAt": "2026-11-30T09:18:39Z",
+            "score": 114.4,
+            "stars": 59329,
+            "starsDelta": 154,
+            "starsPerDay": 125.7,
+            "language": "Python",
+            "license": "MIT",
+            "yuimaruScore": 92,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "plotly/dash",
+            "titleJa": "plotly/dash",
+            "summary": "Data Apps & Dashboards for Python. No JavaScript Required.",
+            "body": "Data Apps & Dashboards for Python. No JavaScript Required.",
+            "url": "https://github.com/plotly/dash",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T17:31:37Z",
+            "score": 4.9,
+            "stars": 24517,
+            "starsDelta": 6,
+            "starsPerDay": 4.9,
+            "language": "Python",
+            "license": "MIT",
+            "yuimaruScore": 34,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "synthetic-sciences/openscience",
+            "titleJa": "synthetic-sciences/openscience",
+            "summary": "The open-source AI workbench for scientific research",
+            "body": "The open-source AI workbench for scientific research",
+            "url": "https://github.com/synthetic-sciences/openscience",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T20:46:22Z",
+            "score": 4.9,
+            "stars": 4469,
+            "starsDelta": 6,
+            "starsPerDay": 4.9,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "yuimaruScore": 20,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
+            "titleJa": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
+            "summary": "By combining four types of genomic changes, HRD-Fuse captures relationships that conventional tools can miss, offering researchers a broader view of tumor biol…",
+            "body": "By combining four types of genomic changes, HRD-Fuse captures relationships that conventional tools can miss, offering researchers a broader view of tumor biology and platinum-treatment response. The post AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors appeared first on GEN - Genetic Engineering and Biotechnology News .",
+            "url": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors",
+            "source": "GEN News",
+            "publishedAt": "2026-12-01T23:33:55.000Z",
+            "score": 40.4,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "The dynamic genomic prehistory of glacial western Europe",
+            "titleJa": "The dynamic genomic prehistory of glacial western Europe",
+            "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11193-0 Genome sequencing of ancient human material from the late Upper Palaeolithic of sout…",
+            "body": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11193-0 Genome sequencing of ancient human material from the late Upper Palaeolithic of southwestern France reveals a dynamic demographic and cultural landscape, with transient influxes of various ancestries and long-distance connections between different groups.",
+            "url": "https://www.nature.com/articles/s41586-026-11193-0",
+            "source": "Nature News",
+            "publishedAt": "2026-12-02T00:00:00.000Z",
+            "score": 34.5,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Towards large-scale genome editing",
+            "titleJa": "Towards large-scale genome editing",
+            "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11306-9 Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, repl…",
+            "body": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11306-9 Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reconstruction without double-strand breaks, expanding mutation-agnostic therapies, structural gene restoration and virus-independent cell engineering.",
+            "url": "https://www.nature.com/articles/s41586-026-11306-9",
+            "source": "Nature News",
+            "publishedAt": "2026-12-02T00:00:00.000Z",
+            "score": 37.5,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": true,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "China’s Cell Therapy Speed Has a Catch",
+            "titleJa": "China’s Cell Therapy Speed Has a Catch",
+            "summary": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transf…",
+            "body": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve attention before developers commit overseas. The post China’s Cell Therapy Speed Has a Catch appeared first on GEN - Genetic Engineering and Biotechnology News .",
+            "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch",
+            "source": "GEN News",
+            "publishedAt": "2026-12-02T17:00:40.000Z",
+            "score": 37.2,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+            "titleJa": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+            "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
+            "body": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
+            "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials",
+            "source": "STAT News",
+            "publishedAt": "2026-12-02T12:00:00.000Z",
+            "score": 34.5,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Reframing Protein-Corona-Guided Liposome Design through Lipid-Specific Plasma Protein Ranking with a Docking-Pose-Free GNN",
+            "titleJa": "Reframing Protein-Corona-Guided Liposome Design through Lipid-Specific Plasma Protein Ranking with a Docking-Pose-Free GNN",
+            "summary": "arXiv:2504.13853v3 Announce Type: replace Abstract: Protein coronas shape lipid nanoparticle delivery, yet their composition is usually measured after nanopart…",
+            "body": "arXiv:2504.13853v3 Announce Type: replace Abstract: Protein coronas shape lipid nanoparticle delivery, yet their composition is usually measured after nanoparticle preparation, limiting prospective lipid design. We reformulate corona inference as lipid-specific plasma-protein ranking to approximate the relative abundance ordering of adsorbed proteins. We develop a protein-corona-guided framework using GenShin, a geometry-enhanced pose-free graph neural network that scores lipid-protein pairs without requiring intermolecular binding poses. Compound-protein affinity pretraining and fine-tuning…",
+            "url": "https://arxiv.org/abs/2504.13853",
+            "source": "arXiv q-bio.BM",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 33.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": true,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "neuro",
+        "label": "ニューロサイエンス・BCI・ニューロモジュレーション",
+        "short": "ニューロ・BCI",
+        "digest": "OSS 3件・中間 6件・大手 0件。いちばん強いシグナルは「Garinmckayl/anima」（GitHub）。",
+        "tierCounts": {
+          "oss": 3,
+          "hybrid": 6,
+          "bigtech": 0
+        },
+        "candidates": 43,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "Garinmckayl/anima",
+            "titleJa": "Garinmckayl/anima",
+            "summary": "Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semagl…",
+            "body": "Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.  https://pledgeswarm.com/p/anima-00f5",
+            "url": "https://github.com/Garinmckayl/anima",
+            "source": "GitHub",
+            "publishedAt": "2026-11-29T21:00:05Z",
+            "score": 6.4,
+            "stars": 340,
+            "starsDelta": 7,
+            "starsPerDay": 5.7,
+            "language": "JavaScript",
+            "license": "MIT",
+            "yuimaruScore": 90,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+            "titleJa": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+            "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by…",
+            "body": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+            "source": "ScienceDaily Neuroscience",
+            "publishedAt": "2026-12-02T11:57:59.000Z",
+            "score": 36.5,
+            "yuimaruScore": 27,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "fraunhoferportugal/tsfel",
+            "titleJa": "fraunhoferportugal/tsfel",
+            "summary": "Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal, spectral and fractal features for time series classification, regression and signal…",
+            "body": "Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal, spectral and fractal features for time series classification, regression and signal processing in Python",
+            "url": "https://github.com/fraunhoferportugal/tsfel",
+            "source": "GitHub",
+            "publishedAt": "2026-12-01T04:58:46Z",
+            "score": 1.5,
+            "stars": 1120,
+            "starsDelta": 2,
+            "starsPerDay": 1.6,
+            "language": "Python",
+            "license": "BSD-3-Clause",
+            "yuimaruScore": 17,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Science in the open: lessons from the FlyWire connectome",
+            "titleJa": "Science in the open: lessons from the FlyWire connectome",
+            "summary": "Nature Neuroscience, Published online: 02 December 2026; doi:10.1038/s41593-026-02541-4 Large, synapse-resolution connectomes have proven transformative for ne…",
+            "body": "Nature Neuroscience, Published online: 02 December 2026; doi:10.1038/s41593-026-02541-4 Large, synapse-resolution connectomes have proven transformative for neuroscience discovery. Given the resources required to generate them, open sharing is paramount. The FlyWire consortium demonstrated the power of an open approach by making the synaptic wiring diagram of an entire fruit fly brain available for editing and analysis ahead of completion and publication. FlyWire’s model benefited both users and creators of the resource. Future efforts should adopt a similar community-based approach.",
+            "url": "https://www.nature.com/articles/s41593-026-02541-4",
+            "source": "Nature Neuroscience",
+            "publishedAt": "2026-12-02T00:00:00.000Z",
+            "score": 35.5,
+            "yuimaruScore": 13,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "mne-tools/mne-python",
+            "titleJa": "mne-tools/mne-python",
+            "summary": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python",
+            "body": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python",
+            "url": "https://github.com/mne-tools/mne-python",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T21:30:41Z",
+            "score": 1.6,
+            "stars": 3623,
+            "starsDelta": 2,
+            "starsPerDay": 1.6,
+            "language": "Python",
+            "license": "BSD-3-Clause",
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Contrary to news report, Doris Tsao ‘not moving to China’",
+            "titleJa": "Contrary to news report, Doris Tsao ‘not moving to China’",
+            "summary": "The South China Morning Post reported last week that Tsao is opening a new lab in China, but Tsao told The Transmitter that she will remain in California to la…",
+            "body": "The South China Morning Post reported last week that Tsao is opening a new lab in China, but Tsao told The Transmitter that she will remain in California to launch Astera Neuro.",
+            "url": "https://www.thetransmitter.org/community/contrary-to-news-report-doris-tsao-not-moving-to-china",
+            "source": "The Transmitter",
+            "publishedAt": "2026-12-02T20:45:03.000Z",
+            "score": 40.5,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+            "titleJa": "AI reveals why deadly brain cancer may be so difficult to stop",
+            "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. T…",
+            "body": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+            "source": "ScienceDaily Neuroscience",
+            "publishedAt": "2026-12-02T12:25:20.000Z",
+            "score": 33.7,
+            "yuimaruScore": 4,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Noema: Toward a Digital Visual Brain with One Promptable Model",
+            "titleJa": "Noema: Toward a Digital Visual Brain with One Promptable Model",
+            "summary": "arXiv:2612.01183v1 Announce Type: new Abstract: Models of the human brain are typically built and evaluated for individual goals: predicting measured responses…",
+            "body": "arXiv:2612.01183v1 Announce Type: new Abstract: Models of the human brain are typically built and evaluated for individual goals: predicting measured responses to stimuli, decoding perceptual content, or completing a pattern of activity given partial input. However, a true model of the brain should possess all these capabilities, rather than requiring a specific system for each. Here, we introduce Noema, an architecture that unifies these tasks by treating them as different conditional predictions of a single model. Noema is a promptable model that uses one shared Transformer encoder and deco…",
+            "url": "https://arxiv.org/abs/2612.01183",
+            "source": "arXiv q-bio.NC",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 34.2,
+            "yuimaruScore": 3,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Decoupling the clocks of learning and computing in spiking neural networks",
+            "titleJa": "Decoupling the clocks of learning and computing in spiking neural networks",
+            "summary": "arXiv:2611.34381v2 Announce Type: replace-cross Abstract: Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neuron…",
+            "body": "arXiv:2611.34381v2 Announce Type: replace-cross Abstract: Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably an…",
+            "url": "https://arxiv.org/abs/2611.34381",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 32.2,
+            "yuimaruScore": 1,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hardware",
+        "label": "半導体・AIチップ・新素材",
+        "short": "半導体・素材",
+        "digest": "OSS 3件・中間 4件・大手 2件。いちばん強いシグナルは「k2-fsa/sherpa-onnx」（GitHub）。",
+        "tierCounts": {
+          "oss": 3,
+          "hybrid": 4,
+          "bigtech": 2
+        },
+        "candidates": 38,
+        "entries": [
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "logisim-evolution/logisim-evolution",
+            "titleJa": "logisim-evolution/logisim-evolution",
+            "summary": "Digital logic design tool and simulator",
+            "body": "Digital logic design tool and simulator",
+            "url": "https://github.com/logisim-evolution/logisim-evolution",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T05:24:43Z",
+            "score": 7.2,
+            "stars": 8007,
+            "starsDelta": 9,
+            "starsPerDay": 7.4,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "yuimaruScore": 58,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "k2-fsa/sherpa-onnx",
+            "titleJa": "k2-fsa/sherpa-onnx",
+            "summary": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet conn…",
+            "body": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+            "url": "https://github.com/k2-fsa/sherpa-onnx",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T07:21:11Z",
+            "score": 22.3,
+            "stars": 16396,
+            "starsDelta": 28,
+            "starsPerDay": 22.9,
+            "language": "C++",
+            "license": "Apache-2.0",
+            "yuimaruScore": 54,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": true,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+            }
+          },
+          {
+            "kind": "repo",
+            "tier": "oss",
+            "title": "simdjson/simdjson",
+            "titleJa": "simdjson/simdjson",
+            "summary": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+            "body": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+            "url": "https://github.com/simdjson/simdjson",
+            "source": "GitHub",
+            "publishedAt": "2026-12-02T19:42:25Z",
+            "score": 10.6,
+            "stars": 24695,
+            "starsDelta": 13,
+            "starsPerDay": 10.6,
+            "language": "C++",
+            "license": "Apache-2.0",
+            "yuimaruScore": 28,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "First light brings High NA EUV research to Albany",
+            "titleJa": "First light brings High NA EUV research to Albany",
+            "summary": "The next generation of semiconductor lithography has reached a major milestone in Albany.",
+            "body": "The next generation of semiconductor lithography has reached a major milestone in Albany.",
+            "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
+            "source": "IBM Research",
+            "publishedAt": "2026-12-02T13:00:00.000Z",
+            "score": 41.9,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "bigtech",
+            "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+            "titleJa": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+            "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to cri…",
+            "body": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+            "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+            "source": "NVIDIA Blog",
+            "publishedAt": "2026-12-02T21:58:18.000Z",
+            "score": 38.9,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "How new materials can beat copper for internal chip wiring",
+            "titleJa": "How new materials can beat copper for internal chip wiring",
+            "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+            "body": "Wiring connections between transistors is a major bottleneck on chip performance.",
+            "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner",
+            "source": "Ars Technica Science",
+            "publishedAt": "2026-12-02T17:05:18.000Z",
+            "score": 38.2,
+            "yuimaruScore": 10,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Non-volatile control of surface acoustic waves",
+            "titleJa": "Non-volatile control of surface acoustic waves",
+            "summary": "arXiv:2612.01668v1 Announce Type: new Abstract: Surface acoustic waves facilitate compact radio-frequency signal processing, but reconfiguring acoustic devices…",
+            "body": "arXiv:2612.01668v1 Announce Type: new Abstract: Surface acoustic waves facilitate compact radio-frequency signal processing, but reconfiguring acoustic devices generally requires sustained external control. In contrast, non-volatile electronic and photonic memories retain programmed states without continuous power. Here, we demonstrate non-volatile control of surface acoustic waves using thin films of phase change materials. Switching between amorphous and crystalline states changes their electrical conductivity and thereby their acoustoelectric interaction with propagating waves. Ge$_2$Sb$_2…",
+            "url": "https://arxiv.org/abs/2612.01668",
+            "source": "arXiv cond-mat.mtrl-sci",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 32.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": true,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションあり・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films",
+            "titleJa": "Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films",
+            "summary": "arXiv:2612.02024v1 Announce Type: new Abstract: Understanding the microscopic optoelectronic properties of amorphous semiconductors is essential to improve the…",
+            "body": "arXiv:2612.02024v1 Announce Type: new Abstract: Understanding the microscopic optoelectronic properties of amorphous semiconductors is essential to improve their applicability in photovoltaic and photoelectrochemical devices. Time-resolved optical methods can provide high-throughput, contactless probing of charge carrier relaxation and transport by detecting transient changes in a material's optical constants. However, amorphous semiconductors in the thin film limit pose several challenges that preclude a straightforward interpretation of transient data since they exhibit enhanced thermal eff…",
+            "url": "https://arxiv.org/abs/2612.02024",
+            "source": "arXiv cond-mat.mtrl-sci",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 32.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          },
+          {
+            "kind": "news",
+            "tier": "hybrid",
+            "title": "Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations",
+            "titleJa": "Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations",
+            "summary": "arXiv:2612.00201v1 Announce Type: new Abstract: Accurate prediction of microstructure evolution is important for understanding and accelerating materials proce…",
+            "body": "arXiv:2612.00201v1 Announce Type: new Abstract: Accurate prediction of microstructure evolution is important for understanding and accelerating materials processes, yet forecasting coupled phase-field dynamics from incomplete physical-state observations remains challenging. In this work, we investigate a fully convolutional, non-recurrent spatiotemporal learning framework for predicting microstructure evolution in two distinct coupled phase-field systems: diffusion-driven phase coarsening and dendritic growth. Using only single-channel microstructure sequences rather than the complete set of…",
+            "url": "https://arxiv.org/abs/2612.00201",
+            "source": "arXiv cs.LG",
+            "publishedAt": "2026-12-02T05:00:00.000Z",
+            "score": 29.2,
+            "yuimaruScore": 2,
+            "novelty_evidence": {
+              "referenceDiff": false,
+              "ablation": false,
+              "reproductionSteps": false,
+              "reason": "参照コード差分なし・アブレーションなし・再現手順なし"
+            }
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "candidates": 7307,
+      "feedsFailed": [
+        "Meta AI",
+        "bioRxiv Synthetic Biology",
+        "bioRxiv Bioinformatics",
+        "bioRxiv Neuroscience"
+      ]
+    }
+  },
+  "yuimaru": {
+    "author": {
+      "label": "ゆいまる",
+      "note": "https://note.com/humble_bobcat51",
+      "rss": "https://note.com/humble_bobcat51/rss"
+    },
+    "picks": [
+      {
+        "rank": 1,
+        "kind": "repo",
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "source": "GitHub",
+        "stars": 5535,
+        "starsPerDay": 214.8,
+        "score": 99,
+        "theme": "harness",
+        "themeLabel": "コーディングエージェント／ハーネス",
+        "reasons": [
+          "コーディングエージェント／ハーネス（codex・skills・mcp）",
+          "最近の記事と地続き（skill・claude）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約215★/日）",
+          "出たばかり"
+        ]
+      },
+      {
+        "rank": 2,
+        "kind": "repo",
+        "name": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "source": "GitHub",
+        "stars": 13698,
+        "starsPerDay": 325.2,
+        "score": 99,
+        "theme": "harness",
+        "themeLabel": "コーディングエージェント／ハーネス",
+        "reasons": [
+          "コーディングエージェント／ハーネス（claude code・codex・cursor）",
+          "最近の記事と地続き（skill・claude）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約325★/日）"
+        ]
+      },
+      {
+        "rank": 3,
+        "kind": "repo",
+        "name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "source": "GitHub",
+        "stars": 315273,
+        "starsPerDay": 782.7,
+        "score": 99,
+        "theme": "harness",
+        "themeLabel": "コーディングエージェント／ハーネス",
+        "reasons": [
+          "コーディングエージェント／ハーネス（claude code・opencode・codex）",
+          "最近の記事と地続き（skill・claude・opencode）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約783★/日）"
+        ]
+      },
+      {
+        "rank": 4,
+        "kind": "repo",
+        "name": "youssofal/MTPLX",
+        "url": "https://github.com/youssofal/MTPLX",
+        "description": "The fastest way to run Inkling 2 Mini, Qwen 3.8 and Ternary Bonsai 2 27B on a Mac: Inkling 2 Mini at up to 128.8 tok/s and Flash Next at 125 tok/s in OpenCode on an M5 Max, and a 27B model on 16 GB Macs. Native MTP speculative decoding on…",
+        "source": "GitHub",
+        "stars": 2889,
+        "starsPerDay": 9,
+        "score": 95,
+        "theme": "lightweight-model",
+        "themeLabel": "軽量・爆速・低コストのモデル",
+        "reasons": [
+          "軽量・爆速・低コストのモデル（flash・ternary・mtp）",
+          "最近の記事と地続き（claude・bonsai・ternary）"
+        ]
+      },
+      {
+        "rank": 5,
+        "kind": "repo",
+        "name": "simplexai-labs/PolyStrata",
+        "url": "https://github.com/simplexai-labs/PolyStrata",
+        "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install fo…",
+        "source": "GitHub",
+        "stars": 1869,
+        "starsPerDay": 44.9,
+        "score": 93,
+        "theme": "lightweight-model",
+        "themeLabel": "軽量・爆速・低コストのモデル",
+        "reasons": [
+          "軽量・爆速・低コストのモデル（flash・gguf）",
+          "最近の記事と地続き（cuda・strata）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約45★/日）"
+        ]
+      },
+      {
+        "rank": 6,
+        "kind": "repo",
+        "name": "affifuddin-hazam/ghost-infer",
+        "url": "https://github.com/affifuddin-hazam/ghost-infer",
+        "description": "Fast local LLM inference for the GPU you already have: one Rust binary, GGUF models, an OpenAI-compatible server and a chat page with a ghost.",
+        "source": "GitHub",
+        "stars": 271,
+        "starsPerDay": 0,
+        "score": 87,
+        "theme": "lightweight-model",
+        "themeLabel": "軽量・爆速・低コストのモデル",
+        "reasons": [
+          "軽量・爆速・低コストのモデル（gguf・local llm）",
+          "最近の記事と地続き（cuda・desktop）",
+          "すぐ試せる実用ツール"
+        ]
+      },
+      {
+        "rank": 7,
+        "kind": "repo",
+        "name": "wquguru/cicada",
+        "url": "https://github.com/wquguru/cicada",
+        "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
+        "source": "GitHub",
+        "stars": 4081,
+        "starsPerDay": 80,
+        "score": 86,
+        "theme": "device-util",
+        "themeLabel": "端末・OS を快適にする実用ツール",
+        "reasons": [
+          "端末・OS を快適にする実用ツール（android・windows・macos）",
+          "最近の記事と地続き（android）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約80★/日）"
+        ]
+      },
+      {
+        "rank": 8,
+        "kind": "repo",
+        "name": "Verlintas/NOIR",
+        "url": "https://github.com/Verlintas/NOIR",
+        "description": "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.",
+        "source": "GitHub",
+        "stars": 3806,
+        "starsPerDay": 9.8,
+        "score": 85,
+        "theme": "device-util",
+        "themeLabel": "端末・OS を快適にする実用ツール",
+        "reasons": [
+          "端末・OS を快適にする実用ツール（android・bloatware・adb）",
+          "最近の記事と地続き（desktop・android）",
+          "すぐ試せる実用ツール"
+        ]
+      },
+      {
+        "rank": 9,
+        "kind": "repo",
+        "name": "biolend83/tubehaus",
+        "url": "https://github.com/biolend83/tubehaus",
+        "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+        "source": "GitHub",
+        "stars": 2467,
+        "starsPerDay": 352,
+        "score": 84,
+        "theme": "device-util",
+        "themeLabel": "端末・OS を快適にする実用ツール",
+        "reasons": [
+          "端末・OS を快適にする実用ツール（android・windows・macos）",
+          "最近の記事と地続き（android）",
+          "すぐ試せる実用ツール",
+          "急上昇中（約352★/日）"
+        ]
+      },
+      {
+        "rank": 10,
+        "kind": "repo",
+        "name": "jpzk/opensidian",
+        "url": "https://github.com/jpzk/opensidian",
+        "description": "A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins",
+        "source": "GitHub",
+        "stars": 431,
+        "starsPerDay": 1.6,
+        "score": 83,
+        "theme": "pkm",
+        "themeLabel": "ノート／ナレッジ／RAG アプリ",
+        "reasons": [
+          "ノート／ナレッジ／RAG アプリ（obsidian・markdown・pkm）",
+          "最近の記事と地続き（canva・obsidian・knowledge）",
+          "すぐ試せる実用ツール"
+        ]
+      }
+    ],
+    "learnedTerms": [
+      {
+        "term": "ゲーム",
+        "weight": 3.16
+      },
+      {
+        "term": "エージェント",
+        "weight": 2.77
+      },
+      {
+        "term": "skill",
+        "weight": 1.8
+      },
+      {
+        "term": "リーク",
+        "weight": 1.72
+      },
+      {
+        "term": "リサーチレポート",
+        "weight": 1.52
+      },
+      {
+        "term": "コスト",
+        "weight": 1.47
+      },
+      {
+        "term": "コード",
+        "weight": 1.42
+      },
+      {
+        "term": "claude",
+        "weight": 1.3
+      },
+      {
+        "term": "bonsai",
+        "weight": 1.27
+      },
+      {
+        "term": "tiktok",
+        "weight": 0.98
+      },
+      {
+        "term": "stop",
+        "weight": 0.98
+      },
+      {
+        "term": "opus5.5",
+        "weight": 0.97
+      }
+    ],
+    "covered": [
+      {
+        "name": "XinaTian/MROffice",
+        "url": "https://github.com/XinaTian/MROffice",
+        "post": {
+          "title": "Microsoft Officeに最も近いOSSエディター？「XinaTian / MROffice」徹底リサーチレポート",
+          "url": "https://note.com/humble_bobcat51/n/n845a0ea080fb"
+        }
+      },
+      {
+        "name": "morluto/rea",
+        "url": "https://github.com/morluto/rea",
+        "post": {
+          "title": "REA 絶望するエンジニアを救う AI×リバースエンジニアリングツール",
+          "url": null
+        }
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "post": {
+          "title": "【個人開発日記】Qwen3.8FlashNEXT＋strataを自分の環境で最適化しようっ！ひっさびさに専用skillつくった",
+          "url": "https://note.com/humble_bobcat51/n/ne4ba3dc2936f"
+        }
+      },
+      {
+        "name": "anbeime/skill",
+        "url": "https://github.com/anbeime/skill",
+        "post": {
+          "title": "「ほぼ動く」で止まるAI開発を終わらせる。形式検証と別モデルレビューを強制する『100x Engineer Skill』徹底解説",
+          "url": "https://note.com/humble_bobcat51/n/n3eff2edd8f98"
+        }
+      },
+      {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "post": {
+          "title": "「コードを書くAI」を「手順を守るエンジニア」に変える —『Superpowers』最新の状況を徹底調査しましたー",
+          "url": "https://note.com/humble_bobcat51/n/nb6be6e24d704"
+        }
+      },
+      {
+        "name": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "post": {
+          "title": "【Opus5.5並】Amazon「Ergo」とは何者か？1.1兆パラメータ・100万コンテキストのオープンウェイトモデルを解剖する【コストは1/10】",
+          "url": "https://note.com/humble_bobcat51/n/n99d2018ebdf4"
+        }
+      }
+    ],
+    "latestPosts": [
+      {
+        "title": "【個人開発日記】今日はTiktok編集やおウチの確定申告用のなにかしらで一旦、開発をstop。開発したくてもどかしい",
+        "url": "https://note.com/humble_bobcat51/n/n2457a812a21c",
+        "publishedAt": "2026-12-02T10:58:34.000Z"
+      },
+      {
+        "title": "【Opus5.5並】Amazon「Ergo」とは何者か？1.1兆パラメータ・100万コンテキストのオープンウェイトモデルを解剖する【コストは1/10】",
+        "url": "https://note.com/humble_bobcat51/n/n99d2018ebdf4",
+        "publishedAt": "2026-12-02T00:23:35.000Z"
+      },
+      {
+        "title": "【個人開発日記】現場OSの内部スクリプトを言語化して表面によっこいしょした／意外とOrnith-1.5-35Bがレビュアーとしてよかった",
+        "url": "https://note.com/humble_bobcat51/n/n16f659805ed2",
+        "publishedAt": "2026-12-01T11:10:16.000Z"
+      },
+      {
+        "title": "【11月を振り返るぞ】PVとかそこら辺を整理して12月につなげたいっ：数字に弱いのが情けない",
+        "url": "https://note.com/humble_bobcat51/n/nc6ec84bbf144",
+        "publishedAt": "2026-12-01T00:05:13.000Z"
+      },
+      {
+        "title": "【個人開発日記】現場OSがいい感じになってきたーっ/友人のPCでQwen3.8-27B使って24時間ゲーム開発初めました/CUDAがもう用済み？の論文が気になる",
+        "url": "https://note.com/humble_bobcat51/n/n9f0af92ae1cf",
+        "publishedAt": "2026-11-30T12:14:23.000Z"
+      }
+    ],
+    "rssOk": true,
+    "evaluation": {
+      "days": 15,
+      "predicted": 150,
+      "hits": [
+        {
+          "date": "2026-11-23",
+          "name": "XinaTian/MROffice",
+          "rank": 1,
+          "post": {
+            "title": "Microsoft Officeに最も近いOSSエディター？「XinaTian / MROffice」徹底リサーチレポート",
+            "url": "https://note.com/humble_bobcat51/n/n845a0ea080fb"
+          }
+        }
+      ],
+      "precision": 0.7,
+      "postsSince": 25,
+      "recall": 4
+    },
+    "poolSize": 763
+  },
+  "stats": {
+    "repoCandidates": 613,
+    "newsCandidates": 2627,
+    "predictionPool": 763,
+    "feedsFailed": [
+      "Meta AI",
+      "Microsoft AI",
+      "VentureBeat AI"
+    ]
+  }
+}
