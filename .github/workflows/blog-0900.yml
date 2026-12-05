@@ -1,11 +1,6 @@
 name: Blog 9時枠（ハーネス）
 
 on:
-  schedule:
-    # 01:00 UTC = 09:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    # Runs alongside the daily digest (same cron) — the digest and the blog
-    # use separate concurrency groups, so both complete.
-    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -17,6 +12,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

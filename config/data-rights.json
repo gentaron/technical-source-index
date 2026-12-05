@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "legacyPipeline": "suspended",
+  "approvedThirdPartySources": [],
+  "permissionsToReview": ["automatedAccess", "storage", "aiProcessing", "commercialUse", "redistribution", "mcpDistribution"]
+}

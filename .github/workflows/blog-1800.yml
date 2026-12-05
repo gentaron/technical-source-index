@@ -1,9 +1,6 @@
 name: Blog 18時枠（生命とものづくり）
 
 on:
-  schedule:
-    # 10:00 UTC = 18:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    - cron: '0 10 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

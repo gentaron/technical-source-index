@@ -3,10 +3,13 @@
 // from the browser (the "ZIPで保存" button) and opened from any static server.
 // Implemented directly on zlib to keep the repo dependency-free.
 
+import { blockLegacyPipeline } from './lib/rights.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+
+blockLegacyPipeline();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APP_DIR = path.join(ROOT, 'docs');

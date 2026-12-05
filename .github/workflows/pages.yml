@@ -1,4 +1,4 @@
-name: Deploy PWA to GitHub Pages
+name: Deploy ORACLE demo to GitHub Pages
 
 # Opt-in: enable Pages with "GitHub Actions" as the source, then set the
 # repository variable ENABLE_PAGES=true. Without it this workflow no-ops so it
@@ -7,7 +7,8 @@ name: Deploy PWA to GitHub Pages
 on:
   push:
     paths:
-      - 'docs/**'
+      - 'oracle/public/**'
+      - 'oracle/check-public.mjs'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -22,7 +23,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ vars.ENABLE_PAGES == 'true' }}
+    if: ${{ vars.ENABLE_PAGES == 'true' && github.ref_name == github.event.repository.default_branch }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -32,11 +33,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Build the downloadable PWA bundle
-        run: node scripts/pack.mjs
+      - name: Verify the isolated publish directory
+        run: node oracle/check-public.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: oracle/public
       - id: deployment
         uses: actions/deploy-pages@v4

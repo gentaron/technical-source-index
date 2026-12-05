@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ORACLEの架空FAQデモ。日英の問い合わせに対して、回答根拠、文書の不一致、有人対応への切り替えを確認できます。">
+  <title>ORACLE | 日英FAQ・回答根拠の診断</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="brand" href="./"><span aria-hidden="true">◈</span> ORACLE</a>
+    <nav aria-label="ページ内"><a href="#demo">デモ</a><a href="./field-notes.html">開発記録</a><a href="#contact">問い合わせ</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="category">日英カスタマーサポートのFAQ診断</p>
+      <h1>その回答、<br>どの文書が根拠ですか。</h1>
+      <p>承認済みFAQで答えられる質問、日英の案内が食い違う質問、担当者の確認が必要な質問を見つけます。問い合わせ対応を自動化する前の、小さな診断です。</p>
+      <a class="button" href="#demo">サンプルを試す</a>
+    </section>
+
+    <section class="demo" id="demo" aria-labelledby="demo-title">
+      <div class="heading">
+        <div><h2 id="demo-title">問い合わせを選ぶ</h2><p>架空の予約サービス「Aster Booking」のFAQを使用しています。</p></div>
+        <fieldset class="languages">
+          <legend>回答言語</legend>
+          <label><input type="radio" name="language" value="ja" checked>日本語</label>
+          <label><input type="radio" name="language" value="en">English</label>
+        </fieldset>
+      </div>
+      <div class="workspace">
+        <fieldset class="cases" id="cases"><legend>問い合わせ例</legend></fieldset>
+        <article class="result" aria-live="polite" aria-atomic="true">
+          <p class="status" id="status"></p>
+          <h3 id="question"></h3>
+          <p id="answer"></p>
+          <h4>根拠文書</h4>
+          <ul id="sources"></ul>
+          <button id="download" type="button" class="secondary">診断サンプルを保存</button>
+        </article>
+      </div>
+      <p class="caption">固定サンプルの内容はブラウザ内で判定します。入力欄やデータ送信はありません。</p>
+      <noscript>デモの操作には JavaScript を有効にしてください。</noscript>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>問い合わせ</h2>
+      <p>日英FAQの運用や、このデモへのご感想をお寄せください。連絡には社内資料や個人情報を添付しないでください。</p>
+      <a class="button" href="https://note.com/gensnotes">Genesis Vaultのnoteを開く</a>
+      <p class="caption">プロフィール下部の「クリエイターへのお問い合わせ」から連絡できます。noteへのログインが必要です。</p>
+    </section>
+  </main>
+  <footer class="wrap footer">ORACLE <span>独立系リサーチ・業務改善プロジェクト</span></footer>
+</body>
+</html>

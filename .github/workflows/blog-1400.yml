@@ -1,9 +1,6 @@
 name: Blog 14時枠（手法）
 
 on:
-  schedule:
-    # 06:00 UTC = 14:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

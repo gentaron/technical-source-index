@@ -5,6 +5,7 @@
 //
 //   node scripts/collect.mjs [--dry-run] [--no-ai]
 
+import { blockLegacyPipeline } from './lib/rights.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -46,6 +47,7 @@ async function writeJson(file, value) {
 }
 
 async function main() {
+  blockLegacyPipeline();
   const config = await readJson(path.join(ROOT, 'config', 'sources.json'), null);
   if (!config) throw new Error('config/sources.json を読み込めませんでした');
 
