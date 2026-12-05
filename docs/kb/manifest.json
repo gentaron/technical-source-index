@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:43:29.130Z",
+  "updatedAt": "2026-12-05T08:45:47.545Z",
   "shards": [
     {
       "key": "2026-10",
-      "count": 195
+      "count": 183
     },
     {
       "key": "2026-11",
-      "count": 775
+      "count": 770
     },
     {
       "key": "2026-12",
-      "count": 230
+      "count": 276
     }
   ]
 }
