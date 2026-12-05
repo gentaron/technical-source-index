@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Mirror only public EDU wiki discovery metadata into a separate fiction index.
+import { blockLegacyPipeline } from './lib/rights.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -23,6 +24,7 @@ export function normalizeEduIndex(payload) {
 }
 
 async function main() {
+  blockLegacyPipeline();
   const url = process.env.EDU_WIKI_INDEX_URL || DEFAULT_URL;
   let index;
   try {

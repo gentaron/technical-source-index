@@ -1,14 +1,6 @@
 name: Sync EDU public wiki index
 
 on:
-  push:
-    branches:
-      - claude/github-ai-tools-pwa-77pbbx
-    paths:
-      - '.github/workflows/sync-edu-wiki.yml'
-      - 'scripts/sync-edu-wiki.mjs'
-  schedule:
-    - cron: '30 2 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +12,7 @@ concurrency:
 
 jobs:
   sync:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

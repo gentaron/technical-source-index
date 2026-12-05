@@ -1,9 +1,6 @@
 name: Blog 7時枠（AIモデル）
 
 on:
-  schedule:
-    # 23:00 UTC = 07:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    - cron: '0 23 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -1,9 +1,6 @@
 name: Blog 11時枠（GitHub）
 
 on:
-  schedule:
-    # 03:00 UTC = 11:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

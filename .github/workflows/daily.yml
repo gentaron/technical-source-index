@@ -1,9 +1,6 @@
 name: Daily AI digest
 
 on:
-  schedule:
-    # 01:00 UTC = 09:00 Asia/Kuala_Lumpur (UTC+8, no DST).
-    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   collect:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

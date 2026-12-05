@@ -21,18 +21,19 @@ jobs:
         run: node --test scripts/build-kb.test.mjs
       - name: Test EDU wiki index contract
         run: node --test scripts/sync-edu-wiki.test.mjs
-      - name: Build knowledge shards from the real archive
-        run: node scripts/build-kb.mjs
       - name: Validate Hyperfleet tool inventory and unverified statuses
         run: |
           node scripts/validate-hyperfleet-catalog.mjs
           node --test scripts/validate-hyperfleet-catalog.test.mjs
           node --test scripts/hyperfleet-free-stack.test.mjs
           node scripts/hyperfleet-free-stack.mjs --repo infocollect
-      - name: Offline Python SQLite FTS5 tests and live KB index
+      - name: Verify ORACLE publication and paused CLI commands
+        run: |
+          node oracle/check-public.mjs
+          node --test oracle/demo.test.mjs oracle/rights.test.mjs
+      - name: Offline SQLite retrieval from the fictional FAQ corpus
         run: |
           python3 scripts/test_kb_fts.py
-          python3 scripts/kb-fts.py --db "$RUNNER_TEMP/infocollect-kb.sqlite" build
-          python3 scripts/kb-fts.py --db "$RUNNER_TEMP/infocollect-kb.sqlite" search "AI" --limit 3
-      - name: Regenerate the PWA bundle
-        run: node scripts/pack.mjs
+          node oracle/make-kb.mjs "$RUNNER_TEMP/oracle-kb"
+          python3 scripts/kb-fts.py --source "$RUNNER_TEMP/oracle-kb" --db "$RUNNER_TEMP/oracle.sqlite" build
+          python3 scripts/kb-fts.py --source "$RUNNER_TEMP/oracle-kb" --db "$RUNNER_TEMP/oracle.sqlite" search "キャンセル"

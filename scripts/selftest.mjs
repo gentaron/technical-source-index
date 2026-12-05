@@ -258,14 +258,12 @@ test('blog viewer and memory scaffolds exist', () => {
     assert.ok(fs.existsSync(path.join(ROOT, file)), `${file} missing`);
   }
 });
-test('every slot has a scheduled workflow with the right cron', () => {
-  const crons = { '0700': '0 23 * * *', '0900': '0 1 * * *', '1100': '0 3 * * *', '1400': '0 6 * * *', '1800': '0 10 * * *' };
-  for (const [slotId, cron] of Object.entries(crons)) {
-    const file = path.join(ROOT, `.github/workflows/blog-${slotId}.yml`);
-    assert.ok(fs.existsSync(file), `blog-${slotId}.yml missing`);
-    const yaml = fs.readFileSync(file, 'utf8');
-    assert.ok(yaml.includes(`'${cron}'`), `blog-${slotId}.yml should schedule '${cron}' (MYT ${slotId.slice(0, 2)}:00)`);
-    assert.ok(yaml.includes(`--slot ${slotId}`), `blog-${slotId}.yml should run --slot ${slotId}`);
+test('legacy scheduled and data publishing jobs are paused', () => {
+  const jobs = [...Object.keys(SLOTS).map((slot) => `blog-${slot}`), 'daily', 'kb-backfill', 'sync-edu-wiki'];
+  for (const job of jobs) {
+    const yaml = fs.readFileSync(path.join(ROOT, `.github/workflows/${job}.yml`), 'utf8');
+    assert.ok(!/^  (schedule|push):/m.test(yaml), `${job} still triggers automatically`);
+    assert.ok(yaml.includes('if: ${{ false }}'), `${job} must skip the legacy job`);
   }
 });
 

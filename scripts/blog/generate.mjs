@@ -16,6 +16,7 @@
 //
 // No external dependencies. Runs on a bare GitHub Actions runner.
 
+import { blockLegacyPipeline } from '../lib/rights.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -140,6 +141,7 @@ function readTodayTitles(date) {
 }
 
 async function main() {
+  blockLegacyPipeline();
   const args = parseArgs(process.argv.slice(2));
   const slot = SLOTS[args.slot];
 

@@ -1,41 +1,34 @@
 #!/usr/bin/env node
-// Tiny static server for local development: `npm run serve` then open
-// http://localhost:8080 (service workers need http(s), not file://).
+import { createReadStream } from 'node:fs';
+import { createServer } from 'node:http';
 
-import fs from 'node:fs';
-import http from 'node:http';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+const root = new URL('../oracle/public/', import.meta.url);
+const files = new Map([
+  ['/', ['index.html', 'text/html']],
+  ['/index.html', ['index.html', 'text/html']],
+  ['/field-notes.html', ['field-notes.html', 'text/html']],
+  ['/app.js', ['app.js', 'text/javascript']],
+  ['/cases.js', ['cases.js', 'text/javascript']],
+  ['/style.css', ['style.css', 'text/css']],
+]);
+const port = Number(process.env.PORT || 8080);
 
-const ROOT = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'docs');
-const PORT = Number(process.env.PORT || 8080);
-
-const MIME = {
-  '.html': 'text/html; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.json': 'application/json; charset=utf-8',
-  '.webmanifest': 'application/manifest+json; charset=utf-8',
-  '.svg': 'image/svg+xml',
-  '.png': 'image/png',
-  '.zip': 'application/zip',
-  '.md': 'text/markdown; charset=utf-8',
-};
-
-http
-  .createServer((req, res) => {
-    const requested = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    const relative = requested.endsWith('/') ? `${requested}index.html` : requested;
-    const filePath = path.join(ROOT, path.normalize(relative).replace(/^(\.\.[/\\])+/, ''));
-    if (!filePath.startsWith(ROOT) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
-      res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
-      res.end('404 Not Found');
-      return;
-    }
-    res.writeHead(200, {
-      'content-type': MIME[path.extname(filePath)] || 'application/octet-stream',
-      'cache-control': 'no-cache',
-    });
-    fs.createReadStream(filePath).pipe(res);
-  })
-  .listen(PORT, () => console.log(`http://localhost:${PORT} で docs/ を配信中`));
+createServer((req, res) => {
+  const pathname = req.url?.split('?')[0];
+  const file = files.get(pathname);
+  if (!file) {
+    res.writeHead(404).end('404 Not Found');
+    return;
+  }
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    res.writeHead(405, { allow: 'GET, HEAD' }).end();
+    return;
+  }
+  const [filename, contentType] = file;
+  res.writeHead(200, { 'content-type': `${contentType}; charset=utf-8`, 'cache-control': 'no-cache' });
+  if (req.method === 'HEAD') {
+    res.end();
+    return;
+  }
+  createReadStream(new URL(filename, root)).pipe(res);
+}).listen(port, '127.0.0.1', () => console.log(`ORACLE: http://127.0.0.1:${port}`));

@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Export one researched item as a portable, reviewable creative brief.
+import { blockLegacyPipeline } from './lib/rights.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -43,6 +44,7 @@ export function makeBrief(payload, kind, rank) {
 }
 
 function main(argv) {
+  blockLegacyPipeline();
   const args = new Map();
   for (let i = 0; i < argv.length; i += 2) {
     const key = argv[i];

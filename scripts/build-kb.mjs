@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Turn the bounded digest archive into static, source-linked JSONL shards.
+import { blockLegacyPipeline } from './lib/rights.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -97,6 +98,7 @@ export function buildKnowledgeBase(archives) {
 }
 
 async function main() {
+  blockLegacyPipeline();
   const archiveDir = path.join(root, 'docs', 'data', 'archive');
   const outDir = path.join(root, 'docs', 'kb');
   const names = (await fs.readdir(archiveDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name));
