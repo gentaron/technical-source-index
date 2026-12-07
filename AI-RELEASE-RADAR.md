@@ -42,4 +42,24 @@ HF、GitHub discovery、公式RSS は sourceId をそれぞれ hf-models:AUTHOR�
 ## 定期実行
 別ワークフローは6時間ごと。非公開リポジトリで `ENABLE_PRIVATE_AI_RADAR=true` が明示設定された場合に限り収集ジョブを起動する。既存台帳が空ならネットワーク要求は発生しない。Actionsログへの出力のみで公開ディレクトリ・コミット・MCP・外部AIに転送しない。GitHub Actions無料枠の残量は別途確認。リポジトリ公開化や承認撤回時は過去ログも別途管理する。
     
-未実装: RSSを提供しないクローズド製品チェンジログの自動取得、過去スナップショットとの継続差分、個別モデル性能・ライセンス検証、UI/MCPへの公開。本番APIの到達性・各候補の正確性・実際の利用許諾も未確認。GitHub token は GitHub ホストにだけ送信する。HF API: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
+未実装: RSSを提供しないクローズド製品チェンジログの自動取得、過去スナップショットとの継続差分、個別モデル性能・ライセンス検証、MCPへの公開・リモートUI。本番APIの到達性・各候補の正確性・実際の利用許諾も未確認。GitHub token は GitHub ホストにだけ送信する。HF API: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
+
+## Private Radar UI
+
+```sh
+npm run radar:test
+npm run radar:serve
+# ブラウザ: http://127.0.0.1:8788
+```
+
+標準状態では権利台帳から監視候補と未観測状況を表示し、架空のイベントは表示しない。
+権利審査済みの実観測結果を表示するには、同一PCで生成したJSONを非公開のローカルファイルとして指定する。
+
+```sh
+mkdir -p .cache
+node scripts/ai-radar-v2.mjs > .cache/radar.json
+npm run radar:serve -- .cache/radar.json
+```
+
+UI はタイムライン、観測網、公式リンク、検索・カテゴリ・ソート、追加表示、ライト/ダークテーマを提供する。再読み込みはローカルスナップショットを再取得するだけで外部収集は起動しない。
+ループバック専用・固定経路・GET/HEADのみ。表示直前に現在の許諾を再検査し、失効した出所や古いイベントを除外する。第三者データのAI転送・公開・MCP配布はしない。既存のVercel/Pagesの公開先は変更しない。スマートフォンからの遠隔アクセスは未実装。ブラウザ描画の実機確認は別途必要。
