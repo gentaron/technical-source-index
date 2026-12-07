@@ -24,8 +24,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test scripts/ai-release-radar.test.mjs scripts/ai-radar-v2.test.mjs
+      - run: npm run radar:test
       - name: Collect approved private metadata
+        if: ${{ vars.ENABLE_CELINT_RADAR_BRIDGE != 'true' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/ai-radar-v2.mjs
+      - name: Collect and send approved metadata to CELINT
+        if: ${{ vars.ENABLE_CELINT_RADAR_BRIDGE == 'true' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CELINT_TOKEN: ${{ secrets.CELINT_TOKEN }}
+          INFOCOLLECT_BRIDGE_TOKEN: ${{ secrets.INFOCOLLECT_BRIDGE_TOKEN }}
+        run: npm run radar:bridge
