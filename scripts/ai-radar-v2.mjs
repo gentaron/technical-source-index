@@ -84,19 +84,20 @@ export async function scan(ledger,{registry=buildRegistry(),now=Date.now(),reque
     try{
       if(s.kind==='hf-model'){
         for(const sort of ['createdAt','lastModified']){
-          const r=await fetchOne(s,1,sort);pages++;
-          rows.push(...modelRows(s.target,r.data,now));
+          const r=await fetchOne(s,1,sort);
+          rows.push(...modelRows(s.target,r.data,now));pages++;
           partial ||= r.next||r.data.length>=50;
         }
       }else{
         for(let p=1;p<=2;p++){
-          const r=await fetchOne(s,p);pages++;
+          const r=await fetchOne(s,p);
           if(s.kind==='github-release'){
             rows.push(...normalize(s.target,s.category,r.data,now).map(x=>({...x,id:'release:'+x.repo.toLowerCase()+':'+x.version,name:x.repo,event:x.prerelease?'prerelease':'release',observedEventAt:x.publishedAt,launchConfirmed:true})));
           }else{
             rows.push(...discoveryRows(r.data.items,now));
             partial ||= r.data.incomplete_results!==false;
           }
+          pages++;
           if(!r.next)break;
           if(p===2)partial=true;
         }
