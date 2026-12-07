@@ -1,6 +1,6 @@
 # AI Release Radar（個人研究用）
 旧PWA・ORACLE・ブログ・公開APIとは別経路。旧停止措置は変更しない。
-V2 は GitHub Releases、Hugging Face のモデルリポジトリ作成・更新、GitHub の新規プロジェクト発見を独立して収集する。公式製品チェンジログは手動確認候補として保持する。監視対象が公開されていることは収集・保存の許可を意味しない。
+V2 は GitHub Releases、Hugging Face のモデルリポジトリ作成・更新、GitHub の新規プロジェクト発見を独立して収集する。公式RSS 8系統から発表候補も取得する。個別製品チェンジログは手動確認候補として保持する。監視対象が公開されていることは収集・保存の許可を意味しない。
     
 ## 実行
 Node.js 20 以上。外部LLM・APIキー不要。
@@ -37,9 +37,9 @@ JSONを標準出力に返す。出所単位の承認後のみ7日間のメタデ
     
 一次資料: [GitHub Releases API](https://docs.github.com/en/rest/releases/releases)、[GitHub利用規約](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)。API提供の事実と各出所の権利審査は別。レビューの実効性は人間が確認する。GitHub Actionsのログや保存期間も審査範囲に含める。
     
-HF と GitHub discovery は sourceId をそれぞれ hf-models:AUTHOR、github-discovery:TOPIC、scope を private-ai-metadata とする。GitHub Releases は従来形式。許諾は未登録のまま。
+HF、GitHub discovery、公式RSS は sourceId をそれぞれ hf-models:AUTHOR、github-discovery:TOPIC、official-feed:ID、scope を private-ai-metadata とする。RSSは配信範囲が不明なため常に部分観測とし、出所URL・配信時刻・候補分類だけを返す。更新日時しかない場合もあるため正式公開日とはみなさない。本文・見出しは出力しない。GitHub Releases は従来形式。許諾は未登録のまま。
 
 ## 定期実行
 別ワークフローは6時間ごと。非公開リポジトリで `ENABLE_PRIVATE_AI_RADAR=true` が明示設定された場合に限り収集ジョブを起動する。既存台帳が空ならネットワーク要求は発生しない。Actionsログへの出力のみで公開ディレクトリ・コミット・MCP・外部AIに転送しない。GitHub Actions無料枠の残量は別途確認。リポジトリ公開化や承認撤回時は過去ログも別途管理する。
     
-未実装: クローズド製品チェンジログの自動取得、過去スナップショットとの継続差分、個別モデル性能・ライセンス検証、UI/MCPへの公開。本番APIの到達性・各候補の正確性・実際の利用許諾も未確認。GitHub token は GitHub ホストにだけ送信する。HF API: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
+未実装: RSSを提供しないクローズド製品チェンジログの自動取得、過去スナップショットとの継続差分、個別モデル性能・ライセンス検証、UI/MCPへの公開。本番APIの到達性・各候補の正確性・実際の利用許諾も未確認。GitHub token は GitHub ホストにだけ送信する。HF API: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
