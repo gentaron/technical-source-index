@@ -1,0 +1,28 @@
+name: Private AI release radar
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-ai-release-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: ${{ github.event.repository.private == true && vars.ENABLE_PRIVATE_AI_RADAR == 'true' }}
+    timeout-minutes: 12
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/ai-release-radar.test.mjs
+      - run: node scripts/ai-release-radar.mjs
