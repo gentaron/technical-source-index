@@ -8,6 +8,10 @@
 | infocollect → genesisvault | 出典付き KB → 執筆文脈 | 宣言済み。実行時の読込は未検証 |
 | edu → infocollect | 公開Wikiのリンク索引 → 架空世界専用 `docs/kb/fiction/edu.json` | 実測済み。552件を専用索引に保存 |
 | infocollect → edu | 出典付き KB → 調査補助 | 宣言済み。MCP の実行は未検証 |
+| gvkwhwmcp → agent-runner | 開発の判断 → 全 OpenCode 実行の依頼文 | PR 中 |
+| gvkwhwmcp → CELINT | 開発の判断 → `celint_decide` | PR 中 |
+
+役割は、**CELINT が見る・gvkwhwmcp が判断を助ける・agent-runner が動かす**。CELINT は閉じた環境なので、観測の中身を他のリポジトリや公開 KB に流さない（渡るのは判断の束だけで、CELINT からの出力はない）。
 
 `implemented` はコードの受け渡し口を確認した状態、`declared` はリポジトリの構成に記されている状態、`planned` はまだコードがない状態です。実行成功まで検証していない経路を稼働中と見なしません。
 
