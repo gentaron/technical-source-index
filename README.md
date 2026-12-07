@@ -1,5 +1,8 @@
 # InfoCollect
 
+## AI Release Radar（個人研究用）
+AIモデル・ツール・開発ハーネスの更新監視用に、旧PWAとは独立した権利審査付きの収集器を追加。実行方法と制限は [AI Release Radar](AI-RELEASE-RADAR.md) を参照。旧パイプラインの停止は維持します。
+
 ORACLE の最初のデモは、日英FAQから回答根拠を確認する架空のケースです。起動は `npm run serve`。手順と商用化の監査は [ORACLEの実装メモ](oracle/README.md) を参照してください。
 
 旧PWAの外部取得、AIブログ、公開用の書き出しは停止中です。Vercel と GitHub Actions 構成の Pages には `oracle/public/` のみを配信します。既存のホスト設定や旧デプロイの状態は、コードとは別に確認が必要です。
