@@ -18,7 +18,10 @@
     "kb:build": "node scripts/build-kb.mjs",
     "kb:test": "node --test scripts/build-kb.test.mjs",
     "fleet:check": "node scripts/validate-hyperfleet-catalog.mjs && node --test scripts/validate-hyperfleet-catalog.test.mjs",
-    "fleet:plan": "node scripts/hyperfleet-free-stack.mjs --repo infocollect"
+    "fleet:plan": "node scripts/hyperfleet-free-stack.mjs --repo infocollect",
+    "radar:serve": "node radar/serve.mjs",
+    "radar:collect": "node scripts/ai-radar-v2.mjs",
+    "radar:test": "node --test scripts/ai-release-radar.test.mjs scripts/ai-radar-v2.test.mjs radar/ui.test.mjs"
   },
   "license": "MIT"
 }
