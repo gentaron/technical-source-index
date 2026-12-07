@@ -13,11 +13,14 @@ export function allowed(ledger,source,now){
   if(rows.length!==1)return false;
   const x=rows[0], reviewed=stamp(x.reviewedAt), expires=stamp(x.expiresAt);
   let u;try{u=new URL(x.evidenceUrl)}catch{return false}
-  return x.status==='approved'&&x.scope===(source.kind==='github-release'?'private-release-metadata':'private-ai-metadata')
+  const type=source.kind==='github-release'?'release-metadata':'ai-metadata';
+  const privateScope=x.scope==='private-'+type, bridgeScope=x.scope==='celint-'+type;
+  return x.status==='approved'&&(privateScope||bridgeScope)
     &&typeof x.reviewedBy==='string'&&x.reviewedBy.trim().length>0&&u.protocol==='https:'&&!u.username&&!u.password
     &&reviewed<=now&&expires>now&&reviewed<expires
     &&x.permissions?.automatedAccess===true&&x.permissions?.storage===true
-    &&['redistribution','mcpDistribution','commercialUse','aiProcessing'].every(p=>x.permissions?.[p]===false);
+    &&x.permissions?.redistribution===false&&x.permissions?.commercialUse===false
+    &&x.permissions?.mcpDistribution===bridgeScope&&x.permissions?.aiProcessing===bridgeScope;
 }
 export function modelRows(author,items,now){
   if(!Array.isArray(items))throw Error('schema');
