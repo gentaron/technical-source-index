@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {scan,allowed,modelRows,discoveryRows} from './ai-radar-v2.mjs';
+import {scan,allowed,modelRows,discoveryRows,announcementRows} from './ai-radar-v2.mjs';
 import {buildRegistry,manualSources} from './ai-radar-sources.mjs';
 const now=Date.parse('2026-12-08T00:00:00Z'), date='2026-12-07T00:00:00Z', old='2026-11-01T00:00:00Z';
 const sources=[{id:'github-releases:openai/codex',kind:'github-release',category:'harness',target:'openai/codex'},{id:'hf-models:Qwen',kind:'hf-model',category:'models',target:'Qwen'},{id:'github-discovery:mcp',kind:'github-discovery',category:'discovery',target:'mcp'}];
@@ -44,4 +44,16 @@ test('pagination limit and partial failures are visible',async()=>{
 test('HTTP error and rate limit do not become zero',async()=>{
  const r=await scan(ledger,{registry:sources,now,request:async(url)=>url.includes('huggingface')?new Response('',{status:429}):new Response('',{status:503})});
  assert.equal(r.sources[0].status,'http-error');assert.equal(r.sources[1].status,'rate-limited');assert.ok(r.sources.every(s=>s.count===null));
+});
+
+test('official feed is metadata only, publisher-bound, and partial',async()=>{
+ const feed={id:'official-feed:openai',kind:'official-feed',category:'announcements',target:'openai',endpoint:'https://openai.com/news/rss.xml',host:'openai.com'};
+ const item=(url,title)=>'<item><title>'+title+'</title><link>'+url+'</link><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description>SECRET BODY</description></item>';
+ const xml='<rss version="2.0"><channel>'+item('https://openai.com/news/model','New model')+item('https://other.example/news','Model')+'</channel></rss>';
+ assert.equal(announcementRows(feed,xml,now).length,1);
+ assert.throws(()=>announcementRows(feed,'<html>error</html>',now));
+ const r=await scan({approvedThirdPartySources:[approval(feed)]},{registry:[feed],now,githubToken:'secret',request:async(url,opts)=>{
+   assert.equal(url,feed.endpoint);assert.equal(opts.headers.Authorization,undefined);return new Response(xml);
+ }});
+ assert.equal(r.entries[0].event,'model-announcement-candidate');assert.equal(r.entries[0].launchConfirmed,false);assert.equal(r.sources[0].status,'observed-partial');assert.ok(!JSON.stringify(r).includes('SECRET BODY'));
 });
