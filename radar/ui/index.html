@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f5f5f7"><title>Frontier Radar | InfoCollect</title><link rel="stylesheet" href="/radar.css"><script src="/radar.js" type="module"></script></head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="top-inner"><a class="brand" href="/" aria-label="InfoCollect Frontier Radar"><span class="brand-icon" aria-hidden="true">◎</span><span>InfoCollect<small>FRONTIER RADAR</small></span></a><div class="top-actions"><span class="private">個人研究用</span><button id="theme" class="icon-button" type="button" aria-label="表示テーマを切り替え">◐</button><button id="reload" class="icon-button" type="button" aria-label="観測データを再読み込み">↻</button></div></div></header>
+<main id="main" class="shell">
+<section class="hero"><div><p class="eyebrow">TECHNOLOGY INTELLIGENCE / 07 DAYS</p><h1>次の技術を、<br class="mobile-only">見逃さない。</h1><p class="intro">AIモデル、開発ハーネス、推論基盤。世界の技術更新を一次情報から観測する。</p></div><div class="hero-side"><span id="health" class="health" role="status">読み込み中</span><span id="updated" class="subtle">観測時刻 —</span></div></section>
+<section class="metrics" aria-label="観測の概要">
+<article><span>新着イベント</span><strong id="event-count">—</strong><small id="event-note">観測データを確認中</small></article>
+<article><span>監視対象</span><strong id="source-count">—</strong><small>設定済みの候補</small></article>
+<article><span>取得済み</span><strong id="observed-count">—</strong><small>完全・部分観測</small></article>
+<article><span>未取得</span><strong id="missing-count">—</strong><small>権利遮断・障害など</small></article>
+</section>
+<div id="notice" class="notice" role="status" hidden></div>
+<nav class="tabs" aria-label="表示切り替え"><button class="tab" data-view="events" aria-pressed="true">タイムライン</button><button class="tab" data-view="sources" aria-pressed="false">観測網</button><button class="tab" data-view="manual" aria-pressed="false">公式リンク</button></nav>
+<section class="workspace" aria-label="観測一覧">
+<div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="モデル、ツール、情報源を検索" aria-label="観測項目を検索"></label><label class="select"><span class="sr-only">カテゴリ</span><select id="category"><option value="">すべての領域</option></select></label><label class="select"><span class="sr-only">並び順</span><select id="sort"><option value="recent">新着順</option><option value="name">名前順</option></select></label></div>
+<div class="results-head"><h2 id="view-title">技術タイムライン</h2><span id="result-count" aria-live="polite"></span></div>
+<div id="list" class="list" aria-busy="true"></div><div id="empty" class="empty" hidden><span aria-hidden="true">◎</span><h3 id="empty-title">表示できるイベントがありません</h3><p id="empty-text"></p><button id="clear" type="button" class="secondary">フィルターを解除</button></div>
+<button id="more" type="button" class="secondary more" hidden>さらに表示</button></section>
+<footer><span>InfoCollect / AI Frontier Radar</span><span>観測候補 ≠ 検証済みの性能。欠損 ≠ 新着ゼロ。</span></footer>
+</main></body></html>
