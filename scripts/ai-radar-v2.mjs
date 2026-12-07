@@ -1,6 +1,7 @@
 import {readFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {buildRegistry,manualSources} from './ai-radar-sources.mjs';
+import {parseFeed} from './lib/feeds.mjs';
 import {normalize} from './ai-release-radar.mjs';
 const DAY=86400000;
 const safeId=/^[A-Za-z0-9_][A-Za-z0-9_.-]{0,127}\/[A-Za-z0-9_][A-Za-z0-9_.-]{0,127}$/;
@@ -39,14 +40,27 @@ export function discoveryRows(items,now){
       evidence:'repository-metadata',launchConfirmed:false,verifiedPerformance:false}];
   });
 }
-async function body(res){
+export function announcementRows(source,xml,now){
+  if(typeof xml!=='string'||!/<(?:rss|feed)(?:\s|>)/i.test(xml)||!/<\/(?:rss|feed)>/i.test(xml)||/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('feed schema');
+  const out=[];
+  for(const item of parseFeed(xml,source.target)){
+    let u;try{u=new URL(item.url)}catch{continue}
+    if(u.protocol!=='https:'||u.hostname!==source.host||u.username||u.password||!recent(item.publishedAt,now))continue;
+    u.hash='';u.search='';
+    const type=/\b(model|weights|llm|multimodal)\b/i.test(item.title)?'model-announcement-candidate':/\b(agent|harness|sdk|api|mcp|release|launch|update|introducing|copilot|coding)\b/i.test(item.title)?'tool-announcement-candidate':'official-announcement-candidate';
+    out.push({id:'announcement:'+u.href,category:'announcements',event:type,name:source.target,observedEventAt:item.publishedAt,url:u.href,evidence:'official-feed-metadata',launchConfirmed:false,verifiedPerformance:false});
+  }
+  return out;
+}
+async function body(res,asText=false){
   if(!res.body)throw Error('empty body');
   const r=res.body.getReader(), d=new TextDecoder();let bytes=0,out='';
-  try{while(true){const {done,value}=await r.read();if(done)break;bytes+=value.byteLength;if(bytes>8*1024*1024)throw Error('size');out+=d.decode(value,{stream:true})}return JSON.parse(out+d.decode())}
+  try{while(true){const {done,value}=await r.read();if(done)break;bytes+=value.byteLength;if(bytes>8*1024*1024)throw Error('size');out+=d.decode(value,{stream:true})}return asText?out+d.decode():JSON.parse(out+d.decode())}
   finally{await r.cancel().catch(()=>{})}
 }
 const hasNext=res=>/rel="next"/i.test(res.headers.get('link')||'');
 function endpoint(s,now,page,sort){
+  if(s.kind==='official-feed')return s.endpoint;
   if(s.kind==='github-release')return 'https://api.github.com/repos/'+s.target+'/releases?per_page=50&page='+page;
   if(s.kind==='hf-model'){
     const u=new URL('https://huggingface.co/api/models');
@@ -62,12 +76,12 @@ function endpoint(s,now,page,sort){
 export async function scan(ledger,{registry=buildRegistry(),now=Date.now(),request=fetch,githubToken='',budget=240}={}){
   const sources=[], events=new Map();let requests=0;const paused=new Set();
   async function fetchOne(s,page,sort){
-    const host=s.kind==='hf-model'?'hf':s.kind==='github-discovery'?'gh-search':'gh-core';
+    const host=s.kind==='official-feed'?'feed:'+s.host:s.kind==='hf-model'?'hf':s.kind==='github-discovery'?'gh-search':'gh-core';
     if(paused.has(host))throw Object.assign(Error('rate limit'),{status:'rate-limited'});
     if(requests>=budget)throw Object.assign(Error('budget'),{status:'budget-exhausted'});
     requests++;
-    const headers={Accept:'application/json','User-Agent':'InfoCollect-private-ai-radar'};
-    if(host!=='hf'){
+    const headers={Accept:s.kind==='official-feed'?'application/rss+xml, application/atom+xml, application/xml, text/xml':'application/json','User-Agent':'InfoCollect-private-ai-radar'};
+    if(host==='gh-core'||host==='gh-search'){
       headers['X-GitHub-Api-Version']='2022-11-28';
       if(githubToken)headers.Authorization='Bearer '+githubToken;
     }
@@ -76,13 +90,15 @@ export async function scan(ledger,{registry=buildRegistry(),now=Date.now(),reque
       paused.add(host);throw Object.assign(Error('rate limit'),{status:'rate-limited'});
     }
     if(!res.ok)throw Object.assign(Error('HTTP'),{status:'http-error',httpStatus:res.status});
-    return {data:await body(res),next:hasNext(res)};
+    return {data:await body(res,s.kind==='official-feed'),next:hasNext(res)};
   }
   for(const s of registry){
     if(!allowed(ledger,s,now)){sources.push({...s,status:'blocked-rights',count:null});continue}
     let rows=[],partial=false,failure=null,pages=0;
     try{
-      if(s.kind==='hf-model'){
+      if(s.kind==='official-feed'){
+        const r=await fetchOne(s,1);rows.push(...announcementRows(s,r.data,now));pages++;partial=true;
+      }else if(s.kind==='hf-model'){
         for(const sort of ['createdAt','lastModified']){
           const r=await fetchOne(s,1,sort);
           rows.push(...modelRows(s.target,r.data,now));pages++;
