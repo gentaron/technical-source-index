@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-07",
   "policy": {
     "assetlog": "standalone; excluded from automated cross-tool input and output",
     "privacy": "Only public, reviewed outputs cross repository boundaries. No credentials, holdings, or raw personal data.",
@@ -51,6 +51,30 @@
         "editable-slides"
       ],
       "role": "reviewed-slide-draft"
+    },
+    {
+      "id": "gvkwhwmcp",
+      "repository": "gentaron/gvkwhwmcp",
+      "outputs": [
+        "decision bundle (scripts/export_bundle.js)"
+      ],
+      "role": "development-decision-layer"
+    },
+    {
+      "id": "agent-runner",
+      "repository": "gentaron/agent-runner",
+      "outputs": [
+        "reviewed pull requests"
+      ],
+      "role": "execution-hub"
+    },
+    {
+      "id": "CELINT",
+      "repository": "gentaron/CELINT",
+      "outputs": [
+        "private MCP gateway"
+      ],
+      "role": "closed-observation"
     }
   ],
   "edges": [
@@ -114,6 +138,24 @@
       "status": "declared",
       "condition": "MCP configuration/use not verified",
       "evidence": "https://github.com/gentaron/edu/blob/main/AGENTS.md"
+    },
+    {
+      "from": "gvkwhwmcp",
+      "output": "decision bundle, public sources only",
+      "to": "agent-runner",
+      "input": "judge/preflight.mjs (before every OpenCode run)",
+      "status": "planned",
+      "condition": "Pull request open; runtime not yet verified",
+      "evidence": "https://github.com/gentaron/gvkwhwmcp/blob/feat/decision-layer/scripts/export_bundle.js"
+    },
+    {
+      "from": "gvkwhwmcp",
+      "output": "decision bundle",
+      "to": "CELINT",
+      "input": "celint_decide tool",
+      "status": "planned",
+      "condition": "Pull request open; runtime not yet verified",
+      "evidence": "https://github.com/gentaron/CELINT/pull/18"
     }
   ]
 }
