@@ -23,6 +23,16 @@ export const OFFICIAL_CHANGELOGS = [
   ['Replicate','https://replicate.com/changelog'],['Cloudflare Workers AI','https://developers.cloudflare.com/changelog/'],
   ['LM Studio','https://lmstudio.ai/changelog'],['Zed','https://zed.dev/releases'],['Vercel AI SDK','https://ai-sdk.dev/'],
 ];
+export const OFFICIAL_FEEDS = [
+ ['openai','https://openai.com/news/rss.xml','openai.com'],
+ ['google-deepmind','https://deepmind.google/blog/rss.xml','deepmind.google'],
+ ['google-ai','https://blog.google/technology/ai/rss/','blog.google'],
+ ['hugging-face','https://huggingface.co/blog/feed.xml','huggingface.co'],
+ ['aws-ml','https://aws.amazon.com/blogs/machine-learning/feed/','aws.amazon.com'],
+ ['nvidia','https://blogs.nvidia.com/feed/','blogs.nvidia.com'],
+ ['microsoft-ai','https://blogs.microsoft.com/ai/feed/','blogs.microsoft.com'],
+ ['github-changelog','https://github.blog/changelog/feed/','github.blog'],
+];
 export function buildRegistry() {
   const entries = [];
   const seen = new Set();
@@ -33,6 +43,7 @@ export function buildRegistry() {
   }
   for (const author of HF_AUTHORS) entries.push({id:'hf-models:'+author,kind:'hf-model',category:'models',target:author});
   for (const topic of DISCOVERY_TOPICS) entries.push({id:'github-discovery:'+topic,kind:'github-discovery',category:'discovery',target:topic});
+  for(const [target,endpoint,host] of OFFICIAL_FEEDS) entries.push({id:'official-feed:'+target,kind:'official-feed',category:'announcements',target,endpoint,host});
   return entries;
 }
 export function manualSources() {
