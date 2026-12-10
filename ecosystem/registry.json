@@ -46,7 +46,7 @@
     },
     {
       "id": "presentationgen",
-      "repository": "gentaron/presentationgen",
+      "repository": "gentaron/presentation-editor",
       "outputs": [
         "editable-slides"
       ],
@@ -54,7 +54,7 @@
     },
     {
       "id": "gvkwhwmcp",
-      "repository": "gentaron/gvkwhwmcp",
+      "repository": "gentaron/development-reference-mcp",
       "outputs": [
         "decision bundle (scripts/export_bundle.js)"
       ],
@@ -146,7 +146,7 @@
       "input": "judge/preflight.mjs (before every OpenCode run)",
       "status": "planned",
       "condition": "Pull request open; runtime not yet verified",
-      "evidence": "https://github.com/gentaron/gvkwhwmcp/blob/feat/decision-layer/scripts/export_bundle.js"
+      "evidence": "https://github.com/gentaron/development-reference-mcp/blob/feat/decision-layer/scripts/export_bundle.js"
     },
     {
       "from": "gvkwhwmcp",
