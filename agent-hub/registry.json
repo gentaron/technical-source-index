@@ -68,7 +68,7 @@
     {
       "id": "presentationgen.brief-import",
       "name": "企画から編集可能なスライド",
-      "repository": "gentaron/presentationgen",
+      "repository": "gentaron/presentation-editor",
       "purpose": "同じcreative-briefをブラウザに読み込み編集可能なスライドを作る",
       "execution": "browser-ui",
       "input": {
@@ -78,7 +78,7 @@
       "output": {
         "type": "editable-slides"
       },
-      "lastVerifiedCI": "https://github.com/gentaron/presentationgen/actions/runs/43651855068",
+      "lastVerifiedCI": "https://github.com/gentaron/presentation-editor/actions/runs/43651855068",
       "runtimeVerification": "pending"
     },
     {
