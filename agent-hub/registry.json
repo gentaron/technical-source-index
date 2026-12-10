@@ -6,10 +6,10 @@
     {
       "id": "infocollect.digest",
       "name": "AI情報収集",
-      "repository": "gentaron/infocollect",
+      "repository": "gentaron/technical-source-index",
       "purpose": "AIツールとニュースのダイジェストを更新する",
       "execution": "github-actions-repository-workflow",
-      "workflow": "https://github.com/gentaron/infocollect/actions/workflows/daily.yml",
+      "workflow": "https://github.com/gentaron/technical-source-index/actions/workflows/daily.yml",
       "input": {
         "type": "none"
       },
@@ -20,15 +20,15 @@
           "docs/kb/manifest.json"
         ]
       },
-      "lastVerifiedRun": "https://github.com/gentaron/infocollect/actions/runs/43570575470"
+      "lastVerifiedRun": "https://github.com/gentaron/technical-source-index/actions/runs/43570575470"
     },
     {
       "id": "infocollect.kb-rebuild",
       "name": "出典付きKB再生成",
-      "repository": "gentaron/infocollect",
+      "repository": "gentaron/technical-source-index",
       "purpose": "コミット済みの収集アーカイブから静的KBを作り直す",
       "execution": "github-actions-repository-workflow",
-      "workflow": "https://github.com/gentaron/infocollect/actions/workflows/kb-backfill.yml",
+      "workflow": "https://github.com/gentaron/technical-source-index/actions/workflows/kb-backfill.yml",
       "input": {
         "type": "committed-files",
         "paths": [
@@ -41,7 +41,7 @@
           "docs/kb/shards/"
         ]
       },
-      "lastVerifiedCommit": "https://github.com/gentaron/infocollect/commit/b49ac02b34e56d4eebdffff556dfee56678f62ee"
+      "lastVerifiedCommit": "https://github.com/gentaron/technical-source-index/commit/b49ac02b34e56d4eebdffff556dfee56678f62ee"
     },
     {
       "id": "vaiz.brief-draft",
@@ -126,10 +126,10 @@
     {
       "id": "infocollect.edu-wiki-sync",
       "name": "EDU公開Wiki索引の同期",
-      "repository": "gentaron/infocollect",
+      "repository": "gentaron/technical-source-index",
       "purpose": "EDUの公開ページ索引を架空世界専用のKBに保存する",
       "execution": "github-actions-repository-workflow",
-      "workflow": "https://github.com/gentaron/infocollect/actions/workflows/daily.yml",
+      "workflow": "https://github.com/gentaron/technical-source-index/actions/workflows/daily.yml",
       "input": {
         "type": "edu-public-wiki-index",
         "endpoint": "GET /api/integrations/wiki-index"
@@ -138,7 +138,7 @@
         "path": "docs/kb/fiction/edu.json"
       },
       "runtimeVerification": "success",
-      "lastVerifiedRun": "https://github.com/gentaron/infocollect/actions/runs/43704898936",
+      "lastVerifiedRun": "https://github.com/gentaron/technical-source-index/actions/runs/43704898936",
       "lastVerifiedOutput": "docs/kb/fiction/edu.json"
     }
   ],
