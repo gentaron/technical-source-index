@@ -9,7 +9,7 @@
   "nodes": [
     {
       "id": "infocollect",
-      "repository": "gentaron/infocollect",
+      "repository": "gentaron/technical-source-index",
       "outputs": [
         "docs/data/latest.json",
         "docs/kb/manifest.json",
@@ -92,7 +92,7 @@
       "to": "infocollect",
       "input": "scripts/build-kb.mjs",
       "status": "implemented",
-      "evidence": "https://github.com/gentaron/infocollect/blob/claude/github-ai-tools-pwa-77pbbx/scripts/build-kb.mjs"
+      "evidence": "https://github.com/gentaron/technical-source-index/blob/claude/github-ai-tools-pwa-77pbbx/scripts/build-kb.mjs"
     },
     {
       "from": "infocollect",
@@ -119,7 +119,7 @@
       "input": "browser brief import",
       "status": "implemented",
       "condition": "Build verified; browser import not yet verified",
-      "evidence": "https://github.com/gentaron/infocollect/blob/claude/github-ai-tools-pwa-77pbbx/agent-hub/registry.json"
+      "evidence": "https://github.com/gentaron/technical-source-index/blob/claude/github-ai-tools-pwa-77pbbx/agent-hub/registry.json"
     },
     {
       "from": "edu",
@@ -128,7 +128,7 @@
       "input": "scripts/sync-edu-wiki.mjs → docs/kb/fiction/edu.json",
       "status": "implemented",
       "condition": "Verified 2026-11-15: 552 public wiki links fetched and committed; fiction index remains separate from real-world KB",
-      "evidence": "https://github.com/gentaron/infocollect/actions/runs/43704898936"
+      "evidence": "https://github.com/gentaron/technical-source-index/actions/runs/43704898936"
     },
     {
       "from": "infocollect",
