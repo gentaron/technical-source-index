@@ -44,6 +44,8 @@ def _read_docs(source: Path):
                     "title": title[:500],
                     "summary": str(doc.get("summary") or "")[:1000],
                     "source": str(doc.get("source") or "")[:160],
+                    "method": str(doc.get("method") or "")[:160],
+                    "targetRepo": str(doc.get("targetRepo") or "")[:160],
                     "url": url,
                     "date": str(doc.get("date") or key)[:20],
                 }
@@ -67,7 +69,8 @@ def build(source: Path, database: Path) -> int:
         try:
             con.execute(
                 "CREATE VIRTUAL TABLE documents USING fts5("
-                "title, summary, source UNINDEXED, url UNINDEXED, date UNINDEXED, tokenize='trigram')"
+                "title, summary, method, targetRepo UNINDEXED, source UNINDEXED, "
+                "url UNINDEXED, date UNINDEXED, tokenize='trigram')"
             )
             seen = set()
             with con:
@@ -76,8 +79,10 @@ def build(source: Path, database: Path) -> int:
                         continue
                     seen.add(doc["url"])
                     con.execute(
-                        "INSERT INTO documents (title,summary,source,url,date) VALUES (?,?,?,?,?)",
-                        (doc["title"], doc["summary"], doc["source"], doc["url"], doc["date"]),
+                        "INSERT INTO documents (title,summary,method,targetRepo,source,url,date) "
+                        "VALUES (?,?,?,?,?,?,?)",
+                        (doc["title"], doc["summary"], doc["method"], doc["targetRepo"],
+                         doc["source"], doc["url"], doc["date"]),
                     )
                     count += 1
         finally:
@@ -102,16 +107,17 @@ def search(database: Path, query: str, limit: int = 8) -> list[dict]:
         # A bounded LIKE fallback retains a useful Japanese 1-2 character lookup.
         if len(query) < 3:
             escaped = query.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
-            sql = ("SELECT title,summary,source,url,date FROM documents "
-                   "WHERE title LIKE ? ESCAPE '\\' OR summary LIKE ? ESCAPE '\\' LIMIT ?")
-            rows = con.execute(sql, (f"%{escaped}%", f"%{escaped}%", limit)).fetchall()
+            sql = ("SELECT title,summary,method,source,url,date FROM documents "
+                   "WHERE title LIKE ? ESCAPE '\\' OR summary LIKE ? ESCAPE '\\' "
+                   "OR method LIKE ? ESCAPE '\\' LIMIT ?")
+            rows = con.execute(sql, (f"%{escaped}%", f"%{escaped}%", f"%{escaped}%", limit)).fetchall()
         else:
             # Quoted phrase: user content never becomes SQL syntax or FTS operators.
             literal = '"' + query.replace('"', '""') + '"'
-            sql = ("SELECT title,summary,source,url,date FROM documents "
+            sql = ("SELECT title,summary,method,source,url,date FROM documents "
                    "WHERE documents MATCH ? ORDER BY bm25(documents) LIMIT ?")
             rows = con.execute(sql, (literal, limit)).fetchall()
-        return [dict(zip(("title", "summary", "source", "url", "date"), row)) for row in rows]
+        return [dict(zip(("title", "summary", "method", "source", "url", "date"), row)) for row in rows]
     finally:
         con.close()
 

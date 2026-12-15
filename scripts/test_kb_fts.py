@@ -42,6 +42,28 @@ class OfflineKnowledgeSearchTest(unittest.TestCase):
             self.assertEqual(len(kb.search(db, "量子")), 1)
             self.assertEqual(kb.search(db, "' OR 1=1 --"), [])
 
+    def test_method_search_finds_records_from_two_target_repositories(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "source"
+            (root / "shards").mkdir(parents=True)
+            (root / "manifest.json").write_text(json.dumps({"shards": [{"key": "2026-12"}]}), encoding="utf-8")
+            records = [
+                {"titleJa": " biology process schema ", "summary": "SciSchema.org 16 schema",
+                 "method": "SciSchema expert annotation", "targetRepo": "repo-alpha",
+                 "url": "https://example.org/paper-alpha", "source": "Paper", "date": "2026-12-01"},
+                {"titleJa": " materials process schema ", "summary": "SciSchema.org structured process",
+                 "method": "SciSchema expert annotation", "targetRepo": "repo-beta",
+                 "url": "https://example.org/paper-beta", "source": "Paper", "date": "2026-12-02"},
+            ]
+            (root / "shards" / "2026-12.jsonl").write_text(
+                "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in records), encoding="utf-8"
+            )
+            db = Path(tmp) / "kb.sqlite"
+            self.assertEqual(kb.build(root, db), 2)
+            hits = kb.search(db, "SciSchema expert annotation")
+            self.assertEqual({x["url"] for x in hits},
+                             {"https://example.org/paper-alpha", "https://example.org/paper-beta"})
+
     def test_refuses_unsafe_shard_path(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "source"
