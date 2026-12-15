@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Turn the bounded digest archive into static, source-linked JSONL shards.
 import { blockLegacyPipeline } from './lib/rights.mjs';
+import { normalizeCollectionRecord } from '../knowledge/collection-record.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -38,42 +39,47 @@ export function buildKnowledgeBase(archives) {
   const items = new Map();
   const ordered = [...archives].filter((archive) => /^\d{4}-\d{2}-\d{2}$/.test(archive?.dateLocal || ''))
     .sort((a, b) => b.dateLocal.localeCompare(a.dateLocal));
+  const targetRepo = (archive) => clean(archive?.targetRepo || 'infocollect');
   for (const archive of ordered) {
+    const repo = targetRepo(archive);
     for (const item of archive.news || []) {
       const evidenceUrl = canonicalSourceUrl(item.url);
       if (!evidenceUrl || !item.title) continue;
       if (items.has(evidenceUrl)) continue;
-      items.set(evidenceUrl, {
+      items.set(evidenceUrl, normalizeCollectionRecord({
         title: clean(item.title), titleJa: clean(item.titleJa || item.title),
         summary: clean(item.summary), url: evidenceUrl,
-        source: clean(item.source || 'News'), date: archive.dateLocal,
+        source: clean(item.source || 'News'), method: clean(item.method || 'news-archive'),
+        date: archive.dateLocal, targetRepo: repo,
         provenance: { evidence: 'observed-link', collectedAt: archive.generatedAt || null },
         tags: ['collected', ...(Array.isArray(item.tags) ? item.tags.filter((tag) => typeof tag === 'string') : [])],
-      });
+      }));
     }
     for (const item of archive.tools || []) {
       const evidenceUrl = canonicalSourceUrl(item.url);
       if (!evidenceUrl || !item.name) continue;
       if (items.has(evidenceUrl)) continue;
-      items.set(evidenceUrl, {
+      items.set(evidenceUrl, normalizeCollectionRecord({
         title: clean(item.name), titleJa: clean(item.headline || item.name),
         summary: clean(item.summary || item.description), url: evidenceUrl,
-        source: 'GitHub', date: archive.dateLocal,
+        source: 'GitHub', method: clean(item.method || 'tool-archive'),
+        date: archive.dateLocal, targetRepo: repo,
         provenance: { evidence: 'observed-link', collectedAt: archive.generatedAt || null },
         tags: ['collected', 'tool'],
-      });
+      }));
     }
     for (const domain of archive.frontier?.domains || []) {
       for (const item of domain.entries || []) {
         const evidenceUrl = canonicalSourceUrl(item.url);
         if (!evidenceUrl || !item.title || items.has(evidenceUrl)) continue;
-        items.set(evidenceUrl, {
+        items.set(evidenceUrl, normalizeCollectionRecord({
           title: clean(item.title), titleJa: clean(item.titleJa || item.title),
           summary: clean(item.summary || item.body), url: evidenceUrl,
-          source: clean(item.source || 'Frontier'), date: archive.dateLocal,
+          source: clean(item.source || 'Frontier'), method: clean(item.method || 'frontier-archive'),
+          date: archive.dateLocal, targetRepo: repo,
           provenance: { evidence: 'observed-link', collectedAt: archive.generatedAt || null },
           tags: ['collected', 'frontier', `domain:${clean(domain.id)}`, `tier:${clean(item.tier)}`, clean(item.kind || 'news')],
-        });
+        }));
       }
     }
   }
